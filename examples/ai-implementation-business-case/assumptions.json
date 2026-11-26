@@ -1,0 +1,54 @@
+{
+  "case_name": "Harbor Business Services — synthetic consulting case",
+  "currency": "USD",
+  "synthetic": true,
+  "baseline": {
+    "monthly_workflow_hours": 240,
+    "monthly_vendor_hours": 80,
+    "monthly_salaried_hours": 160,
+    "vendor_hourly_cash_rate": 60,
+    "salaried_hourly_capacity_value": 45
+  },
+  "economics": {
+    "implementation_hourly_cash_rate": 100,
+    "implementation_contingency": 0.20,
+    "cash_realization_share": 0.50,
+    "first_live_month_benefit_factors": [0.50, 0.50],
+    "evaluation_horizon_months": 36
+  },
+  "options": {
+    "A": {
+      "name": "Analyst copilot",
+      "setup_hours": 30,
+      "data_cleanup_hours": 12,
+      "testing_training_hours": 8,
+      "implementation_months": 1,
+      "monthly_tools_cost": 150,
+      "monthly_support_cost": 200,
+      "gross_hours_removed": 75,
+      "additional_review_hours": 15
+    },
+    "B": {
+      "name": "Connected workflow with approval queue",
+      "setup_hours": 80,
+      "data_cleanup_hours": 30,
+      "testing_training_hours": 40,
+      "implementation_months": 2,
+      "monthly_tools_cost": 300,
+      "monthly_support_cost": 500,
+      "gross_hours_removed": 140,
+      "additional_review_hours": 30
+    },
+    "C": {
+      "name": "Custom finance platform",
+      "setup_hours": 260,
+      "data_cleanup_hours": 60,
+      "testing_training_hours": 80,
+      "implementation_months": 4,
+      "monthly_tools_cost": 700,
+      "monthly_support_cost": 1000,
+      "gross_hours_removed": 200,
+      "additional_review_hours": 50
+    }
+  }
+}

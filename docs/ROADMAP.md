@@ -12,7 +12,8 @@ The goal is to turn reusable finance workflow specifications into demonstrable, 
 | Version history | Earlier and current collections retained | [Version 1](../Version_1/README.md), [Version 2](../Version_2/README.md) |
 | Onboarding | Quick-start instructions and engagement/review templates | [Quick start](QUICK_START.md), [engagement brief](../templates/ENGAGEMENT_BRIEF.md), [review record](../templates/REVIEW_RECORD.md) |
 | Introductory demonstration | One-month synthetic revenue, resource, cost, and scenario example with expected arithmetic | [Planning example](../examples/revenue-led-planning/README.md) |
-| Validation | Workflow-level notes vary; introductory example arithmetic can be checked against source CSVs | Individual playbooks and example files |
+| Consulting business case | Synthetic comparison of three AI approaches with costs, cash/capacity benefits, rollout-adjusted payback, sensitivity, and review controls | [Consulting case and reproducible calculator](../examples/ai-implementation-business-case/README.md) |
+| Validation | Workflow-level notes vary; planning arithmetic can be checked against source CSVs; consulting-case calculations can be reproduced with Python | Individual playbooks and example files |
 | Integrated execution | End-to-end client acceptance and a common execution layer remain pending | Milestones below |
 
 ## Milestones

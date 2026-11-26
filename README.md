@@ -8,7 +8,7 @@ This repository contains reusable Markdown workflow specifications for finance t
 
 **Project stage:** workflow MVP · **Start here:** Version 2 · **Validation:** individual workflow checks vary; integrated client acceptance remains pending.
 
-[Quick start](docs/QUICK_START.md) · [Workflow catalog](Version_2/README.md) · [Worked example](examples/revenue-led-planning/README.md) · [Roadmap](docs/ROADMAP.md)
+[Quick start](docs/QUICK_START.md) · [Workflow catalog](Version_2/README.md) · [Planning example](examples/revenue-led-planning/README.md) · [Consulting case](examples/ai-implementation-business-case/README.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Why this project
 
@@ -45,6 +45,8 @@ The approach is built around three outcomes:
 
 For a small introduction, use the [synthetic revenue-led planning example](examples/revenue-led-planning/README.md). It includes Sales inputs, departmental costs, scenario assumptions, and expected results.
 
+For an implementation decision, read the [synthetic AI consulting case](examples/ai-implementation-business-case/README.md): three approaches, estimated costs and benefits, cash payback, sensitivity analysis, review controls, and a phased recommendation. An editable assumptions file and a Python calculator reproduce the figures.
+
 ## How the workflows connect
 
 ```mermaid
@@ -78,7 +80,7 @@ Keep a management target separate from an evidence-supported forecast. A profita
 | [docs/QUICK_START.md](docs/QUICK_START.md) | Practical instructions for running and reviewing a workflow |
 | [docs/ROADMAP.md](docs/ROADMAP.md) | Current capabilities, remaining gaps, and pilot milestones |
 | [templates/](templates/ENGAGEMENT_BRIEF.md) | Reusable engagement brief and review record |
-| [examples/](examples/revenue-led-planning/README.md) | Synthetic planning walkthrough with expected results |
+| [Planning example](examples/revenue-led-planning/README.md) / [Consulting case](examples/ai-implementation-business-case/README.md) | Synthetic finance and implementation-economics demonstrations |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to propose and document improvements |
 
 ## Review and readiness
@@ -94,4 +96,3 @@ Client-specific data belongs in an approved private workspace. Public examples i
 Developed by [Xiaowen (Xavier) Chen](https://github.com/Xiaowen-CHEN-Learner) as part of **AI for Finance Department**, a project exploring practical AI implementation across the finance function.
 
 Suggestions and reproducible workflow feedback are welcome through [GitHub Issues](https://github.com/Xiaowen-CHEN-Learner/AI-for-Finance-Department/issues) and pull requests. See [contribution guidance](CONTRIBUTING.md).
-
