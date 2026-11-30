@@ -1,0 +1,45 @@
+name: Month-end close example
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "examples/harbor-month-end-close/**"
+      - "examples/ai-implementation-business-case/**"
+      - "Version_1/**"
+      - "Version_2/**"
+      - ".github/workflows/harbor-close.yml"
+  pull_request:
+    paths:
+      - "examples/harbor-month-end-close/**"
+      - "examples/ai-implementation-business-case/**"
+      - "Version_1/**"
+      - "Version_2/**"
+      - ".github/workflows/harbor-close.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    defaults:
+      run:
+        working-directory: examples/harbor-month-end-close
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Tests
+        run: python -m unittest discover tests
+      - name: The worked example is reproduced byte for byte
+        run: python run_close.py --check
+      - name: The fact list agrees with an independent recomputation
+        run: python verify_facts.py --quiet
+      - name: The evaluation is reproduced byte for byte
+        run: python run_evaluation.py --check
