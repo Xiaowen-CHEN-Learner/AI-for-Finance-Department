@@ -1,0 +1,13 @@
+line_id,line,actual_usd,budget_usd,variance_usd,variance_pct,assessment
+REV_ADV,Revenue: Advisory,3726097.78,3822251.00,-96153.22,-2.5%,unfavourable
+REV_ANL,Revenue: Analytics,2128679.06,2001323.50,127355.56,6.4%,favourable
+REV,Revenue,5854776.84,5823574.50,31202.34,0.5%,favourable
+DC,Delivery cost,2786589.11,2725424.80,61164.31,2.2%,unfavourable
+GM,Gross margin,3068187.73,3098149.70,-29961.97,-1.0%,unfavourable
+OPEX_SALES,Sales,538449.92,532710.00,5739.92,1.1%,unfavourable
+OPEX_FINANCE,Finance,334209.60,366930.00,-32720.40,-8.9%,favourable
+OPEX_PEOPLE,People,213364.12,211050.00,2314.12,1.1%,unfavourable
+OPEX_IT,IT,351519.38,330030.00,21489.38,6.5%,unfavourable
+OPEX_MGMT,Management,513519.46,509220.00,4299.46,0.8%,unfavourable
+OPEX,Operating expenses,1951062.48,1949940.00,1122.48,0.1%,unfavourable
+EBITDA,EBITDA,1117125.26,1148209.70,-31084.44,-2.7%,unfavourable

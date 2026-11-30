@@ -1,0 +1,6 @@
+source_id,entity_id,status,source_profile_version,data_rows,non_data_rows,sha256
+HBS-US_sales_2027-09.csv,HBS-US,read,US-1,13,3,bc019fd70ffaf7c8433731f4e514b1acec3287475dfd114d2347690db3458104
+HBS-US_costs_2027-09.csv,HBS-US,read,US-1,25,3,a7ceae4fd352856e85ed8aded939b09983b1ee538197e361db9715c4605fac78
+HBS-EU_verkopen_2027-09.csv,HBS-EU,read,EU-1,12,1,20c56dcf61ce67f13545145a22fb333e4f7db02e80b12dde1de690908720eb9b
+HBS-EU_kosten_2027-09.csv,HBS-EU,read,EU-1,23,1,8f0864ab1d886a4df274999ce3528e029b9e4e9987526d4da56d8aa324863986
+HBS-AN_month_end_2027-09.csv,HBS-AN,read,AN-1,28,9,59b532269871f7062aa33a078e4ee9cb000136dc008482440d19e801fec3d055

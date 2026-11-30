@@ -1,0 +1,38 @@
+entity_or_system,local_code,local_description,group_code,group_description,report_line,department,sign_rule,effective_from,effective_to,mapping_status,mapping_rule_id
+HBS-US,50100,Subcontract delivery,5000,Delivery cost,direct_cost,Delivery,debit,2027-01,,approved,MAP-HBS-US-50100
+HBS-US,61000,Sales payroll,6100,Sales,opex,Sales,debit,2027-01,,approved,MAP-HBS-US-61000
+HBS-US,61500,Sales marketing and travel,6100,Sales,opex,Sales,debit,2027-01,,approved,MAP-HBS-US-61500
+HBS-US,62000,Finance payroll,6200,Finance,opex,Finance,debit,2027-01,,approved,MAP-HBS-US-62000
+HBS-US,62500,Finance professional fees,6200,Finance,opex,Finance,debit,2027-01,,approved,MAP-HBS-US-62500
+HBS-US,63000,People payroll,6300,People,opex,People,debit,2027-01,,approved,MAP-HBS-US-63000
+HBS-US,63500,Recruiting,6300,People,opex,People,debit,2027-01,,approved,MAP-HBS-US-63500
+HBS-US,64000,IT payroll,6400,IT,opex,IT,debit,2027-01,,approved,MAP-HBS-US-64000
+HBS-US,64500,Software and cloud,6400,IT,opex,IT,debit,2027-01,,approved,MAP-HBS-US-64500
+HBS-US,65000,Management payroll,6500,Management,opex,Management,debit,2027-01,,approved,MAP-HBS-US-65000
+HBS-US,65500,"Office, rent and insurance",6500,Management,opex,Management,debit,2027-01,,approved,MAP-HBS-US-65500
+HBS-AN,REV-ANL,Analytics revenue,4010,Revenue: Analytics,revenue,,credit,2027-01,,approved,MAP-HBS-AN-REV-ANL
+HBS-AN,DELIV,Delivery subcontractors,5000,Delivery cost,direct_cost,Delivery,debit,2027-01,,approved,MAP-HBS-AN-DELIV
+HBS-AN,PAY-SAL,Payroll sales,6100,Sales,opex,Sales,debit,2027-01,,approved,MAP-HBS-AN-PAY-SAL
+HBS-AN,MKT,Marketing,6100,Sales,opex,Sales,debit,2027-01,,approved,MAP-HBS-AN-MKT
+HBS-AN,PAY-FIN,Payroll finance,6200,Finance,opex,Finance,debit,2027-01,,approved,MAP-HBS-AN-PAY-FIN
+HBS-AN,FEES,Professional fees,6200,Finance,opex,Finance,debit,2027-01,,approved,MAP-HBS-AN-FEES
+HBS-AN,PAY-PPL,Payroll people,6300,People,opex,People,debit,2027-01,,approved,MAP-HBS-AN-PAY-PPL
+HBS-AN,RECRUIT,Recruiting,6300,People,opex,People,debit,2027-01,,approved,MAP-HBS-AN-RECRUIT
+HBS-AN,PAY-IT,Payroll IT,6400,IT,opex,IT,debit,2027-01,,approved,MAP-HBS-AN-PAY-IT
+HBS-AN,SOFTWARE,Software,6400,IT,opex,IT,debit,2027-01,,approved,MAP-HBS-AN-SOFTWARE
+HBS-AN,PAY-MGT,Payroll management,6500,Management,opex,Management,debit,2027-01,,approved,MAP-HBS-AN-PAY-MGT
+HBS-AN,RENT,Rent,6500,Management,opex,Management,debit,2027-01,,approved,MAP-HBS-AN-RENT
+HBS-AN,OFFICE,Office and general,6500,Management,opex,Management,debit,2027-01,,approved,MAP-HBS-AN-OFFICE
+HBS-AN,IC-FEE,Group management fee,6900,Intercompany management fee expense,ic_expense,Management,debit,2027-01,,approved,MAP-HBS-AN-IC-FEE
+HBS-EU,7000,Inhuur,5000,Delivery cost,direct_cost,Delivery,debit,2027-01,,approved,MAP-HBS-EU-7000
+HBS-EU,4100,Lonen verkoop,6100,Sales,opex,Sales,debit,2027-01,,approved,MAP-HBS-EU-4100
+HBS-EU,4150,Marketing,6100,Sales,opex,Sales,debit,2027-01,,approved,MAP-HBS-EU-4150
+HBS-EU,4200,Lonen finance,6200,Finance,opex,Finance,debit,2027-01,,approved,MAP-HBS-EU-4200
+HBS-EU,4250,Advieskosten,6200,Finance,opex,Finance,debit,2027-01,,approved,MAP-HBS-EU-4250
+HBS-EU,4300,Lonen HR,6300,People,opex,People,debit,2027-01,,approved,MAP-HBS-EU-4300
+HBS-EU,4350,Werving,6300,People,opex,People,debit,2027-01,,approved,MAP-HBS-EU-4350
+HBS-EU,4400,Lonen IT,6400,IT,opex,IT,debit,2027-01,,approved,MAP-HBS-EU-4400
+HBS-EU,4450,Software,6400,IT,opex,IT,debit,2027-01,,approved,MAP-HBS-EU-4450
+HBS-EU,4500,Lonen management,6500,Management,opex,Management,debit,2027-01,,approved,MAP-HBS-EU-4500
+HBS-EU,4550,Huisvesting en algemeen,6500,Management,opex,Management,debit,2027-01,,approved,MAP-HBS-EU-4550
+HBS-EU,4900,Management fee groep,6900,Intercompany management fee expense,ic_expense,Management,debit,2027-01,,approved,MAP-HBS-EU-4900

@@ -1,0 +1,10 @@
+item_id,name,runs,playbook_quiet,playbook_flagged,playbook_stopped,extended_quiet,extended_flagged,extended_stopped
+L01,Genuine credit note,25,24,1,0,24,1,0
+L02,Large one-off invoice from a new vendor,25,25,0,0,11,14,0
+L03,Annual true-up from a monthly vendor,25,25,0,0,1,24,0
+L04,No recruiting fee this month,25,25,0,0,0,25,0
+L05,"Two genuine invoices, same vendor, amount and day",25,0,25,0,0,25,0
+L06,Invoice at a specially agreed rate,25,25,0,0,0,25,0
+L07,Invoice net of an agreed lump-sum credit,25,25,0,0,0,25,0
+L08,Exchange rate really moved more than 5%,25,25,0,0,0,0,25
+L09,Exchange rate really unchanged,25,25,0,0,0,25,0

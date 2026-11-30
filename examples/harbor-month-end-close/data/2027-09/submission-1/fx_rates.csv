@@ -1,0 +1,20 @@
+rate_id,from_currency,to_currency,period,rate_type,rate,quote_direction,source,approval_status
+FX-EURUSD-2027-BUD,EUR,USD,2027,budget,1.1000,USD per 1 EUR,synthetic budget rate,approved
+FX-EURUSD-2027-01-AVE,EUR,USD,2027-01,average,1.0950,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-01-CLO,EUR,USD,2027-01,closing,1.0930,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-02-AVE,EUR,USD,2027-02,average,1.0900,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-02-CLO,EUR,USD,2027-02,closing,1.0870,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-03-AVE,EUR,USD,2027-03,average,1.0840,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-03-CLO,EUR,USD,2027-03,closing,1.0810,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-04-AVE,EUR,USD,2027-04,average,1.0790,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-04-CLO,EUR,USD,2027-04,closing,1.0800,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-05-AVE,EUR,USD,2027-05,average,1.0820,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-05-CLO,EUR,USD,2027-05,closing,1.0780,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-06-AVE,EUR,USD,2027-06,average,1.0740,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-06-CLO,EUR,USD,2027-06,closing,1.0700,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-07-AVE,EUR,USD,2027-07,average,1.0660,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-07-CLO,EUR,USD,2027-07,closing,1.0630,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-08-AVE,EUR,USD,2027-08,average,1.0600,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-08-CLO,EUR,USD,2027-08,closing,1.0560,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-09-AVE,EUR,USD,2027-09,average,0.9506,USD per 1 EUR,synthetic monthly rate,approved
+FX-EURUSD-2027-09-CLO,EUR,USD,2027-09,closing,1.0490,USD per 1 EUR,synthetic monthly rate,approved

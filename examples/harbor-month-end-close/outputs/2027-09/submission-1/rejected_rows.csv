@@ -1,0 +1,4 @@
+source_id,source_row,business_key,error_codes,failed_fields,source_amount,retained_row,raw_row,resolution_owner,status
+HBS-EU_verkopen_2027-09.csv,6,HBS-EU|F2709004,DUPLICATE_EXACT,doc_no,20865.00,HBS-EU_verkopen_2027-09.csv:5,"F2709004 | 30-09-2027 | CLIENT 11 TECHNOLOGY B.V. | Advies | 107 | 195,00 | 20.865,00 | EUR | F",Finance reviewer,open
+HBS-AN_month_end_2027-09.csv,20,HBS-AN|B2709004,ACCOUNT_UNMAPPED,account,16896.00,,B2709004 | 2027-09-30 | INV | Vendor 32 Delivery | MISC | 192 hrs | 88.00 | 16896.00,Authorized accountant,open
+HBS-AN_month_end_2027-09.csv,37,HBS-AN|B2709021,PERIOD_INELIGIBLE,posting_date,2000.00,,B2709021 | 2027-10-05 | INV | Vendor 44 Data Tools | SOFTWARE |  |  | 2000.00,Controller,open

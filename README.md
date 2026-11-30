@@ -8,7 +8,7 @@ This repository contains reusable Markdown workflow specifications for finance t
 
 **Project stage:** workflow MVP · **Start here:** Version 2 · **Validation:** individual workflow checks vary; integrated client acceptance remains pending.
 
-[Quick start](docs/QUICK_START.md) · [Workflow catalog](Version_2/README.md) · [Planning example](examples/revenue-led-planning/README.md) · [Consulting case](examples/ai-implementation-business-case/README.md) · [Roadmap](docs/ROADMAP.md)
+[Quick start](docs/QUICK_START.md) · [Workflow catalog](Version_2/README.md) · [Planning example](examples/revenue-led-planning/README.md) · [Consulting case](examples/ai-implementation-business-case/README.md) · [Month-end close, measured](examples/harbor-month-end-close/README.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Why this project
 
@@ -47,6 +47,8 @@ For a small introduction, use the [synthetic revenue-led planning example](examp
 
 For an implementation decision, read the [synthetic AI consulting case](examples/ai-implementation-business-case/README.md): three approaches, estimated costs and benefits, cash payback, sensitivity analysis, review controls, and a phased recommendation. An editable assumptions file and a Python calculator reproduce the figures.
 
+For an end-to-end run, read the [synthetic month-end close](examples/harbor-month-end-close/README.md). It takes one fictional three-entity group through format alignment, consolidation, variance analysis and board reporting in code, then measures the result: which planted errors the controls catch and miss, what the added checks cost in review, and whether each figure in the AI-written commentary traces to the ledger. No person has been timed and no professional has reviewed it; its [results](examples/harbor-month-end-close/RESULTS.md) say what has and has not been shown.
+
 ## How the workflows connect
 
 ```mermaid
@@ -81,6 +83,7 @@ Keep a management target separate from an evidence-supported forecast. A profita
 | [docs/ROADMAP.md](docs/ROADMAP.md) | Current capabilities, remaining gaps, and pilot milestones |
 | [templates/](templates/ENGAGEMENT_BRIEF.md) | Reusable engagement brief and review record |
 | [Planning example](examples/revenue-led-planning/README.md) / [Consulting case](examples/ai-implementation-business-case/README.md) | Synthetic finance and implementation-economics demonstrations |
+| [Month-end close, measured](examples/harbor-month-end-close/README.md) | One synthetic group run through four workflows end to end, with planted-error tests and [results](examples/harbor-month-end-close/RESULTS.md) |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to propose and document improvements |
 
 ## Review and readiness

@@ -1,0 +1,31 @@
+period,line_id,line,forecast_usd,basis
+2027-10,REV,Revenue,679677.38,run-rate reforecast
+2027-10,DC,Delivery cost,327610.69,run-rate reforecast
+2027-10,GM,Gross margin,352066.70,run-rate reforecast
+2027-10,OPEX_SALES,Sales,59408.27,run-rate reforecast
+2027-10,OPEX_FINANCE,Finance,38032.68,run-rate reforecast
+2027-10,OPEX_PEOPLE,People,22238.60,run-rate reforecast
+2027-10,OPEX_IT,IT,36280.39,run-rate reforecast
+2027-10,OPEX_MGMT,Management,56878.28,run-rate reforecast
+2027-10,OPEX,Operating expenses,212838.22,run-rate reforecast
+2027-10,EBITDA,EBITDA,139228.48,run-rate reforecast
+2027-11,REV,Revenue,672886.84,run-rate reforecast
+2027-11,DC,Delivery cost,324316.49,run-rate reforecast
+2027-11,GM,Gross margin,348570.35,run-rate reforecast
+2027-11,OPEX_SALES,Sales,59408.27,run-rate reforecast
+2027-11,OPEX_FINANCE,Finance,38032.68,run-rate reforecast
+2027-11,OPEX_PEOPLE,People,22238.60,run-rate reforecast
+2027-11,OPEX_IT,IT,36280.39,run-rate reforecast
+2027-11,OPEX_MGMT,Management,56878.28,run-rate reforecast
+2027-11,OPEX,Operating expenses,212838.22,run-rate reforecast
+2027-11,EBITDA,EBITDA,135732.13,run-rate reforecast
+2027-12,REV,Revenue,602130.55,run-rate reforecast
+2027-12,DC,Delivery cost,290227.14,run-rate reforecast
+2027-12,GM,Gross margin,311903.41,run-rate reforecast
+2027-12,OPEX_SALES,Sales,59408.27,run-rate reforecast
+2027-12,OPEX_FINANCE,Finance,38032.68,run-rate reforecast
+2027-12,OPEX_PEOPLE,People,22238.60,run-rate reforecast
+2027-12,OPEX_IT,IT,36280.39,run-rate reforecast
+2027-12,OPEX_MGMT,Management,56878.28,run-rate reforecast
+2027-12,OPEX,Operating expenses,212838.22,run-rate reforecast
+2027-12,EBITDA,EBITDA,99065.19,run-rate reforecast

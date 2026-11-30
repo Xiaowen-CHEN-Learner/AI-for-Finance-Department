@@ -1,0 +1,6 @@
+source_id,encoding,delimiter,date_formats,decimal_separator,thousands_separator,amount_convention,revenue_sign_in_source,ledger_sign
+HBS-US_sales_2027-09.csv,utf-8,",",%m/%d/%Y,.,",",parentheses_credit,1,"debit positive, credit negative"
+HBS-US_costs_2027-09.csv,utf-8,",",%m/%d/%Y,.,",",parentheses_credit,1,"debit positive, credit negative"
+HBS-EU_verkopen_2027-09.csv,utf-8-sig,;,%d-%m-%Y,",",.,signed,1,"debit positive, credit negative"
+HBS-EU_kosten_2027-09.csv,utf-8-sig,;,%d-%m-%Y,",",.,separate_dr_cr,1,"debit positive, credit negative"
+HBS-AN_month_end_2027-09.csv,utf-8,",",%Y-%m-%d,.,,signed,-1,"debit positive, credit negative"

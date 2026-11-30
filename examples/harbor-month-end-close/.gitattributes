@@ -1,0 +1,4 @@
+config/** -text
+data/** -text
+outputs/** -text
+evaluation/** -text

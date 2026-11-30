@@ -1,0 +1,64 @@
+{
+  "run_id": "HARBOR-2027-09-S2",
+  "workflow_version": "0.2.0",
+  "client_id": "HARBOR-SYNTHETIC",
+  "synthetic": true,
+  "entity_ids": [
+    "HBS-US",
+    "HBS-AN",
+    "HBS-EU"
+  ],
+  "reporting_period": "2027-09",
+  "run_timestamp": null,
+  "run_timestamp_note": "Left empty so that a rerun reproduces this folder byte for byte.",
+  "controls": "extended",
+  "release_status": "Prepared \u2014 awaiting finance review",
+  "result_digest": "540c97de12b0d580b2772bc07c176baae86a7e9197025bc9600db5de66aa9a4a",
+  "inputs": {
+    "HBS-US_sales_2027-09.csv": "bc019fd70ffaf7c8433731f4e514b1acec3287475dfd114d2347690db3458104",
+    "HBS-US_costs_2027-09.csv": "a7ceae4fd352856e85ed8aded939b09983b1ee538197e361db9715c4605fac78",
+    "HBS-EU_verkopen_2027-09.csv": "20c56dcf61ce67f13545145a22fb333e4f7db02e80b12dde1de690908720eb9b",
+    "HBS-EU_kosten_2027-09.csv": "8f0864ab1d886a4df274999ce3528e029b9e4e9987526d4da56d8aa324863986",
+    "HBS-AN_month_end_2027-09.csv": "59b532269871f7062aa33a078e4ee9cb000136dc008482440d19e801fec3d055"
+  },
+  "source_profile_versions": {
+    "HBS-US": "US-1",
+    "HBS-EU": "EU-1",
+    "HBS-AN": "AN-1"
+  },
+  "approved_budget_version": "v2",
+  "exception_counts": {
+    "blocking": 0,
+    "reject": 0,
+    "review": 0,
+    "warning": 2
+  },
+  "exception_code_origins": [
+    "playbook"
+  ],
+  "controls_failed": [],
+  "limitations": [
+    "Synthetic data",
+    "Income statement to EBITDA only",
+    "No reviewer sign-off exists for this output"
+  ],
+  "outputs": {
+    "00_Read_Me.md": "f7be292ef1b41dba7a18cd21f05827a783e10b2807180af0a91f871474181312",
+    "01_Source_Register.csv": "a464ba5b6ad25100370e7cb41aef60a4e7ff3c134f89c4988195a5285cc18bdd",
+    "02_Config.csv": "1d8b7ad9290f96487b3223947292eb1451147ab0cbcc9224607f66bc81db8e39",
+    "03_Mappings.csv": "6b0325c2440a5eb6d2d71f13f83f17991b46bad3bdf80f936cdb43686b2ae289",
+    "04_FX_Rates.csv": "4d6859b4fa3228493c8b9e55178d5fef3121e541cbc3fc2cad803294b0b0a700",
+    "05_Combined_Data.csv": "7262ef56c241d841fc57e9f2d4a9cc0c491a20bb68d40aed55b35e2ff9059dd2",
+    "06_Adjustments.csv": "6e47f3334ac922ecc98da062a105063eb9098c1e121df4b23ebec3d55cf9d9d7",
+    "07_Intercompany.csv": "eb2c711ce4efeaf14ec749cce2a890279d378a194ad8bc87e7a0b9b205a2b1d7",
+    "08_Group_Summary.csv": "3749690492e73f6d2fb826df657845b95bf96c31bceca064d59c480186956c82",
+    "09_Reconciliations.csv": "0707777fd8c40b4d7fba7eb994aecaea0ba0ea4e072827bda901e87abea2d6ed",
+    "10_Exceptions.csv": "9dc14601bf3e829109ee05002bf4a6d038c0b03cf677957d0168747985f4c3d4",
+    "11_Change_Log.csv": "2dd68b0af25e18e6b4afbef7584dc14bbb4aa6f703e90fd511aeef4032b5dbc9",
+    "rejected_rows.csv": "ca7e0c0231590f6bab9bb9647e0a7cd9cb6924375fffa3986142204e43b91263",
+    "release_controls.csv": "16cb97f7a7f413f7380f48bb48336666c065f53fc054d722a8e9ac55bd8bad27",
+    "review_record.md": "e2de24b6d03001be96e9fac95200c9e8759df189640ca5de2bc477d33d94ff20",
+    "traceability.csv": "378ee5276bc7a3d907d28dd7d0d28137f4d691d3077f4a51bc21c913f9cf4bcd",
+    "transformation_log.csv": "e194dd464179e1ac89004c3b8f6a0d8345ecc8c9f4ccab57a76b0c3a36a809ab"
+  }
+}

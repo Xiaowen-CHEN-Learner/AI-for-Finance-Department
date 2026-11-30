@@ -1,0 +1,226 @@
+seed,item_id,name,where,detail,playbook_outcome,playbook_codes,extended_outcome,extended_codes
+101,L01,Genuine credit note,HBS-AN_month_end_2027-09.csv,R2709023 credits 11 hours billed in error to C-07,quiet,,quiet,
+101,L02,Large one-off invoice from a new vendor,HBS-EU_kosten_2027-09.csv,K2709020: annual licence of 23000.00 on 4150,quiet,,flagged,OUTLIER_AMOUNT
+101,L03,Annual true-up from a monthly vendor,HBS-EU_kosten_2027-09.csv,K2709020: annual true-up of 23779.70 from Leverancier 61 Marketing,quiet,,flagged,OUTLIER_AMOUNT
+101,L04,No recruiting fee this month,HBS-US ledger,Vendor 24 Recruiting sent no invoice: nobody was hired in HBS-US this month,quiet,,flagged,RECURRING_MISSING
+101,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 28 Insurance sent AP-2709-017 and AP-2709-024 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+101,L06,Invoice at a specially agreed rate,HBS-AN_month_end_2027-09.csv,R2709004 billed at 164.50: a project rate agreed with C-07,quiet,,flagged,RATE_CARD_DEVIATION
+101,L07,Invoice net of an agreed lump-sum credit,HBS-EU_verkopen_2027-09.csv,F2709009 is net of a 200 goodwill credit agreed with C-13,quiet,,flagged,LINE_ARITHMETIC
+101,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9964, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+101,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+102,L01,Genuine credit note,HBS-EU_verkopen_2027-09.csv,F2709013 credits 13 hours billed in error to C-12,quiet,,quiet,
+102,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709026: annual licence of 8000.00 on SOFTWARE,quiet,,quiet,
+102,L03,Annual true-up from a monthly vendor,HBS-EU_kosten_2027-09.csv,K2709023: annual true-up of 6846.00 from Leverancier 63 Werving,quiet,,quiet,
+102,L04,No recruiting fee this month,HBS-EU ledger,Leverancier 63 Werving sent no invoice: nobody was hired in HBS-EU this month,quiet,,flagged,RECURRING_MISSING
+102,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 25 Cloud sent AP-2709-013 and AP-2709-027 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+102,L06,Invoice at a specially agreed rate,HBS-EU_verkopen_2027-09.csv,F2709004 billed at 183.30: a project rate agreed with C-11,quiet,,flagged,RATE_CARD_DEVIATION
+102,L07,Invoice net of an agreed lump-sum credit,HBS-EU_verkopen_2027-09.csv,F2709005 is net of a 400 goodwill credit agreed with C-11,quiet,,flagged,LINE_ARITHMETIC
+102,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9858, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+102,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+103,L01,Genuine credit note,HBS-EU_verkopen_2027-09.csv,F2709013 credits 10 hours billed in error to C-11,quiet,,quiet,
+103,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709025: annual licence of 24000.00 on RECRUIT,quiet,,flagged,OUTLIER_AMOUNT
+103,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-024: annual true-up of 40996.00 from Vendor 23 Accounting,quiet,,flagged,OUTLIER_AMOUNT
+103,L04,No recruiting fee this month,HBS-AN ledger,Vendor 43 Recruiting sent no invoice: nobody was hired in HBS-AN this month,quiet,,flagged,RECURRING_MISSING
+103,L05,"Two genuine invoices, same vendor, amount and day",HBS-AN_month_end_2027-09.csv,Vendor 46 Property sent B2709015 and B2709025 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+103,L06,Invoice at a specially agreed rate,HBS-EU_verkopen_2027-09.csv,F2709007 billed at 173.90: a project rate agreed with C-12,quiet,,flagged,RATE_CARD_DEVIATION
+103,L07,Invoice net of an agreed lump-sum credit,HBS-AN_month_end_2027-09.csv,R2709004 is net of a 400 goodwill credit agreed with C-07,quiet,,flagged,LINE_ARITHMETIC
+103,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 1.1236, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+103,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+104,L01,Genuine credit note,HBS-EU_verkopen_2027-09.csv,F2709013 credits 8 hours billed in error to C-11,quiet,,quiet,
+104,L02,Large one-off invoice from a new vendor,HBS-US_costs_2027-09.csv,AP-2709-025: annual licence of 9000.00 on 61500,quiet,,quiet,
+104,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-025: annual true-up of 35053.20 from Vendor 21 Marketing,quiet,,flagged,OUTLIER_AMOUNT
+104,L04,No recruiting fee this month,HBS-AN ledger,Vendor 43 Recruiting sent no invoice: nobody was hired in HBS-AN this month,quiet,,flagged,RECURRING_MISSING
+104,L05,"Two genuine invoices, same vendor, amount and day",HBS-AN_month_end_2027-09.csv,Vendor 46 Property sent B2709015 and B2709022 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+104,L06,Invoice at a specially agreed rate,HBS-US_sales_2027-09.csv,SI-2709-010 billed at 202.10: a project rate agreed with C-05,quiet,,flagged,RATE_CARD_DEVIATION
+104,L07,Invoice net of an agreed lump-sum credit,HBS-AN_month_end_2027-09.csv,R2709003 is net of a 300 goodwill credit agreed with C-07,quiet,,flagged,LINE_ARITHMETIC
+104,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9858, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+104,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+105,L01,Genuine credit note,HBS-EU_verkopen_2027-09.csv,F2709013 credits 9 hours billed in error to C-11,quiet,,quiet,
+105,L02,Large one-off invoice from a new vendor,HBS-US_costs_2027-09.csv,AP-2709-025: annual licence of 12000.00 on 61500,quiet,,quiet,
+105,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-025: annual true-up of 40176.00 from Vendor 23 Accounting,quiet,,flagged,OUTLIER_AMOUNT
+105,L04,No recruiting fee this month,HBS-AN ledger,Vendor 43 Recruiting sent no invoice: nobody was hired in HBS-AN this month,quiet,,flagged,RECURRING_MISSING
+105,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 28 Insurance sent AP-2709-017 and AP-2709-025 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+105,L06,Invoice at a specially agreed rate,HBS-AN_month_end_2027-09.csv,R2709003 billed at 164.50: a project rate agreed with C-07,quiet,,flagged,RATE_CARD_DEVIATION
+105,L07,Invoice net of an agreed lump-sum credit,HBS-AN_month_end_2027-09.csv,R2709008 is net of a 300 goodwill credit agreed with C-09,quiet,,flagged,LINE_ARITHMETIC
+105,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9964, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+105,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+106,L01,Genuine credit note,HBS-US_sales_2027-09.csv,SI-2709-014 credits 12 hours billed in error to C-03,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+106,L02,Large one-off invoice from a new vendor,HBS-EU_kosten_2027-09.csv,K2709019: annual licence of 26000.00 on 4350,quiet,,flagged,OUTLIER_AMOUNT
+106,L03,Annual true-up from a monthly vendor,HBS-AN_month_end_2027-09.csv,B2709023: annual true-up of 6244.00 from Vendor 43 Recruiting,quiet,,flagged,OUTLIER_AMOUNT
+106,L04,No recruiting fee this month,HBS-EU ledger,Leverancier 63 Werving sent no invoice: nobody was hired in HBS-EU this month,quiet,,flagged,RECURRING_MISSING
+106,L05,"Two genuine invoices, same vendor, amount and day",HBS-AN_month_end_2027-09.csv,Vendor 46 Property sent B2709015 and B2709023 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+106,L06,Invoice at a specially agreed rate,HBS-US_sales_2027-09.csv,SI-2709-007 billed at 188.00: a project rate agreed with C-04,quiet,,flagged,RATE_CARD_DEVIATION
+106,L07,Invoice net of an agreed lump-sum credit,HBS-EU_verkopen_2027-09.csv,F2709001 is net of a 500 goodwill credit agreed with C-10,quiet,,flagged,LINE_ARITHMETIC
+106,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9858, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+106,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+107,L01,Genuine credit note,HBS-AN_month_end_2027-09.csv,R2709025 credits 9 hours billed in error to C-09,quiet,,quiet,
+107,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709025: annual licence of 17000.00 on SOFTWARE,quiet,,flagged,OUTLIER_AMOUNT
+107,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-024: annual true-up of 22974.00 from Vendor 24 Recruiting,quiet,,flagged,OUTLIER_AMOUNT
+107,L04,No recruiting fee this month,HBS-EU ledger,Leverancier 63 Werving sent no invoice: nobody was hired in HBS-EU this month,quiet,,flagged,RECURRING_MISSING
+107,L05,"Two genuine invoices, same vendor, amount and day",HBS-EU_kosten_2027-09.csv,Leverancier 64 Software sent K2709012 and K2709021 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+107,L06,Invoice at a specially agreed rate,HBS-EU_verkopen_2027-09.csv,F2709001 billed at 171.46: a project rate agreed with C-10,quiet,,flagged,RATE_CARD_DEVIATION
+107,L07,Invoice net of an agreed lump-sum credit,HBS-AN_month_end_2027-09.csv,R2709004 is net of a 500 goodwill credit agreed with C-07,quiet,,flagged,LINE_ARITHMETIC
+107,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9858, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+107,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+108,L01,Genuine credit note,HBS-AN_month_end_2027-09.csv,R2709025 credits 15 hours billed in error to C-09,quiet,,quiet,
+108,L02,Large one-off invoice from a new vendor,HBS-EU_kosten_2027-09.csv,K2709020: annual licence of 22000.00 on 4350,quiet,,flagged,OUTLIER_AMOUNT
+108,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-023: annual true-up of 39888.00 from Vendor 23 Accounting,quiet,,flagged,OUTLIER_AMOUNT
+108,L04,No recruiting fee this month,HBS-AN ledger,Vendor 43 Recruiting sent no invoice: nobody was hired in HBS-AN this month,quiet,,flagged,RECURRING_MISSING
+108,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 25 Cloud sent AP-2709-013 and AP-2709-023 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+108,L06,Invoice at a specially agreed rate,HBS-AN_month_end_2027-09.csv,R2709003 billed at 164.50: a project rate agreed with C-07,quiet,,flagged,RATE_CARD_DEVIATION
+108,L07,Invoice net of an agreed lump-sum credit,HBS-AN_month_end_2027-09.csv,R2709003 is net of a 100 goodwill credit agreed with C-07,quiet,,flagged,LINE_ARITHMETIC
+108,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 1.1342, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+108,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+109,L01,Genuine credit note,HBS-EU_verkopen_2027-09.csv,F2709013 credits 6 hours billed in error to C-10,quiet,,quiet,
+109,L02,Large one-off invoice from a new vendor,HBS-US_costs_2027-09.csv,AP-2709-025: annual licence of 14000.00 on 64500,quiet,,quiet,
+109,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-025: annual true-up of 29892.00 from Vendor 23 Accounting,quiet,,flagged,OUTLIER_AMOUNT
+109,L04,No recruiting fee this month,HBS-EU ledger,Leverancier 63 Werving sent no invoice: nobody was hired in HBS-EU this month,quiet,,flagged,RECURRING_MISSING
+109,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 28 Insurance sent AP-2709-017 and AP-2709-025 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+109,L06,Invoice at a specially agreed rate,HBS-EU_verkopen_2027-09.csv,F2709008 billed at 173.90: a project rate agreed with C-12,quiet,,flagged,RATE_CARD_DEVIATION
+109,L07,Invoice net of an agreed lump-sum credit,HBS-EU_verkopen_2027-09.csv,F2709012 is net of a 400 goodwill credit agreed with C-14,quiet,,flagged,LINE_ARITHMETIC
+109,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 1.1236, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+109,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+110,L01,Genuine credit note,HBS-AN_month_end_2027-09.csv,R2709023 credits 6 hours billed in error to C-08,quiet,,quiet,
+110,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709023: annual licence of 9000.00 on FEES,quiet,,flagged,OUTLIER_AMOUNT
+110,L03,Annual true-up from a monthly vendor,HBS-EU_kosten_2027-09.csv,K2709021: annual true-up of 21478.80 from Leverancier 61 Marketing,quiet,,flagged,OUTLIER_AMOUNT
+110,L04,No recruiting fee this month,HBS-US ledger,Vendor 24 Recruiting sent no invoice: nobody was hired in HBS-US this month,quiet,,flagged,RECURRING_MISSING
+110,L05,"Two genuine invoices, same vendor, amount and day",HBS-EU_kosten_2027-09.csv,Leverancier 64 Software sent K2709012 and K2709021 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+110,L06,Invoice at a specially agreed rate,HBS-AN_month_end_2027-09.csv,R2709005 billed at 187.53: a project rate agreed with C-08,quiet,,flagged,RATE_CARD_DEVIATION
+110,L07,Invoice net of an agreed lump-sum credit,HBS-AN_month_end_2027-09.csv,R2709008 is net of a 400 goodwill credit agreed with C-09,quiet,,flagged,LINE_ARITHMETIC
+110,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 1.1342, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+110,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+111,L01,Genuine credit note,HBS-EU_verkopen_2027-09.csv,F2709013 credits 6 hours billed in error to C-11,quiet,,quiet,
+111,L02,Large one-off invoice from a new vendor,HBS-US_costs_2027-09.csv,AP-2709-025: annual licence of 30000.00 on 64500,quiet,,quiet,
+111,L03,Annual true-up from a monthly vendor,HBS-EU_kosten_2027-09.csv,K2709018: annual true-up of 9842.40 from Leverancier 63 Werving,quiet,,flagged,OUTLIER_AMOUNT
+111,L04,No recruiting fee this month,HBS-AN ledger,Vendor 43 Recruiting sent no invoice: nobody was hired in HBS-AN this month,quiet,,flagged,RECURRING_MISSING
+111,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 25 Cloud sent AP-2709-013 and AP-2709-025 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+111,L06,Invoice at a specially agreed rate,HBS-US_sales_2027-09.csv,SI-2709-010 billed at 202.10: a project rate agreed with C-05,quiet,,flagged,RATE_CARD_DEVIATION
+111,L07,Invoice net of an agreed lump-sum credit,HBS-US_sales_2027-09.csv,SI-2709-004 is net of a 300 goodwill credit agreed with C-02,quiet,,flagged,LINE_ARITHMETIC
+111,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9964, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+111,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+112,L01,Genuine credit note,HBS-EU_verkopen_2027-09.csv,F2709013 credits 15 hours billed in error to C-10,quiet,,quiet,
+112,L02,Large one-off invoice from a new vendor,HBS-US_costs_2027-09.csv,AP-2709-024: annual licence of 20000.00 on 62500,quiet,,quiet,
+112,L03,Annual true-up from a monthly vendor,HBS-AN_month_end_2027-09.csv,B2709020: annual true-up of 18279.00 from Vendor 41 Marketing,quiet,,flagged,OUTLIER_AMOUNT
+112,L04,No recruiting fee this month,HBS-AN ledger,Vendor 43 Recruiting sent no invoice: nobody was hired in HBS-AN this month,quiet,,flagged,RECURRING_MISSING
+112,L05,"Two genuine invoices, same vendor, amount and day",HBS-EU_kosten_2027-09.csv,Leverancier 64 Software sent K2709012 and K2709021 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+112,L06,Invoice at a specially agreed rate,HBS-EU_verkopen_2027-09.csv,F2709001 billed at 171.46: a project rate agreed with C-10,quiet,,flagged,RATE_CARD_DEVIATION
+112,L07,Invoice net of an agreed lump-sum credit,HBS-US_sales_2027-09.csv,SI-2709-001 is net of a 300 goodwill credit agreed with C-01,quiet,,flagged,LINE_ARITHMETIC
+112,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9858, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+112,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+113,L01,Genuine credit note,HBS-EU_verkopen_2027-09.csv,F2709013 credits 13 hours billed in error to C-11,quiet,,quiet,
+113,L02,Large one-off invoice from a new vendor,HBS-US_costs_2027-09.csv,AP-2709-025: annual licence of 9000.00 on 63500,quiet,,quiet,
+113,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-025: annual true-up of 28344.00 from Vendor 24 Recruiting,quiet,,flagged,OUTLIER_AMOUNT
+113,L04,No recruiting fee this month,HBS-AN ledger,Vendor 43 Recruiting sent no invoice: nobody was hired in HBS-AN this month,quiet,,flagged,RECURRING_MISSING
+113,L05,"Two genuine invoices, same vendor, amount and day",HBS-EU_kosten_2027-09.csv,Leverancier 65 Vastgoed sent K2709014 and K2709023 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+113,L06,Invoice at a specially agreed rate,HBS-EU_verkopen_2027-09.csv,F2709004 billed at 183.30: a project rate agreed with C-11,quiet,,flagged,RATE_CARD_DEVIATION
+113,L07,Invoice net of an agreed lump-sum credit,HBS-EU_verkopen_2027-09.csv,F2709006 is net of a 400 goodwill credit agreed with C-11,quiet,,flagged,LINE_ARITHMETIC
+113,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9858, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+113,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+114,L01,Genuine credit note,HBS-US_sales_2027-09.csv,SI-2709-014 credits 8 hours billed in error to C-01,quiet,,quiet,
+114,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709023: annual licence of 16000.00 on SOFTWARE,quiet,,flagged,OUTLIER_AMOUNT
+114,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-023: annual true-up of 35332.50 from Vendor 23 Accounting,quiet,,flagged,OUTLIER_AMOUNT
+114,L04,No recruiting fee this month,HBS-AN ledger,Vendor 43 Recruiting sent no invoice: nobody was hired in HBS-AN this month,quiet,,flagged,RECURRING_MISSING
+114,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 26 Software sent AP-2709-014 and AP-2709-023 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+114,L06,Invoice at a specially agreed rate,HBS-AN_month_end_2027-09.csv,R2709006 billed at 187.53: a project rate agreed with C-08,quiet,,flagged,RATE_CARD_DEVIATION
+114,L07,Invoice net of an agreed lump-sum credit,HBS-US_sales_2027-09.csv,SI-2709-009 is net of a 300 goodwill credit agreed with C-05,quiet,,flagged,LINE_ARITHMETIC
+114,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 1.1342, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+114,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+115,L01,Genuine credit note,HBS-AN_month_end_2027-09.csv,R2709024 credits 14 hours billed in error to C-07,quiet,,quiet,
+115,L02,Large one-off invoice from a new vendor,HBS-US_costs_2027-09.csv,AP-2709-025: annual licence of 30000.00 on 65500,quiet,,quiet,
+115,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-025: annual true-up of 15280.50 from Vendor 22 Travel,quiet,,flagged,OUTLIER_AMOUNT
+115,L04,No recruiting fee this month,HBS-EU ledger,Leverancier 63 Werving sent no invoice: nobody was hired in HBS-EU this month,quiet,,flagged,RECURRING_MISSING
+115,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 28 Insurance sent AP-2709-017 and AP-2709-025 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+115,L06,Invoice at a specially agreed rate,HBS-US_sales_2027-09.csv,SI-2709-006 billed at 192.70: a project rate agreed with C-03,quiet,,flagged,RATE_CARD_DEVIATION
+115,L07,Invoice net of an agreed lump-sum credit,HBS-AN_month_end_2027-09.csv,R2709008 is net of a 100 goodwill credit agreed with C-09,quiet,,flagged,LINE_ARITHMETIC
+115,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9964, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+115,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+116,L01,Genuine credit note,HBS-EU_verkopen_2027-09.csv,F2709013 credits 9 hours billed in error to C-11,quiet,,quiet,
+116,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709023: annual licence of 15000.00 on FEES,quiet,,flagged,OUTLIER_AMOUNT
+116,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-022: annual true-up of 36633.60 from Vendor 21 Marketing,quiet,,flagged,OUTLIER_AMOUNT
+116,L04,No recruiting fee this month,HBS-AN ledger,Vendor 43 Recruiting sent no invoice: nobody was hired in HBS-AN this month,quiet,,flagged,RECURRING_MISSING
+116,L05,"Two genuine invoices, same vendor, amount and day",HBS-EU_kosten_2027-09.csv,Leverancier 65 Vastgoed sent K2709014 and K2709018 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+116,L06,Invoice at a specially agreed rate,HBS-EU_verkopen_2027-09.csv,F2709003 billed at 183.30: a project rate agreed with C-11,quiet,,flagged,RATE_CARD_DEVIATION
+116,L07,Invoice net of an agreed lump-sum credit,HBS-AN_month_end_2027-09.csv,R2709005 is net of a 100 goodwill credit agreed with C-08,quiet,,flagged,LINE_ARITHMETIC
+116,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 1.1236, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+116,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+117,L01,Genuine credit note,HBS-US_sales_2027-09.csv,SI-2709-014 credits 15 hours billed in error to C-01,quiet,,quiet,
+117,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709024: annual licence of 16000.00 on RECRUIT,quiet,,flagged,OUTLIER_AMOUNT
+117,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-023: annual true-up of 31282.65 from Vendor 21 Marketing,quiet,,flagged,OUTLIER_AMOUNT
+117,L04,No recruiting fee this month,HBS-US ledger,Vendor 24 Recruiting sent no invoice: nobody was hired in HBS-US this month,quiet,,flagged,RECURRING_MISSING
+117,L05,"Two genuine invoices, same vendor, amount and day",HBS-AN_month_end_2027-09.csv,Vendor 46 Property sent B2709015 and B2709024 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+117,L06,Invoice at a specially agreed rate,HBS-EU_verkopen_2027-09.csv,F2709006 billed at 150.40: a project rate agreed with C-11,quiet,,flagged,RATE_CARD_DEVIATION
+117,L07,Invoice net of an agreed lump-sum credit,HBS-US_sales_2027-09.csv,SI-2709-007 is net of a 400 goodwill credit agreed with C-04,quiet,,flagged,LINE_ARITHMETIC
+117,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 1.1342, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+117,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+118,L01,Genuine credit note,HBS-EU_verkopen_2027-09.csv,F2709013 credits 8 hours billed in error to C-10,quiet,,quiet,
+118,L02,Large one-off invoice from a new vendor,HBS-US_costs_2027-09.csv,AP-2709-024: annual licence of 25000.00 on 63500,quiet,,quiet,
+118,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-024: annual true-up of 17094.00 from Vendor 22 Travel,quiet,,flagged,OUTLIER_AMOUNT
+118,L04,No recruiting fee this month,HBS-US ledger,Vendor 24 Recruiting sent no invoice: nobody was hired in HBS-US this month,quiet,,flagged,RECURRING_MISSING
+118,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 28 Insurance sent AP-2709-017 and AP-2709-024 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+118,L06,Invoice at a specially agreed rate,HBS-US_sales_2027-09.csv,SI-2709-007 billed at 188.00: a project rate agreed with C-04,quiet,,flagged,RATE_CARD_DEVIATION
+118,L07,Invoice net of an agreed lump-sum credit,HBS-AN_month_end_2027-09.csv,R2709005 is net of a 400 goodwill credit agreed with C-08,quiet,,flagged,LINE_ARITHMETIC
+118,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9964, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+118,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+119,L01,Genuine credit note,HBS-AN_month_end_2027-09.csv,R2709026 credits 7 hours billed in error to C-09,quiet,,quiet,
+119,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709026: annual licence of 29000.00 on MKT,quiet,,quiet,
+119,L03,Annual true-up from a monthly vendor,HBS-AN_month_end_2027-09.csv,B2709026: annual true-up of 11680.80 from Vendor 42 Bookkeeping,quiet,,flagged,OUTLIER_AMOUNT
+119,L04,No recruiting fee this month,HBS-AN ledger,Vendor 43 Recruiting sent no invoice: nobody was hired in HBS-AN this month,quiet,,flagged,RECURRING_MISSING
+119,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 28 Insurance sent AP-2709-017 and AP-2709-026 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+119,L06,Invoice at a specially agreed rate,HBS-EU_verkopen_2027-09.csv,F2709009 billed at 145.70: a project rate agreed with C-13,quiet,,flagged,RATE_CARD_DEVIATION
+119,L07,Invoice net of an agreed lump-sum credit,HBS-EU_verkopen_2027-09.csv,F2709006 is net of a 500 goodwill credit agreed with C-11,quiet,,flagged,LINE_ARITHMETIC
+119,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9964, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+119,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+120,L01,Genuine credit note,HBS-AN_month_end_2027-09.csv,R2709023 credits 10 hours billed in error to C-08,quiet,,quiet,
+120,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709023: annual licence of 12000.00 on FEES,quiet,,flagged,OUTLIER_AMOUNT
+120,L03,Annual true-up from a monthly vendor,HBS-EU_kosten_2027-09.csv,K2709022: annual true-up of 27524.00 from Leverancier 61 Marketing,quiet,,flagged,OUTLIER_AMOUNT
+120,L04,No recruiting fee this month,HBS-EU ledger,Leverancier 63 Werving sent no invoice: nobody was hired in HBS-EU this month,quiet,,flagged,RECURRING_MISSING
+120,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 28 Insurance sent AP-2709-017 and AP-2709-025 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+120,L06,Invoice at a specially agreed rate,HBS-US_sales_2027-09.csv,SI-2709-004 billed at 206.80: a project rate agreed with C-02,quiet,,flagged,RATE_CARD_DEVIATION
+120,L07,Invoice net of an agreed lump-sum credit,HBS-US_sales_2027-09.csv,SI-2709-001 is net of a 300 goodwill credit agreed with C-01,quiet,,flagged,LINE_ARITHMETIC
+120,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9964, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+120,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+121,L01,Genuine credit note,HBS-US_sales_2027-09.csv,SI-2709-014 credits 15 hours billed in error to C-03,quiet,,quiet,
+121,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709024: annual licence of 17000.00 on RECRUIT,quiet,,flagged,OUTLIER_AMOUNT
+121,L03,Annual true-up from a monthly vendor,HBS-AN_month_end_2027-09.csv,B2709024: annual true-up of 12027.60 from Vendor 42 Bookkeeping,quiet,,flagged,OUTLIER_AMOUNT
+121,L04,No recruiting fee this month,HBS-US ledger,Vendor 24 Recruiting sent no invoice: nobody was hired in HBS-US this month,quiet,,flagged,RECURRING_MISSING
+121,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 26 Software sent AP-2709-014 and AP-2709-023 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+121,L06,Invoice at a specially agreed rate,HBS-EU_verkopen_2027-09.csv,F2709006 billed at 150.40: a project rate agreed with C-11,quiet,,flagged,RATE_CARD_DEVIATION
+121,L07,Invoice net of an agreed lump-sum credit,HBS-US_sales_2027-09.csv,SI-2709-003 is net of a 100 goodwill credit agreed with C-02,quiet,,flagged,LINE_ARITHMETIC
+121,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 1.1342, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+121,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+122,L01,Genuine credit note,HBS-EU_verkopen_2027-09.csv,F2709013 credits 10 hours billed in error to C-13,quiet,,quiet,
+122,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709024: annual licence of 11000.00 on RECRUIT,quiet,,flagged,OUTLIER_AMOUNT
+122,L03,Annual true-up from a monthly vendor,HBS-AN_month_end_2027-09.csv,B2709024: annual true-up of 18273.60 from Vendor 41 Marketing,quiet,,flagged,OUTLIER_AMOUNT
+122,L04,No recruiting fee this month,HBS-US ledger,Vendor 24 Recruiting sent no invoice: nobody was hired in HBS-US this month,quiet,,flagged,RECURRING_MISSING
+122,L05,"Two genuine invoices, same vendor, amount and day",HBS-AN_month_end_2027-09.csv,Vendor 46 Property sent B2709015 and B2709024 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+122,L06,Invoice at a specially agreed rate,HBS-US_sales_2027-09.csv,SI-2709-007 billed at 188.00: a project rate agreed with C-04,quiet,,flagged,RATE_CARD_DEVIATION
+122,L07,Invoice net of an agreed lump-sum credit,HBS-EU_verkopen_2027-09.csv,F2709001 is net of a 400 goodwill credit agreed with C-10,quiet,,flagged,LINE_ARITHMETIC
+122,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 1.1342, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+122,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+123,L01,Genuine credit note,HBS-AN_month_end_2027-09.csv,R2709023 credits 11 hours billed in error to C-09,quiet,,quiet,
+123,L02,Large one-off invoice from a new vendor,HBS-AN_month_end_2027-09.csv,B2709023: annual licence of 24000.00 on SOFTWARE,quiet,,flagged,OUTLIER_AMOUNT
+123,L03,Annual true-up from a monthly vendor,HBS-EU_kosten_2027-09.csv,K2709021: annual true-up of 15708.80 from Leverancier 62 Accountant,quiet,,flagged,OUTLIER_AMOUNT
+123,L04,No recruiting fee this month,HBS-US ledger,Vendor 24 Recruiting sent no invoice: nobody was hired in HBS-US this month,quiet,,flagged,RECURRING_MISSING
+123,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 27 Property sent AP-2709-016 and AP-2709-023 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+123,L06,Invoice at a specially agreed rate,HBS-US_sales_2027-09.csv,SI-2709-007 billed at 188.00: a project rate agreed with C-04,quiet,,flagged,RATE_CARD_DEVIATION
+123,L07,Invoice net of an agreed lump-sum credit,HBS-EU_verkopen_2027-09.csv,F2709007 is net of a 500 goodwill credit agreed with C-12,quiet,,flagged,LINE_ARITHMETIC
+123,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 1.1342, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+123,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+124,L01,Genuine credit note,HBS-AN_month_end_2027-09.csv,R2709024 credits 11 hours billed in error to C-08,quiet,,quiet,
+124,L02,Large one-off invoice from a new vendor,HBS-US_costs_2027-09.csv,AP-2709-024: annual licence of 13000.00 on 62500,quiet,,quiet,
+124,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-024: annual true-up of 15325.50 from Vendor 22 Travel,quiet,,flagged,OUTLIER_AMOUNT
+124,L04,No recruiting fee this month,HBS-US ledger,Vendor 24 Recruiting sent no invoice: nobody was hired in HBS-US this month,quiet,,flagged,RECURRING_MISSING
+124,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 27 Property sent AP-2709-016 and AP-2709-024 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+124,L06,Invoice at a specially agreed rate,HBS-US_sales_2027-09.csv,SI-2709-005 billed at 192.70: a project rate agreed with C-03,quiet,,flagged,RATE_CARD_DEVIATION
+124,L07,Invoice net of an agreed lump-sum credit,HBS-EU_verkopen_2027-09.csv,F2709002 is net of a 500 goodwill credit agreed with C-10,quiet,,flagged,LINE_ARITHMETIC
+124,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 1.1342, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+124,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE
+125,L01,Genuine credit note,HBS-AN_month_end_2027-09.csv,R2709025 credits 8 hours billed in error to C-07,quiet,,quiet,
+125,L02,Large one-off invoice from a new vendor,HBS-EU_kosten_2027-09.csv,K2709016: annual licence of 11000.00 on 4250,quiet,,flagged,OUTLIER_AMOUNT
+125,L03,Annual true-up from a monthly vendor,HBS-US_costs_2027-09.csv,AP-2709-026: annual true-up of 27672.30 from Vendor 21 Marketing,quiet,,flagged,OUTLIER_AMOUNT
+125,L04,No recruiting fee this month,HBS-AN ledger,Vendor 43 Recruiting sent no invoice: nobody was hired in HBS-AN this month,quiet,,flagged,RECURRING_MISSING
+125,L05,"Two genuine invoices, same vendor, amount and day",HBS-US_costs_2027-09.csv,Vendor 28 Insurance sent AP-2709-017 and AP-2709-026 for the same amount on the same day; both are owed,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE
+125,L06,Invoice at a specially agreed rate,HBS-US_sales_2027-09.csv,SI-2709-001 billed at 197.40: a project rate agreed with C-01,quiet,,flagged,RATE_CARD_DEVIATION
+125,L07,Invoice net of an agreed lump-sum credit,HBS-AN_month_end_2027-09.csv,R2709005 is net of a 100 goodwill credit agreed with C-08,quiet,,flagged,LINE_ARITHMETIC
+125,L08,Exchange rate really moved more than 5%,fx_rates.csv,"The average rate really was 0.9858, after 1.0600 last month",quiet,,stopped,FX_RATE_IMPLAUSIBLE
+125,L09,Exchange rate really unchanged,fx_rates.csv,"The average rate really was 1.0600, the same as last month",quiet,,flagged,FX_RATE_STALE

@@ -1,0 +1,3 @@
+pilot/run-*/
+pilot/timing_log.csv
+__pycache__/

@@ -1,0 +1,17 @@
+step,label,effect_on_ebitda_usd
+budget,Budget EBITDA,1148209.70
+rev_volume,Billable hours (volume) at the average budget rate,73299.93
+rev_mix,"Mix of clients, services and entities",-16556.33
+rev_price,Billing rates against budget rates,12648.06
+del_volume,Delivery cost of the change in billable hours,-33152.40
+del_efficiency,Delivery hours used per billable hour,-35644.00
+del_rate,Delivery cost per hour,-11302.37
+spend|OPEX_SALES,Sales spend,-9007.10
+spend|OPEX_FINANCE,Finance spend,30672.09
+spend|OPEX_PEOPLE,People spend,-3546.76
+spend|OPEX_IT,IT spend,-23122.51
+spend|OPEX_MGMT,Management spend,-7283.02
+fx,Exchange rate (revenue less costs),-8090.09
+ic_residual,Unmatched intercompany,0.01
+rounding,Rounding of translated lines,0.05
+actual,Actual EBITDA,1117125.26

@@ -1,0 +1,47 @@
+entity_id,source_name,client_id,client_name,segment,region,mapping_status
+HBS-US,CLIENT 01 RETAIL CO,C-01,Client 01 Retail Co,Retail,North America,approved
+HBS-US,CLIENT 02 TECHNOLOGY CO,C-02,Client 02 Technology Co,Technology,North America,approved
+HBS-US,CLIENT 03 HEALTHCARE CO,C-03,Client 03 Healthcare Co,Healthcare,North America,approved
+HBS-US,CLIENT 04 INDUSTRIAL CO,C-04,Client 04 Industrial Co,Industrial,North America,approved
+HBS-US,CLIENT 05 RETAIL CO,C-05,Client 05 Retail Co,Retail,North America,approved
+HBS-US,Client 01 Retail,C-01,Client 01 Retail Co,Retail,North America,approved
+HBS-US,Client 01 Retail Co,C-01,Client 01 Retail Co,Retail,North America,approved
+HBS-US,Client 01 Retail Co.,C-01,Client 01 Retail Co,Retail,North America,approved
+HBS-US,Client 02 Technology,C-02,Client 02 Technology Co,Technology,North America,approved
+HBS-US,Client 02 Technology Co,C-02,Client 02 Technology Co,Technology,North America,approved
+HBS-US,Client 02 Technology Co.,C-02,Client 02 Technology Co,Technology,North America,approved
+HBS-US,Client 03 Healthcare,C-03,Client 03 Healthcare Co,Healthcare,North America,approved
+HBS-US,Client 03 Healthcare Co,C-03,Client 03 Healthcare Co,Healthcare,North America,approved
+HBS-US,Client 03 Healthcare Co.,C-03,Client 03 Healthcare Co,Healthcare,North America,approved
+HBS-US,Client 04 Industrial,C-04,Client 04 Industrial Co,Industrial,North America,approved
+HBS-US,Client 04 Industrial Co,C-04,Client 04 Industrial Co,Industrial,North America,approved
+HBS-US,Client 04 Industrial Co.,C-04,Client 04 Industrial Co,Industrial,North America,approved
+HBS-US,Client 05 Retail,C-05,Client 05 Retail Co,Retail,North America,approved
+HBS-US,Client 05 Retail Co,C-05,Client 05 Retail Co,Retail,North America,approved
+HBS-US,Client 05 Retail Co.,C-05,Client 05 Retail Co,Retail,North America,approved
+HBS-AN,CLIENT 06 TECHNOLOGY INC,C-06,Client 06 Technology Inc,Technology,North America,approved
+HBS-AN,CLIENT 07 HEALTHCARE INC,C-07,Client 07 Healthcare Inc,Healthcare,North America,approved
+HBS-AN,CLIENT 08 TECHNOLOGY INC,C-08,Client 08 Technology Inc,Technology,North America,approved
+HBS-AN,CLIENT 09 INDUSTRIAL INC,C-09,Client 09 Industrial Inc,Industrial,North America,approved
+HBS-AN,Client 06 Tech,C-06,Client 06 Technology Inc,Technology,North America,approved
+HBS-AN,Client 06 Tech Inc,C-06,Client 06 Technology Inc,Technology,North America,approved
+HBS-AN,Client 06 Technology Inc,C-06,Client 06 Technology Inc,Technology,North America,approved
+HBS-AN,Client 07 Health,C-07,Client 07 Healthcare Inc,Healthcare,North America,approved
+HBS-AN,Client 07 Health Inc,C-07,Client 07 Healthcare Inc,Healthcare,North America,approved
+HBS-AN,Client 07 Healthcare Inc,C-07,Client 07 Healthcare Inc,Healthcare,North America,approved
+HBS-AN,Client 08 Tech,C-08,Client 08 Technology Inc,Technology,North America,approved
+HBS-AN,Client 08 Tech Inc,C-08,Client 08 Technology Inc,Technology,North America,approved
+HBS-AN,Client 08 Technology Inc,C-08,Client 08 Technology Inc,Technology,North America,approved
+HBS-AN,Client 09 Ind,C-09,Client 09 Industrial Inc,Industrial,North America,approved
+HBS-AN,Client 09 Ind Inc,C-09,Client 09 Industrial Inc,Industrial,North America,approved
+HBS-AN,Client 09 Industrial Inc,C-09,Client 09 Industrial Inc,Industrial,North America,approved
+HBS-EU,CLIENT 10 RETAIL B.V.,C-10,Client 10 Retail B.V.,Retail,Europe,approved
+HBS-EU,CLIENT 11 TECHNOLOGY B.V.,C-11,Client 11 Technology B.V.,Technology,Europe,approved
+HBS-EU,CLIENT 12 HEALTHCARE B.V.,C-12,Client 12 Healthcare B.V.,Healthcare,Europe,approved
+HBS-EU,CLIENT 13 INDUSTRIAL B.V.,C-13,Client 13 Industrial B.V.,Industrial,Europe,approved
+HBS-EU,CLIENT 14 TECHNOLOGY B.V.,C-14,Client 14 Technology B.V.,Technology,Europe,approved
+HBS-EU,Client 10 Retail B.V.,C-10,Client 10 Retail B.V.,Retail,Europe,approved
+HBS-EU,Client 11 Technology B.V.,C-11,Client 11 Technology B.V.,Technology,Europe,approved
+HBS-EU,Client 12 Healthcare B.V.,C-12,Client 12 Healthcare B.V.,Healthcare,Europe,approved
+HBS-EU,Client 13 Industrial B.V.,C-13,Client 13 Industrial B.V.,Industrial,Europe,approved
+HBS-EU,Client 14 Technology B.V.,C-14,Client 14 Technology B.V.,Technology,Europe,approved

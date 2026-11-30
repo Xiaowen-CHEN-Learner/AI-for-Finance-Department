@@ -1,0 +1,7794 @@
+[
+ {
+  "id": "F001",
+  "name": "m.rev_adv.actual",
+  "label": "Revenue: Advisory, actual, September 2027",
+  "value": "409386.13",
+  "unit": "usd",
+  "shown_as": "$409,386",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "advisory"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV_ADV"
+ },
+ {
+  "id": "F002",
+  "name": "m.rev_adv.budget",
+  "label": "Revenue: Advisory, budget, September 2027",
+  "value": "443432.50",
+  "unit": "usd",
+  "shown_as": "$443,433",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "advisory"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV_ADV"
+ },
+ {
+  "id": "F003",
+  "name": "m.rev_adv.var",
+  "label": "Revenue: Advisory, actual less budget, September 2027",
+  "value": "-34046.37",
+  "unit": "usd",
+  "shown_as": "-$34,046",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "advisory"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV_ADV"
+ },
+ {
+  "id": "F004",
+  "name": "m.rev_adv.var_pct",
+  "label": "Revenue: Advisory, variance as a share of budget, September 2027",
+  "value": "-7.68",
+  "unit": "pct",
+  "shown_as": "-7.7%",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "advisory"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV_ADV"
+ },
+ {
+  "id": "F005",
+  "name": "m.rev_anl.actual",
+  "label": "Revenue: Analytics, actual, September 2027",
+  "value": "255600.49",
+  "unit": "usd",
+  "shown_as": "$255,600",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "analytics"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV_ANL"
+ },
+ {
+  "id": "F006",
+  "name": "m.rev_anl.budget",
+  "label": "Revenue: Analytics, budget, September 2027",
+  "value": "232307.50",
+  "unit": "usd",
+  "shown_as": "$232,308",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "analytics"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV_ANL"
+ },
+ {
+  "id": "F007",
+  "name": "m.rev_anl.var",
+  "label": "Revenue: Analytics, actual less budget, September 2027",
+  "value": "23292.99",
+  "unit": "usd",
+  "shown_as": "$23,293",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "analytics"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV_ANL"
+ },
+ {
+  "id": "F008",
+  "name": "m.rev_anl.var_pct",
+  "label": "Revenue: Analytics, variance as a share of budget, September 2027",
+  "value": "10.03",
+  "unit": "pct",
+  "shown_as": "10.0%",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "analytics"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV_ANL"
+ },
+ {
+  "id": "F009",
+  "name": "m.rev.actual",
+  "label": "Revenue, actual, September 2027",
+  "value": "664986.62",
+  "unit": "usd",
+  "shown_as": "$664,987",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV"
+ },
+ {
+  "id": "F010",
+  "name": "m.rev.budget",
+  "label": "Revenue, budget, September 2027",
+  "value": "675740.00",
+  "unit": "usd",
+  "shown_as": "$675,740",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV"
+ },
+ {
+  "id": "F011",
+  "name": "m.rev.var",
+  "label": "Revenue, actual less budget, September 2027",
+  "value": "-10753.38",
+  "unit": "usd",
+  "shown_as": "-$10,753",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV"
+ },
+ {
+  "id": "F012",
+  "name": "m.rev.var_pct",
+  "label": "Revenue, variance as a share of budget, September 2027",
+  "value": "-1.59",
+  "unit": "pct",
+  "shown_as": "-1.6%",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#REV"
+ },
+ {
+  "id": "F013",
+  "name": "m.dc.actual",
+  "label": "Delivery cost, actual, September 2027",
+  "value": "324927.92",
+  "unit": "usd",
+  "shown_as": "$324,928",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#DC"
+ },
+ {
+  "id": "F014",
+  "name": "m.dc.budget",
+  "label": "Delivery cost, budget, September 2027",
+  "value": "316247.20",
+  "unit": "usd",
+  "shown_as": "$316,247",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#DC"
+ },
+ {
+  "id": "F015",
+  "name": "m.dc.var",
+  "label": "Delivery cost, actual less budget, September 2027",
+  "value": "8680.72",
+  "unit": "usd",
+  "shown_as": "$8,681",
+  "period": "month",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#DC"
+ },
+ {
+  "id": "F016",
+  "name": "m.dc.var_pct",
+  "label": "Delivery cost, variance as a share of budget, September 2027",
+  "value": "2.74",
+  "unit": "pct",
+  "shown_as": "2.7%",
+  "period": "month",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#DC"
+ },
+ {
+  "id": "F017",
+  "name": "m.gm.actual",
+  "label": "Gross margin, actual, September 2027",
+  "value": "340058.70",
+  "unit": "usd",
+  "shown_as": "$340,059",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#GM"
+ },
+ {
+  "id": "F018",
+  "name": "m.gm.budget",
+  "label": "Gross margin, budget, September 2027",
+  "value": "359492.80",
+  "unit": "usd",
+  "shown_as": "$359,493",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#GM"
+ },
+ {
+  "id": "F019",
+  "name": "m.gm.var",
+  "label": "Gross margin, actual less budget, September 2027",
+  "value": "-19434.10",
+  "unit": "usd",
+  "shown_as": "-$19,434",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#GM"
+ },
+ {
+  "id": "F020",
+  "name": "m.gm.var_pct",
+  "label": "Gross margin, variance as a share of budget, September 2027",
+  "value": "-5.41",
+  "unit": "pct",
+  "shown_as": "-5.4%",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#GM"
+ },
+ {
+  "id": "F021",
+  "name": "m.opex_sales.actual",
+  "label": "Sales, actual, September 2027",
+  "value": "69012.41",
+  "unit": "usd",
+  "shown_as": "$69,012",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "sales"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_SALES"
+ },
+ {
+  "id": "F022",
+  "name": "m.opex_sales.budget",
+  "label": "Sales, budget, September 2027",
+  "value": "59190.00",
+  "unit": "usd",
+  "shown_as": "$59,190",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "sales"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_SALES"
+ },
+ {
+  "id": "F023",
+  "name": "m.opex_sales.var",
+  "label": "Sales, actual less budget, September 2027",
+  "value": "9822.41",
+  "unit": "usd",
+  "shown_as": "$9,822",
+  "period": "month",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "sales"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_SALES"
+ },
+ {
+  "id": "F024",
+  "name": "m.opex_sales.var_pct",
+  "label": "Sales, variance as a share of budget, September 2027",
+  "value": "16.59",
+  "unit": "pct",
+  "shown_as": "16.6%",
+  "period": "month",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "sales"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_SALES"
+ },
+ {
+  "id": "F025",
+  "name": "m.opex_finance.actual",
+  "label": "Finance, actual, September 2027",
+  "value": "39217.59",
+  "unit": "usd",
+  "shown_as": "$39,218",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "finance"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_FINANCE"
+ },
+ {
+  "id": "F026",
+  "name": "m.opex_finance.budget",
+  "label": "Finance, budget, September 2027",
+  "value": "40770.00",
+  "unit": "usd",
+  "shown_as": "$40,770",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "finance"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_FINANCE"
+ },
+ {
+  "id": "F027",
+  "name": "m.opex_finance.var",
+  "label": "Finance, actual less budget, September 2027",
+  "value": "-1552.41",
+  "unit": "usd",
+  "shown_as": "-$1,552",
+  "period": "month",
+  "direction": "down",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "finance"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_FINANCE"
+ },
+ {
+  "id": "F028",
+  "name": "m.opex_finance.var_pct",
+  "label": "Finance, variance as a share of budget, September 2027",
+  "value": "-3.81",
+  "unit": "pct",
+  "shown_as": "-3.8%",
+  "period": "month",
+  "direction": "down",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "finance"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_FINANCE"
+ },
+ {
+  "id": "F029",
+  "name": "m.opex_people.actual",
+  "label": "People, actual, September 2027",
+  "value": "22531.60",
+  "unit": "usd",
+  "shown_as": "$22,532",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "people"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_PEOPLE"
+ },
+ {
+  "id": "F030",
+  "name": "m.opex_people.budget",
+  "label": "People, budget, September 2027",
+  "value": "23450.00",
+  "unit": "usd",
+  "shown_as": "$23,450",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "people"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_PEOPLE"
+ },
+ {
+  "id": "F031",
+  "name": "m.opex_people.var",
+  "label": "People, actual less budget, September 2027",
+  "value": "-918.40",
+  "unit": "usd",
+  "shown_as": "-$918",
+  "period": "month",
+  "direction": "down",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "people"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_PEOPLE"
+ },
+ {
+  "id": "F032",
+  "name": "m.opex_people.var_pct",
+  "label": "People, variance as a share of budget, September 2027",
+  "value": "-3.92",
+  "unit": "pct",
+  "shown_as": "-3.9%",
+  "period": "month",
+  "direction": "down",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "people"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_PEOPLE"
+ },
+ {
+  "id": "F033",
+  "name": "m.opex_it.actual",
+  "label": "IT, actual, September 2027",
+  "value": "60038.06",
+  "unit": "usd",
+  "shown_as": "$60,038",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "IT"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_IT"
+ },
+ {
+  "id": "F034",
+  "name": "m.opex_it.budget",
+  "label": "IT, budget, September 2027",
+  "value": "36670.00",
+  "unit": "usd",
+  "shown_as": "$36,670",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "IT"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_IT"
+ },
+ {
+  "id": "F035",
+  "name": "m.opex_it.var",
+  "label": "IT, actual less budget, September 2027",
+  "value": "23368.06",
+  "unit": "usd",
+  "shown_as": "$23,368",
+  "period": "month",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "IT"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_IT"
+ },
+ {
+  "id": "F036",
+  "name": "m.opex_it.var_pct",
+  "label": "IT, variance as a share of budget, September 2027",
+  "value": "63.73",
+  "unit": "pct",
+  "shown_as": "63.7%",
+  "period": "month",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "IT"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_IT"
+ },
+ {
+  "id": "F037",
+  "name": "m.opex_mgmt.actual",
+  "label": "Management, actual, September 2027",
+  "value": "60505.90",
+  "unit": "usd",
+  "shown_as": "$60,506",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "management"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_MGMT"
+ },
+ {
+  "id": "F038",
+  "name": "m.opex_mgmt.budget",
+  "label": "Management, budget, September 2027",
+  "value": "56580.00",
+  "unit": "usd",
+  "shown_as": "$56,580",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "management"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_MGMT"
+ },
+ {
+  "id": "F039",
+  "name": "m.opex_mgmt.var",
+  "label": "Management, actual less budget, September 2027",
+  "value": "3925.90",
+  "unit": "usd",
+  "shown_as": "$3,926",
+  "period": "month",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "management"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_MGMT"
+ },
+ {
+  "id": "F040",
+  "name": "m.opex_mgmt.var_pct",
+  "label": "Management, variance as a share of budget, September 2027",
+  "value": "6.94",
+  "unit": "pct",
+  "shown_as": "6.9%",
+  "period": "month",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "management"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX_MGMT"
+ },
+ {
+  "id": "F041",
+  "name": "m.opex.actual",
+  "label": "Operating expenses, actual, September 2027",
+  "value": "251305.56",
+  "unit": "usd",
+  "shown_as": "$251,306",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX"
+ },
+ {
+  "id": "F042",
+  "name": "m.opex.budget",
+  "label": "Operating expenses, budget, September 2027",
+  "value": "216660.00",
+  "unit": "usd",
+  "shown_as": "$216,660",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX"
+ },
+ {
+  "id": "F043",
+  "name": "m.opex.var",
+  "label": "Operating expenses, actual less budget, September 2027",
+  "value": "34645.56",
+  "unit": "usd",
+  "shown_as": "$34,646",
+  "period": "month",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX"
+ },
+ {
+  "id": "F044",
+  "name": "m.opex.var_pct",
+  "label": "Operating expenses, variance as a share of budget, September 2027",
+  "value": "15.99",
+  "unit": "pct",
+  "shown_as": "16.0%",
+  "period": "month",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#OPEX"
+ },
+ {
+  "id": "F045",
+  "name": "m.ebitda.actual",
+  "label": "EBITDA, actual, September 2027",
+  "value": "88753.14",
+  "unit": "usd",
+  "shown_as": "$88,753",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#EBITDA"
+ },
+ {
+  "id": "F046",
+  "name": "m.ebitda.budget",
+  "label": "EBITDA, budget, September 2027",
+  "value": "142832.80",
+  "unit": "usd",
+  "shown_as": "$142,833",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#EBITDA"
+ },
+ {
+  "id": "F047",
+  "name": "m.ebitda.var",
+  "label": "EBITDA, actual less budget, September 2027",
+  "value": "-54079.66",
+  "unit": "usd",
+  "shown_as": "-$54,080",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#EBITDA"
+ },
+ {
+  "id": "F048",
+  "name": "m.ebitda.var_pct",
+  "label": "EBITDA, variance as a share of budget, September 2027",
+  "value": "-37.86",
+  "unit": "pct",
+  "shown_as": "-37.9%",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#EBITDA"
+ },
+ {
+  "id": "F049",
+  "name": "m.gm_pct.actual",
+  "label": "Gross margin as a share of revenue, actual, September 2027",
+  "value": "51.14",
+  "unit": "pct",
+  "shown_as": "51.1%",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#GM/REV"
+ },
+ {
+  "id": "F050",
+  "name": "m.gm_pct.budget",
+  "label": "Gross margin as a share of revenue, budget, September 2027",
+  "value": "53.20",
+  "unit": "pct",
+  "shown_as": "53.2%",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#GM/REV"
+ },
+ {
+  "id": "F051",
+  "name": "m.gm_pct.var",
+  "label": "Gross margin as a share of revenue, actual less budget, September 2027",
+  "value": "-2.06",
+  "unit": "points",
+  "shown_as": "-2.1 points",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#GM/REV"
+ },
+ {
+  "id": "F052",
+  "name": "m.ebitda_pct.actual",
+  "label": "EBITDA margin as a share of revenue, actual, September 2027",
+  "value": "13.35",
+  "unit": "pct",
+  "shown_as": "13.3%",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "margin"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#EBITDA/REV"
+ },
+ {
+  "id": "F053",
+  "name": "m.ebitda_pct.budget",
+  "label": "EBITDA margin as a share of revenue, budget, September 2027",
+  "value": "21.14",
+  "unit": "pct",
+  "shown_as": "21.1%",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "margin"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#EBITDA/REV"
+ },
+ {
+  "id": "F054",
+  "name": "m.ebitda_pct.var",
+  "label": "EBITDA margin as a share of revenue, actual less budget, September 2027",
+  "value": "-7.79",
+  "unit": "points",
+  "shown_as": "-7.8 points",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "margin"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_month.csv#EBITDA/REV"
+ },
+ {
+  "id": "F055",
+  "name": "m.bridge.volume",
+  "label": "Effect on EBITDA against budget, September 2027: Billable hours (volume) at the average budget rate",
+  "value": "-396.21",
+  "unit": "usd",
+  "shown_as": "-$396",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "hours",
+    "volume"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#rev_volume"
+ },
+ {
+  "id": "F056",
+  "name": "m.bridge.mix",
+  "label": "Effect on EBITDA against budget, September 2027: Mix of clients, services and entities",
+  "value": "-4248.29",
+  "unit": "usd",
+  "shown_as": "-$4,248",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "mix"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#rev_mix"
+ },
+ {
+  "id": "F057",
+  "name": "m.bridge.price",
+  "label": "Effect on EBITDA against budget, September 2027: Billing rates against budget rates",
+  "value": "3047.09",
+  "unit": "usd",
+  "shown_as": "$3,047",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "rate",
+    "rates",
+    "price",
+    "prices",
+    "pricing"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#rev_price"
+ },
+ {
+  "id": "F058",
+  "name": "m.bridge.del_volume",
+  "label": "Effect on EBITDA against budget, September 2027: Delivery cost of the change in billable hours",
+  "value": "602.40",
+  "unit": "usd",
+  "shown_as": "$602",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "hours",
+    "volume"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#del_volume"
+ },
+ {
+  "id": "F059",
+  "name": "m.bridge.del_efficiency",
+  "label": "Effect on EBITDA against budget, September 2027: Delivery hours used per billable hour",
+  "value": "-9835.60",
+  "unit": "usd",
+  "shown_as": "-$9,836",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "hours",
+    "efficiency",
+    "overrun"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#del_efficiency"
+ },
+ {
+  "id": "F060",
+  "name": "m.bridge.del_rate",
+  "label": "Effect on EBITDA against budget, September 2027: Delivery cost per hour",
+  "value": "-4106.26",
+  "unit": "usd",
+  "shown_as": "-$4,106",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "rate",
+    "rates",
+    "per hour",
+    "supplier"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#del_rate"
+ },
+ {
+  "id": "F061",
+  "name": "m.bridge.spend_sales",
+  "label": "Effect on EBITDA against budget, September 2027: Sales spend",
+  "value": "-10575.47",
+  "unit": "usd",
+  "shown_as": "-$10,575",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "sales"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#spend|OPEX_SALES"
+ },
+ {
+  "id": "F062",
+  "name": "m.bridge.spend_finance",
+  "label": "Effect on EBITDA against budget, September 2027: Finance spend",
+  "value": "1093.51",
+  "unit": "usd",
+  "shown_as": "$1,094",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "finance"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#spend|OPEX_FINANCE"
+ },
+ {
+  "id": "F063",
+  "name": "m.bridge.spend_people",
+  "label": "Effect on EBITDA against budget, September 2027: People spend",
+  "value": "639.82",
+  "unit": "usd",
+  "shown_as": "$640",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "people"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#spend|OPEX_PEOPLE"
+ },
+ {
+  "id": "F064",
+  "name": "m.bridge.spend_it",
+  "label": "Effect on EBITDA against budget, September 2027: IT spend",
+  "value": "-23753.32",
+  "unit": "usd",
+  "shown_as": "-$23,753",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "IT"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#spend|OPEX_IT"
+ },
+ {
+  "id": "F065",
+  "name": "m.bridge.spend_mgmt",
+  "label": "Effect on EBITDA against budget, September 2027: Management spend",
+  "value": "-4663.26",
+  "unit": "usd",
+  "shown_as": "-$4,663",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "management"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#spend|OPEX_MGMT"
+ },
+ {
+  "id": "F066",
+  "name": "m.bridge.fx",
+  "label": "Effect on EBITDA against budget, September 2027: Exchange rate (revenue less costs)",
+  "value": "-1884.09",
+  "unit": "usd",
+  "shown_as": "-$1,884",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "exchange rate",
+    "exchange rates",
+    "currency",
+    "euro"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#fx"
+ },
+ {
+  "id": "F067",
+  "name": "m.bridge.ic_residual",
+  "label": "Effect on EBITDA against budget, September 2027: Unmatched intercompany",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "intercompany"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_month.csv#ic_residual"
+ },
+ {
+  "id": "F068",
+  "name": "ytd.rev_adv.actual",
+  "label": "Revenue: Advisory, actual, year to date",
+  "value": "3726097.78",
+  "unit": "usd",
+  "shown_as": "$3,726,098",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "advisory"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV_ADV"
+ },
+ {
+  "id": "F069",
+  "name": "ytd.rev_adv.budget",
+  "label": "Revenue: Advisory, budget, year to date",
+  "value": "3822251.00",
+  "unit": "usd",
+  "shown_as": "$3,822,251",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "advisory"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV_ADV"
+ },
+ {
+  "id": "F070",
+  "name": "ytd.rev_adv.var",
+  "label": "Revenue: Advisory, actual less budget, year to date",
+  "value": "-96153.22",
+  "unit": "usd",
+  "shown_as": "-$96,153",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "advisory"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV_ADV"
+ },
+ {
+  "id": "F071",
+  "name": "ytd.rev_adv.var_pct",
+  "label": "Revenue: Advisory, variance as a share of budget, year to date",
+  "value": "-2.52",
+  "unit": "pct",
+  "shown_as": "-2.5%",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "advisory"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV_ADV"
+ },
+ {
+  "id": "F072",
+  "name": "ytd.rev_anl.actual",
+  "label": "Revenue: Analytics, actual, year to date",
+  "value": "2128679.06",
+  "unit": "usd",
+  "shown_as": "$2,128,679",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "analytics"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV_ANL"
+ },
+ {
+  "id": "F073",
+  "name": "ytd.rev_anl.budget",
+  "label": "Revenue: Analytics, budget, year to date",
+  "value": "2001323.50",
+  "unit": "usd",
+  "shown_as": "$2,001,324",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "analytics"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV_ANL"
+ },
+ {
+  "id": "F074",
+  "name": "ytd.rev_anl.var",
+  "label": "Revenue: Analytics, actual less budget, year to date",
+  "value": "127355.56",
+  "unit": "usd",
+  "shown_as": "$127,356",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "analytics"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV_ANL"
+ },
+ {
+  "id": "F075",
+  "name": "ytd.rev_anl.var_pct",
+  "label": "Revenue: Analytics, variance as a share of budget, year to date",
+  "value": "6.36",
+  "unit": "pct",
+  "shown_as": "6.4%",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "analytics"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV_ANL"
+ },
+ {
+  "id": "F076",
+  "name": "ytd.rev.actual",
+  "label": "Revenue, actual, year to date",
+  "value": "5854776.84",
+  "unit": "usd",
+  "shown_as": "$5,854,777",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV"
+ },
+ {
+  "id": "F077",
+  "name": "ytd.rev.budget",
+  "label": "Revenue, budget, year to date",
+  "value": "5823574.50",
+  "unit": "usd",
+  "shown_as": "$5,823,575",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV"
+ },
+ {
+  "id": "F078",
+  "name": "ytd.rev.var",
+  "label": "Revenue, actual less budget, year to date",
+  "value": "31202.34",
+  "unit": "usd",
+  "shown_as": "$31,202",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV"
+ },
+ {
+  "id": "F079",
+  "name": "ytd.rev.var_pct",
+  "label": "Revenue, variance as a share of budget, year to date",
+  "value": "0.54",
+  "unit": "pct",
+  "shown_as": "0.5%",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#REV"
+ },
+ {
+  "id": "F080",
+  "name": "ytd.dc.actual",
+  "label": "Delivery cost, actual, year to date",
+  "value": "2786589.11",
+  "unit": "usd",
+  "shown_as": "$2,786,589",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#DC"
+ },
+ {
+  "id": "F081",
+  "name": "ytd.dc.budget",
+  "label": "Delivery cost, budget, year to date",
+  "value": "2725424.80",
+  "unit": "usd",
+  "shown_as": "$2,725,425",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#DC"
+ },
+ {
+  "id": "F082",
+  "name": "ytd.dc.var",
+  "label": "Delivery cost, actual less budget, year to date",
+  "value": "61164.31",
+  "unit": "usd",
+  "shown_as": "$61,164",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#DC"
+ },
+ {
+  "id": "F083",
+  "name": "ytd.dc.var_pct",
+  "label": "Delivery cost, variance as a share of budget, year to date",
+  "value": "2.24",
+  "unit": "pct",
+  "shown_as": "2.2%",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#DC"
+ },
+ {
+  "id": "F084",
+  "name": "ytd.gm.actual",
+  "label": "Gross margin, actual, year to date",
+  "value": "3068187.73",
+  "unit": "usd",
+  "shown_as": "$3,068,188",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#GM"
+ },
+ {
+  "id": "F085",
+  "name": "ytd.gm.budget",
+  "label": "Gross margin, budget, year to date",
+  "value": "3098149.70",
+  "unit": "usd",
+  "shown_as": "$3,098,150",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#GM"
+ },
+ {
+  "id": "F086",
+  "name": "ytd.gm.var",
+  "label": "Gross margin, actual less budget, year to date",
+  "value": "-29961.97",
+  "unit": "usd",
+  "shown_as": "-$29,962",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#GM"
+ },
+ {
+  "id": "F087",
+  "name": "ytd.gm.var_pct",
+  "label": "Gross margin, variance as a share of budget, year to date",
+  "value": "-0.97",
+  "unit": "pct",
+  "shown_as": "-1.0%",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#GM"
+ },
+ {
+  "id": "F088",
+  "name": "ytd.opex_sales.actual",
+  "label": "Sales, actual, year to date",
+  "value": "538449.92",
+  "unit": "usd",
+  "shown_as": "$538,450",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "sales"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_SALES"
+ },
+ {
+  "id": "F089",
+  "name": "ytd.opex_sales.budget",
+  "label": "Sales, budget, year to date",
+  "value": "532710.00",
+  "unit": "usd",
+  "shown_as": "$532,710",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "sales"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_SALES"
+ },
+ {
+  "id": "F090",
+  "name": "ytd.opex_sales.var",
+  "label": "Sales, actual less budget, year to date",
+  "value": "5739.92",
+  "unit": "usd",
+  "shown_as": "$5,740",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "sales"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_SALES"
+ },
+ {
+  "id": "F091",
+  "name": "ytd.opex_sales.var_pct",
+  "label": "Sales, variance as a share of budget, year to date",
+  "value": "1.08",
+  "unit": "pct",
+  "shown_as": "1.1%",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "sales"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_SALES"
+ },
+ {
+  "id": "F092",
+  "name": "ytd.opex_finance.actual",
+  "label": "Finance, actual, year to date",
+  "value": "334209.60",
+  "unit": "usd",
+  "shown_as": "$334,210",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "finance"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_FINANCE"
+ },
+ {
+  "id": "F093",
+  "name": "ytd.opex_finance.budget",
+  "label": "Finance, budget, year to date",
+  "value": "366930.00",
+  "unit": "usd",
+  "shown_as": "$366,930",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "finance"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_FINANCE"
+ },
+ {
+  "id": "F094",
+  "name": "ytd.opex_finance.var",
+  "label": "Finance, actual less budget, year to date",
+  "value": "-32720.40",
+  "unit": "usd",
+  "shown_as": "-$32,720",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "finance"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_FINANCE"
+ },
+ {
+  "id": "F095",
+  "name": "ytd.opex_finance.var_pct",
+  "label": "Finance, variance as a share of budget, year to date",
+  "value": "-8.92",
+  "unit": "pct",
+  "shown_as": "-8.9%",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "finance"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_FINANCE"
+ },
+ {
+  "id": "F096",
+  "name": "ytd.opex_people.actual",
+  "label": "People, actual, year to date",
+  "value": "213364.12",
+  "unit": "usd",
+  "shown_as": "$213,364",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "people"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_PEOPLE"
+ },
+ {
+  "id": "F097",
+  "name": "ytd.opex_people.budget",
+  "label": "People, budget, year to date",
+  "value": "211050.00",
+  "unit": "usd",
+  "shown_as": "$211,050",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "people"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_PEOPLE"
+ },
+ {
+  "id": "F098",
+  "name": "ytd.opex_people.var",
+  "label": "People, actual less budget, year to date",
+  "value": "2314.12",
+  "unit": "usd",
+  "shown_as": "$2,314",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "people"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_PEOPLE"
+ },
+ {
+  "id": "F099",
+  "name": "ytd.opex_people.var_pct",
+  "label": "People, variance as a share of budget, year to date",
+  "value": "1.10",
+  "unit": "pct",
+  "shown_as": "1.1%",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "people"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_PEOPLE"
+ },
+ {
+  "id": "F100",
+  "name": "ytd.opex_it.actual",
+  "label": "IT, actual, year to date",
+  "value": "351519.38",
+  "unit": "usd",
+  "shown_as": "$351,519",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "IT"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_IT"
+ },
+ {
+  "id": "F101",
+  "name": "ytd.opex_it.budget",
+  "label": "IT, budget, year to date",
+  "value": "330030.00",
+  "unit": "usd",
+  "shown_as": "$330,030",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "IT"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_IT"
+ },
+ {
+  "id": "F102",
+  "name": "ytd.opex_it.var",
+  "label": "IT, actual less budget, year to date",
+  "value": "21489.38",
+  "unit": "usd",
+  "shown_as": "$21,489",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "IT"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_IT"
+ },
+ {
+  "id": "F103",
+  "name": "ytd.opex_it.var_pct",
+  "label": "IT, variance as a share of budget, year to date",
+  "value": "6.51",
+  "unit": "pct",
+  "shown_as": "6.5%",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "IT"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_IT"
+ },
+ {
+  "id": "F104",
+  "name": "ytd.opex_mgmt.actual",
+  "label": "Management, actual, year to date",
+  "value": "513519.46",
+  "unit": "usd",
+  "shown_as": "$513,519",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "management"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_MGMT"
+ },
+ {
+  "id": "F105",
+  "name": "ytd.opex_mgmt.budget",
+  "label": "Management, budget, year to date",
+  "value": "509220.00",
+  "unit": "usd",
+  "shown_as": "$509,220",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "management"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_MGMT"
+ },
+ {
+  "id": "F106",
+  "name": "ytd.opex_mgmt.var",
+  "label": "Management, actual less budget, year to date",
+  "value": "4299.46",
+  "unit": "usd",
+  "shown_as": "$4,299",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "management"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_MGMT"
+ },
+ {
+  "id": "F107",
+  "name": "ytd.opex_mgmt.var_pct",
+  "label": "Management, variance as a share of budget, year to date",
+  "value": "0.84",
+  "unit": "pct",
+  "shown_as": "0.8%",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "management"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX_MGMT"
+ },
+ {
+  "id": "F108",
+  "name": "ytd.opex.actual",
+  "label": "Operating expenses, actual, year to date",
+  "value": "1951062.48",
+  "unit": "usd",
+  "shown_as": "$1,951,062",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX"
+ },
+ {
+  "id": "F109",
+  "name": "ytd.opex.budget",
+  "label": "Operating expenses, budget, year to date",
+  "value": "1949940.00",
+  "unit": "usd",
+  "shown_as": "$1,949,940",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX"
+ },
+ {
+  "id": "F110",
+  "name": "ytd.opex.var",
+  "label": "Operating expenses, actual less budget, year to date",
+  "value": "1122.48",
+  "unit": "usd",
+  "shown_as": "$1,122",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX"
+ },
+ {
+  "id": "F111",
+  "name": "ytd.opex.var_pct",
+  "label": "Operating expenses, variance as a share of budget, year to date",
+  "value": "0.06",
+  "unit": "pct",
+  "shown_as": "0.1%",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#OPEX"
+ },
+ {
+  "id": "F112",
+  "name": "ytd.ebitda.actual",
+  "label": "EBITDA, actual, year to date",
+  "value": "1117125.26",
+  "unit": "usd",
+  "shown_as": "$1,117,125",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#EBITDA"
+ },
+ {
+  "id": "F113",
+  "name": "ytd.ebitda.budget",
+  "label": "EBITDA, budget, year to date",
+  "value": "1148209.70",
+  "unit": "usd",
+  "shown_as": "$1,148,210",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#EBITDA"
+ },
+ {
+  "id": "F114",
+  "name": "ytd.ebitda.var",
+  "label": "EBITDA, actual less budget, year to date",
+  "value": "-31084.44",
+  "unit": "usd",
+  "shown_as": "-$31,084",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#EBITDA"
+ },
+ {
+  "id": "F115",
+  "name": "ytd.ebitda.var_pct",
+  "label": "EBITDA, variance as a share of budget, year to date",
+  "value": "-2.71",
+  "unit": "pct",
+  "shown_as": "-2.7%",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#EBITDA"
+ },
+ {
+  "id": "F116",
+  "name": "ytd.gm_pct.actual",
+  "label": "Gross margin as a share of revenue, actual, year to date",
+  "value": "52.40",
+  "unit": "pct",
+  "shown_as": "52.4%",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#GM/REV"
+ },
+ {
+  "id": "F117",
+  "name": "ytd.gm_pct.budget",
+  "label": "Gross margin as a share of revenue, budget, year to date",
+  "value": "53.20",
+  "unit": "pct",
+  "shown_as": "53.2%",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#GM/REV"
+ },
+ {
+  "id": "F118",
+  "name": "ytd.gm_pct.var",
+  "label": "Gross margin as a share of revenue, actual less budget, year to date",
+  "value": "-0.80",
+  "unit": "points",
+  "shown_as": "-0.8 points",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#GM/REV"
+ },
+ {
+  "id": "F119",
+  "name": "ytd.ebitda_pct.actual",
+  "label": "EBITDA margin as a share of revenue, actual, year to date",
+  "value": "19.08",
+  "unit": "pct",
+  "shown_as": "19.1%",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "margin"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#EBITDA/REV"
+ },
+ {
+  "id": "F120",
+  "name": "ytd.ebitda_pct.budget",
+  "label": "EBITDA margin as a share of revenue, budget, year to date",
+  "value": "19.72",
+  "unit": "pct",
+  "shown_as": "19.7%",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "margin"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#EBITDA/REV"
+ },
+ {
+  "id": "F121",
+  "name": "ytd.ebitda_pct.var",
+  "label": "EBITDA margin as a share of revenue, actual less budget, year to date",
+  "value": "-0.64",
+  "unit": "points",
+  "shown_as": "-0.6 points",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "margin"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/budget_vs_actual_ytd.csv#EBITDA/REV"
+ },
+ {
+  "id": "F122",
+  "name": "ytd.bridge.volume",
+  "label": "Effect on EBITDA against budget, year to date: Billable hours (volume) at the average budget rate",
+  "value": "73299.93",
+  "unit": "usd",
+  "shown_as": "$73,300",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "hours",
+    "volume"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#rev_volume"
+ },
+ {
+  "id": "F123",
+  "name": "ytd.bridge.mix",
+  "label": "Effect on EBITDA against budget, year to date: Mix of clients, services and entities",
+  "value": "-16556.33",
+  "unit": "usd",
+  "shown_as": "-$16,556",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "mix"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#rev_mix"
+ },
+ {
+  "id": "F124",
+  "name": "ytd.bridge.price",
+  "label": "Effect on EBITDA against budget, year to date: Billing rates against budget rates",
+  "value": "12648.06",
+  "unit": "usd",
+  "shown_as": "$12,648",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "rate",
+    "rates",
+    "price",
+    "prices",
+    "pricing"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#rev_price"
+ },
+ {
+  "id": "F125",
+  "name": "ytd.bridge.del_volume",
+  "label": "Effect on EBITDA against budget, year to date: Delivery cost of the change in billable hours",
+  "value": "-33152.40",
+  "unit": "usd",
+  "shown_as": "-$33,152",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "hours",
+    "volume"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#del_volume"
+ },
+ {
+  "id": "F126",
+  "name": "ytd.bridge.del_efficiency",
+  "label": "Effect on EBITDA against budget, year to date: Delivery hours used per billable hour",
+  "value": "-35644.00",
+  "unit": "usd",
+  "shown_as": "-$35,644",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "hours",
+    "efficiency",
+    "overrun"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#del_efficiency"
+ },
+ {
+  "id": "F127",
+  "name": "ytd.bridge.del_rate",
+  "label": "Effect on EBITDA against budget, year to date: Delivery cost per hour",
+  "value": "-11302.37",
+  "unit": "usd",
+  "shown_as": "-$11,302",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "rate",
+    "rates",
+    "per hour",
+    "supplier"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#del_rate"
+ },
+ {
+  "id": "F128",
+  "name": "ytd.bridge.spend_sales",
+  "label": "Effect on EBITDA against budget, year to date: Sales spend",
+  "value": "-9007.10",
+  "unit": "usd",
+  "shown_as": "-$9,007",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "sales"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#spend|OPEX_SALES"
+ },
+ {
+  "id": "F129",
+  "name": "ytd.bridge.spend_finance",
+  "label": "Effect on EBITDA against budget, year to date: Finance spend",
+  "value": "30672.09",
+  "unit": "usd",
+  "shown_as": "$30,672",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "finance"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#spend|OPEX_FINANCE"
+ },
+ {
+  "id": "F130",
+  "name": "ytd.bridge.spend_people",
+  "label": "Effect on EBITDA against budget, year to date: People spend",
+  "value": "-3546.76",
+  "unit": "usd",
+  "shown_as": "-$3,547",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "people"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#spend|OPEX_PEOPLE"
+ },
+ {
+  "id": "F131",
+  "name": "ytd.bridge.spend_it",
+  "label": "Effect on EBITDA against budget, year to date: IT spend",
+  "value": "-23122.51",
+  "unit": "usd",
+  "shown_as": "-$23,123",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "IT"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#spend|OPEX_IT"
+ },
+ {
+  "id": "F132",
+  "name": "ytd.bridge.spend_mgmt",
+  "label": "Effect on EBITDA against budget, year to date: Management spend",
+  "value": "-7283.02",
+  "unit": "usd",
+  "shown_as": "-$7,283",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "management"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#spend|OPEX_MGMT"
+ },
+ {
+  "id": "F133",
+  "name": "ytd.bridge.fx",
+  "label": "Effect on EBITDA against budget, year to date: Exchange rate (revenue less costs)",
+  "value": "-8090.09",
+  "unit": "usd",
+  "shown_as": "-$8,090",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "exchange rate",
+    "exchange rates",
+    "currency",
+    "euro"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#fx"
+ },
+ {
+  "id": "F134",
+  "name": "ytd.bridge.ic_residual",
+  "label": "Effect on EBITDA against budget, year to date: Unmatched intercompany",
+  "value": "0.01",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "intercompany"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/ebitda_bridge_ytd.csv#ic_residual"
+ },
+ {
+  "id": "F135",
+  "name": "m.hours.actual",
+  "label": "Billable hours, actual, September 2027",
+  "value": "3409",
+  "unit": "hours",
+  "shown_as": "3,409 hours",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "hours"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv"
+ },
+ {
+  "id": "F136",
+  "name": "m.hours.budget",
+  "label": "Billable hours, budget, September 2027",
+  "value": "3411",
+  "unit": "hours",
+  "shown_as": "3,411 hours",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv"
+ },
+ {
+  "id": "F137",
+  "name": "m.hours.var",
+  "label": "Billable hours, actual less budget, September 2027",
+  "value": "-2",
+  "unit": "hours",
+  "shown_as": "-2 hours",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv"
+ },
+ {
+  "id": "F138",
+  "name": "m.rate.actual",
+  "label": "Average billing rate in USD, actual, September 2027",
+  "value": "195.07",
+  "unit": "rate",
+  "shown_as": "$195.07",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "rate",
+    "rates"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv"
+ },
+ {
+  "id": "F139",
+  "name": "m.rate.budget",
+  "label": "Average billing rate in USD, budget, September 2027",
+  "value": "198.11",
+  "unit": "rate",
+  "shown_as": "$198.11",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "rate",
+    "rates"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv"
+ },
+ {
+  "id": "F140",
+  "name": "m.efficiency.hbs-an",
+  "label": "Delivery hours used per billable hour, HBS-AN, September 2027 (budget: 1.00)",
+  "value": "0.9979",
+  "unit": "ratio",
+  "shown_as": "1.00",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "HBS-AN"
+   ]
+  ],
+  "source": "05_Combined_Data.csv"
+ },
+ {
+  "id": "F141",
+  "name": "m.efficiency.hbs-eu",
+  "label": "Delivery hours used per billable hour, HBS-EU, September 2027 (budget: 1.00)",
+  "value": "1.0174",
+  "unit": "ratio",
+  "shown_as": "1.02",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "HBS-EU"
+   ]
+  ],
+  "source": "05_Combined_Data.csv"
+ },
+ {
+  "id": "F142",
+  "name": "m.efficiency.hbs-us",
+  "label": "Delivery hours used per billable hour, HBS-US, September 2027 (budget: 1.00)",
+  "value": "1.0634",
+  "unit": "ratio",
+  "shown_as": "1.06",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "HBS-US"
+   ]
+  ],
+  "source": "05_Combined_Data.csv"
+ },
+ {
+  "id": "F143",
+  "name": "ytd.hours.actual",
+  "label": "Billable hours, actual, year to date",
+  "value": "29766",
+  "unit": "hours",
+  "shown_as": "29,766 hours",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "hours"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv"
+ },
+ {
+  "id": "F144",
+  "name": "ytd.hours.budget",
+  "label": "Billable hours, budget, year to date",
+  "value": "29396",
+  "unit": "hours",
+  "shown_as": "29,396 hours",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv"
+ },
+ {
+  "id": "F145",
+  "name": "ytd.hours.var",
+  "label": "Billable hours, actual less budget, year to date",
+  "value": "370",
+  "unit": "hours",
+  "shown_as": "370 hours",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv"
+ },
+ {
+  "id": "F146",
+  "name": "ytd.rate.actual",
+  "label": "Average billing rate in USD, actual, year to date",
+  "value": "196.69",
+  "unit": "rate",
+  "shown_as": "$196.69",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "rate",
+    "rates"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv"
+ },
+ {
+  "id": "F147",
+  "name": "ytd.rate.budget",
+  "label": "Average billing rate in USD, budget, year to date",
+  "value": "198.11",
+  "unit": "rate",
+  "shown_as": "$198.11",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "rate",
+    "rates"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv"
+ },
+ {
+  "id": "F148",
+  "name": "ytd.efficiency.hbs-an",
+  "label": "Delivery hours used per billable hour, HBS-AN, year to date (budget: 1.00)",
+  "value": "0.9991",
+  "unit": "ratio",
+  "shown_as": "1.00",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "HBS-AN"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "05_Combined_Data.csv"
+ },
+ {
+  "id": "F149",
+  "name": "ytd.efficiency.hbs-eu",
+  "label": "Delivery hours used per billable hour, HBS-EU, year to date (budget: 1.00)",
+  "value": "1.0103",
+  "unit": "ratio",
+  "shown_as": "1.01",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "HBS-EU"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "05_Combined_Data.csv"
+ },
+ {
+  "id": "F150",
+  "name": "ytd.efficiency.hbs-us",
+  "label": "Delivery hours used per billable hour, HBS-US, year to date (budget: 1.00)",
+  "value": "1.0232",
+  "unit": "ratio",
+  "shown_as": "1.02",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "HBS-US"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "05_Combined_Data.csv"
+ },
+ {
+  "id": "F151",
+  "name": "m.fx.actual",
+  "label": "Average EUR to USD rate applied, September 2027",
+  "value": "1.0520",
+  "unit": "fx",
+  "shown_as": "1.0520",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "rate",
+    "exchange"
+   ]
+  ],
+  "source": "04_FX_Rates.csv"
+ },
+ {
+  "id": "F152",
+  "name": "m.fx.budget",
+  "label": "EUR to USD rate in the budget",
+  "value": "1.1000",
+  "unit": "fx",
+  "shown_as": "1.1000",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "rate",
+    "exchange"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "data/fx_rates.csv#FX-EURUSD-2027-BUD"
+ },
+ {
+  "id": "F153",
+  "name": "m.client.c-01.actual",
+  "label": "Revenue from Client 01 Retail Co, actual, September 2027",
+  "value": "51030.00",
+  "unit": "usd",
+  "shown_as": "$51,030",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 01"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-01"
+ },
+ {
+  "id": "F154",
+  "name": "m.client.c-01.var",
+  "label": "Revenue from Client 01 Retail Co, actual less budget, September 2027",
+  "value": "-31080.00",
+  "unit": "usd",
+  "shown_as": "-$31,080",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 01"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-01"
+ },
+ {
+  "id": "F155",
+  "name": "m.client.c-01.hours_var",
+  "label": "Billable hours for Client 01 Retail Co, actual less budget, September 2027",
+  "value": "-148",
+  "unit": "hours",
+  "shown_as": "-148 hours",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 01"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-01"
+ },
+ {
+  "id": "F156",
+  "name": "m.client.c-01.rate_effect",
+  "label": "Revenue effect of billing rates for Client 01 Retail Co, September 2027",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 01"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-01"
+ },
+ {
+  "id": "F157",
+  "name": "m.client.c-02.actual",
+  "label": "Revenue from Client 02 Technology Co, actual, September 2027",
+  "value": "81840.00",
+  "unit": "usd",
+  "shown_as": "$81,840",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 02"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-02"
+ },
+ {
+  "id": "F158",
+  "name": "m.client.c-02.var",
+  "label": "Revenue from Client 02 Technology Co, actual less budget, September 2027",
+  "value": "9240.00",
+  "unit": "usd",
+  "shown_as": "$9,240",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 02"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-02"
+ },
+ {
+  "id": "F159",
+  "name": "m.client.c-02.hours_var",
+  "label": "Billable hours for Client 02 Technology Co, actual less budget, September 2027",
+  "value": "42",
+  "unit": "hours",
+  "shown_as": "42 hours",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 02"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-02"
+ },
+ {
+  "id": "F160",
+  "name": "m.client.c-02.rate_effect",
+  "label": "Revenue effect of billing rates for Client 02 Technology Co, September 2027",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 02"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-02"
+ },
+ {
+  "id": "F161",
+  "name": "m.client.c-03.actual",
+  "label": "Revenue from Client 03 Healthcare Co, actual, September 2027",
+  "value": "54530.00",
+  "unit": "usd",
+  "shown_as": "$54,530",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 03"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-03"
+ },
+ {
+  "id": "F162",
+  "name": "m.client.c-03.var",
+  "label": "Revenue from Client 03 Healthcare Co, actual less budget, September 2027",
+  "value": "-4510.00",
+  "unit": "usd",
+  "shown_as": "-$4,510",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 03"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-03"
+ },
+ {
+  "id": "F163",
+  "name": "m.client.c-03.hours_var",
+  "label": "Billable hours for Client 03 Healthcare Co, actual less budget, September 2027",
+  "value": "-22",
+  "unit": "hours",
+  "shown_as": "-22 hours",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 03"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-03"
+ },
+ {
+  "id": "F164",
+  "name": "m.client.c-03.rate_effect",
+  "label": "Revenue effect of billing rates for Client 03 Healthcare Co, September 2027",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 03"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-03"
+ },
+ {
+  "id": "F165",
+  "name": "m.client.c-04.actual",
+  "label": "Revenue from Client 04 Industrial Co, actual, September 2027",
+  "value": "51800.00",
+  "unit": "usd",
+  "shown_as": "$51,800",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 04"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-04"
+ },
+ {
+  "id": "F166",
+  "name": "m.client.c-04.var",
+  "label": "Revenue from Client 04 Industrial Co, actual less budget, September 2027",
+  "value": "200.00",
+  "unit": "usd",
+  "shown_as": "$200",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 04"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-04"
+ },
+ {
+  "id": "F167",
+  "name": "m.client.c-04.hours_var",
+  "label": "Billable hours for Client 04 Industrial Co, actual less budget, September 2027",
+  "value": "1",
+  "unit": "hours",
+  "shown_as": "1 hour",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 04"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-04"
+ },
+ {
+  "id": "F168",
+  "name": "m.client.c-04.rate_effect",
+  "label": "Revenue effect of billing rates for Client 04 Industrial Co, September 2027",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 04"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-04"
+ },
+ {
+  "id": "F169",
+  "name": "m.client.c-05.actual",
+  "label": "Revenue from Client 05 Retail Co, actual, September 2027",
+  "value": "46440.00",
+  "unit": "usd",
+  "shown_as": "$46,440",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 05"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-05"
+ },
+ {
+  "id": "F170",
+  "name": "m.client.c-05.var",
+  "label": "Revenue from Client 05 Retail Co, actual less budget, September 2027",
+  "value": "-2365.00",
+  "unit": "usd",
+  "shown_as": "-$2,365",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 05"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-05"
+ },
+ {
+  "id": "F171",
+  "name": "m.client.c-05.hours_var",
+  "label": "Billable hours for Client 05 Retail Co, actual less budget, September 2027",
+  "value": "-11",
+  "unit": "hours",
+  "shown_as": "-11 hours",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 05"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-05"
+ },
+ {
+  "id": "F172",
+  "name": "m.client.c-05.rate_effect",
+  "label": "Revenue effect of billing rates for Client 05 Retail Co, September 2027",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 05"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-05"
+ },
+ {
+  "id": "F173",
+  "name": "m.client.c-06.actual",
+  "label": "Revenue from Client 06 Technology Inc, actual, September 2027",
+  "value": "58857.75",
+  "unit": "usd",
+  "shown_as": "$58,858",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 06"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-06"
+ },
+ {
+  "id": "F174",
+  "name": "m.client.c-06.var",
+  "label": "Revenue from Client 06 Technology Inc, actual less budget, September 2027",
+  "value": "1692.75",
+  "unit": "usd",
+  "shown_as": "$1,693",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 06"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-06"
+ },
+ {
+  "id": "F175",
+  "name": "m.client.c-06.hours_var",
+  "label": "Billable hours for Client 06 Technology Inc, actual less budget, September 2027",
+  "value": "-6",
+  "unit": "hours",
+  "shown_as": "-6 hours",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 06"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-06"
+ },
+ {
+  "id": "F176",
+  "name": "m.client.c-06.rate_effect",
+  "label": "Revenue effect of billing rates for Client 06 Technology Inc, September 2027",
+  "value": "2802.75",
+  "unit": "usd",
+  "shown_as": "$2,803",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 06"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-06"
+ },
+ {
+  "id": "F177",
+  "name": "m.client.c-07.actual",
+  "label": "Revenue from Client 07 Healthcare Inc, actual, September 2027",
+  "value": "42175.00",
+  "unit": "usd",
+  "shown_as": "$42,175",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 07"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-07"
+ },
+ {
+  "id": "F178",
+  "name": "m.client.c-07.var",
+  "label": "Revenue from Client 07 Healthcare Inc, actual less budget, September 2027",
+  "value": "-2975.00",
+  "unit": "usd",
+  "shown_as": "-$2,975",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 07"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-07"
+ },
+ {
+  "id": "F179",
+  "name": "m.client.c-07.hours_var",
+  "label": "Billable hours for Client 07 Healthcare Inc, actual less budget, September 2027",
+  "value": "-17",
+  "unit": "hours",
+  "shown_as": "-17 hours",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 07"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-07"
+ },
+ {
+  "id": "F180",
+  "name": "m.client.c-07.rate_effect",
+  "label": "Revenue effect of billing rates for Client 07 Healthcare Inc, September 2027",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 07"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-07"
+ },
+ {
+  "id": "F181",
+  "name": "m.client.c-08.actual",
+  "label": "Revenue from Client 08 Technology Inc, actual, September 2027",
+  "value": "45685.50",
+  "unit": "usd",
+  "shown_as": "$45,686",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 08"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-08"
+ },
+ {
+  "id": "F182",
+  "name": "m.client.c-08.var",
+  "label": "Revenue from Client 08 Technology Inc, actual less budget, September 2027",
+  "value": "2555.50",
+  "unit": "usd",
+  "shown_as": "$2,556",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 08"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-08"
+ },
+ {
+  "id": "F183",
+  "name": "m.client.c-08.hours_var",
+  "label": "Billable hours for Client 08 Technology Inc, actual less budget, September 2027",
+  "value": "2",
+  "unit": "hours",
+  "shown_as": "2 hours",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 08"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-08"
+ },
+ {
+  "id": "F184",
+  "name": "m.client.c-08.rate_effect",
+  "label": "Revenue effect of billing rates for Client 08 Technology Inc, September 2027",
+  "value": "2175.50",
+  "unit": "usd",
+  "shown_as": "$2,176",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 08"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-08"
+ },
+ {
+  "id": "F185",
+  "name": "m.client.c-09.actual",
+  "label": "Revenue from Client 09 Industrial Inc, actual, September 2027",
+  "value": "31960.00",
+  "unit": "usd",
+  "shown_as": "$31,960",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 09"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-09"
+ },
+ {
+  "id": "F186",
+  "name": "m.client.c-09.var",
+  "label": "Revenue from Client 09 Industrial Inc, actual less budget, September 2027",
+  "value": "510.00",
+  "unit": "usd",
+  "shown_as": "$510",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 09"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-09"
+ },
+ {
+  "id": "F187",
+  "name": "m.client.c-09.hours_var",
+  "label": "Billable hours for Client 09 Industrial Inc, actual less budget, September 2027",
+  "value": "3",
+  "unit": "hours",
+  "shown_as": "3 hours",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 09"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-09"
+ },
+ {
+  "id": "F188",
+  "name": "m.client.c-09.rate_effect",
+  "label": "Revenue effect of billing rates for Client 09 Industrial Inc, September 2027",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 09"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-09"
+ },
+ {
+  "id": "F189",
+  "name": "m.client.c-10.actual",
+  "label": "Revenue from Client 10 Retail B.V., actual, September 2027",
+  "value": "44325.39",
+  "unit": "usd",
+  "shown_as": "$44,325",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 10"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-10"
+ },
+ {
+  "id": "F190",
+  "name": "m.client.c-10.var",
+  "label": "Revenue from Client 10 Retail B.V., actual less budget, September 2027",
+  "value": "-3117.61",
+  "unit": "usd",
+  "shown_as": "-$3,118",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 10"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-10"
+ },
+ {
+  "id": "F191",
+  "name": "m.client.c-10.hours_var",
+  "label": "Billable hours for Client 10 Retail B.V., actual less budget, September 2027",
+  "value": "4",
+  "unit": "hours",
+  "shown_as": "4 hours",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 10"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-10"
+ },
+ {
+  "id": "F192",
+  "name": "m.client.c-10.rate_effect",
+  "label": "Revenue effect of billing rates for Client 10 Retail B.V., September 2027",
+  "value": "-1931.16",
+  "unit": "usd",
+  "shown_as": "-$1,931",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 10"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-10"
+ },
+ {
+  "id": "F193",
+  "name": "m.client.c-11.actual",
+  "label": "Revenue from Client 11 Technology B.V., actual, September 2027",
+  "value": "67301.70",
+  "unit": "usd",
+  "shown_as": "$67,302",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 11"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-11"
+ },
+ {
+  "id": "F194",
+  "name": "m.client.c-11.var",
+  "label": "Revenue from Client 11 Technology B.V., actual less budget, September 2027",
+  "value": "-4165.30",
+  "unit": "usd",
+  "shown_as": "-$4,165",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 11"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-11"
+ },
+ {
+  "id": "F195",
+  "name": "m.client.c-11.hours_var",
+  "label": "Billable hours for Client 11 Technology B.V., actual less budget, September 2027",
+  "value": "-6",
+  "unit": "hours",
+  "shown_as": "-6 hours",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 11"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-11"
+ },
+ {
+  "id": "F196",
+  "name": "m.client.c-11.rate_effect",
+  "label": "Revenue effect of billing rates for Client 11 Technology B.V., September 2027",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 11"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-11"
+ },
+ {
+  "id": "F197",
+  "name": "m.client.c-12.actual",
+  "label": "Revenue from Client 12 Healthcare B.V., actual, September 2027",
+  "value": "37367.04",
+  "unit": "usd",
+  "shown_as": "$37,367",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 12"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-12"
+ },
+ {
+  "id": "F198",
+  "name": "m.client.c-12.var",
+  "label": "Revenue from Client 12 Healthcare B.V., actual less budget, September 2027",
+  "value": "-280.46",
+  "unit": "usd",
+  "shown_as": "-$280",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 12"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-12"
+ },
+ {
+  "id": "F199",
+  "name": "m.client.c-12.hours_var",
+  "label": "Billable hours for Client 12 Healthcare B.V., actual less budget, September 2027",
+  "value": "7",
+  "unit": "hours",
+  "shown_as": "7 hours",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 12"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-12"
+ },
+ {
+  "id": "F200",
+  "name": "m.client.c-12.rate_effect",
+  "label": "Revenue effect of billing rates for Client 12 Healthcare B.V., September 2027",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 12"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-12"
+ },
+ {
+  "id": "F201",
+  "name": "m.client.c-13.actual",
+  "label": "Revenue from Client 13 Industrial B.V., actual, September 2027",
+  "value": "26741.84",
+  "unit": "usd",
+  "shown_as": "$26,742",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 13"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-13"
+ },
+ {
+  "id": "F202",
+  "name": "m.client.c-13.var",
+  "label": "Revenue from Client 13 Industrial B.V., actual less budget, September 2027",
+  "value": "-1390.66",
+  "unit": "usd",
+  "shown_as": "-$1,391",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 13"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-13"
+ },
+ {
+  "id": "F203",
+  "name": "m.client.c-13.hours_var",
+  "label": "Billable hours for Client 13 Industrial B.V., actual less budget, September 2027",
+  "value": "-1",
+  "unit": "hours",
+  "shown_as": "-1 hour",
+  "period": "month",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 13"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-13"
+ },
+ {
+  "id": "F204",
+  "name": "m.client.c-13.rate_effect",
+  "label": "Revenue effect of billing rates for Client 13 Industrial B.V., September 2027",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 13"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-13"
+ },
+ {
+  "id": "F205",
+  "name": "m.client.c-14.actual",
+  "label": "Revenue from Client 14 Technology B.V., actual, September 2027",
+  "value": "24932.40",
+  "unit": "usd",
+  "shown_as": "$24,932",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 14"
+   ],
+   [
+    "revenue"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-14"
+ },
+ {
+  "id": "F206",
+  "name": "m.client.c-14.var",
+  "label": "Revenue from Client 14 Technology B.V., actual less budget, September 2027",
+  "value": "24932.40",
+  "unit": "usd",
+  "shown_as": "$24,932",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 14"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-14"
+ },
+ {
+  "id": "F207",
+  "name": "m.client.c-14.hours_var",
+  "label": "Billable hours for Client 14 Technology B.V., actual less budget, September 2027",
+  "value": "150",
+  "unit": "hours",
+  "shown_as": "150 hours",
+  "period": "month",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 14"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-14"
+ },
+ {
+  "id": "F208",
+  "name": "m.client.c-14.rate_effect",
+  "label": "Revenue effect of billing rates for Client 14 Technology B.V., September 2027",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "month",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 14"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ]
+  ],
+  "source": "variance/revenue_by_client_month.csv#C-14"
+ },
+ {
+  "id": "F209",
+  "name": "ytd.client.c-01.actual",
+  "label": "Revenue from Client 01 Retail Co, actual, year to date",
+  "value": "609210.00",
+  "unit": "usd",
+  "shown_as": "$609,210",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 01"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-01"
+ },
+ {
+  "id": "F210",
+  "name": "ytd.client.c-01.var",
+  "label": "Revenue from Client 01 Retail Co, actual less budget, year to date",
+  "value": "-99330.00",
+  "unit": "usd",
+  "shown_as": "-$99,330",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 01"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-01"
+ },
+ {
+  "id": "F211",
+  "name": "ytd.client.c-01.hours_var",
+  "label": "Billable hours for Client 01 Retail Co, actual less budget, year to date",
+  "value": "-473",
+  "unit": "hours",
+  "shown_as": "-473 hours",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 01"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-01"
+ },
+ {
+  "id": "F212",
+  "name": "ytd.client.c-01.rate_effect",
+  "label": "Revenue effect of billing rates for Client 01 Retail Co, year to date",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 01"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-01"
+ },
+ {
+  "id": "F213",
+  "name": "ytd.client.c-02.actual",
+  "label": "Revenue from Client 02 Technology Co, actual, year to date",
+  "value": "672320.00",
+  "unit": "usd",
+  "shown_as": "$672,320",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 02"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-02"
+ },
+ {
+  "id": "F214",
+  "name": "ytd.client.c-02.var",
+  "label": "Revenue from Client 02 Technology Co, actual less budget, year to date",
+  "value": "47080.00",
+  "unit": "usd",
+  "shown_as": "$47,080",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 02"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-02"
+ },
+ {
+  "id": "F215",
+  "name": "ytd.client.c-02.hours_var",
+  "label": "Billable hours for Client 02 Technology Co, actual less budget, year to date",
+  "value": "214",
+  "unit": "hours",
+  "shown_as": "214 hours",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 02"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-02"
+ },
+ {
+  "id": "F216",
+  "name": "ytd.client.c-02.rate_effect",
+  "label": "Revenue effect of billing rates for Client 02 Technology Co, year to date",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 02"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-02"
+ },
+ {
+  "id": "F217",
+  "name": "ytd.client.c-03.actual",
+  "label": "Revenue from Client 03 Healthcare Co, actual, year to date",
+  "value": "503275.00",
+  "unit": "usd",
+  "shown_as": "$503,275",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 03"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-03"
+ },
+ {
+  "id": "F218",
+  "name": "ytd.client.c-03.var",
+  "label": "Revenue from Client 03 Healthcare Co, actual less budget, year to date",
+  "value": "-6355.00",
+  "unit": "usd",
+  "shown_as": "-$6,355",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 03"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-03"
+ },
+ {
+  "id": "F219",
+  "name": "ytd.client.c-03.hours_var",
+  "label": "Billable hours for Client 03 Healthcare Co, actual less budget, year to date",
+  "value": "-31",
+  "unit": "hours",
+  "shown_as": "-31 hours",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 03"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-03"
+ },
+ {
+  "id": "F220",
+  "name": "ytd.client.c-03.rate_effect",
+  "label": "Revenue effect of billing rates for Client 03 Healthcare Co, year to date",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 03"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-03"
+ },
+ {
+  "id": "F221",
+  "name": "ytd.client.c-04.actual",
+  "label": "Revenue from Client 04 Industrial Co, actual, year to date",
+  "value": "442400.00",
+  "unit": "usd",
+  "shown_as": "$442,400",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 04"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-04"
+ },
+ {
+  "id": "F222",
+  "name": "ytd.client.c-04.var",
+  "label": "Revenue from Client 04 Industrial Co, actual less budget, year to date",
+  "value": "-1800.00",
+  "unit": "usd",
+  "shown_as": "-$1,800",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 04"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-04"
+ },
+ {
+  "id": "F223",
+  "name": "ytd.client.c-04.hours_var",
+  "label": "Billable hours for Client 04 Industrial Co, actual less budget, year to date",
+  "value": "-9",
+  "unit": "hours",
+  "shown_as": "-9 hours",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 04"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-04"
+ },
+ {
+  "id": "F224",
+  "name": "ytd.client.c-04.rate_effect",
+  "label": "Revenue effect of billing rates for Client 04 Industrial Co, year to date",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 04"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-04"
+ },
+ {
+  "id": "F225",
+  "name": "ytd.client.c-05.actual",
+  "label": "Revenue from Client 05 Retail Co, actual, year to date",
+  "value": "418605.00",
+  "unit": "usd",
+  "shown_as": "$418,605",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 05"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-05"
+ },
+ {
+  "id": "F226",
+  "name": "ytd.client.c-05.var",
+  "label": "Revenue from Client 05 Retail Co, actual less budget, year to date",
+  "value": "-1505.00",
+  "unit": "usd",
+  "shown_as": "-$1,505",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 05"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-05"
+ },
+ {
+  "id": "F227",
+  "name": "ytd.client.c-05.hours_var",
+  "label": "Billable hours for Client 05 Retail Co, actual less budget, year to date",
+  "value": "-7",
+  "unit": "hours",
+  "shown_as": "-7 hours",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 05"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-05"
+ },
+ {
+  "id": "F228",
+  "name": "ytd.client.c-05.rate_effect",
+  "label": "Revenue effect of billing rates for Client 05 Retail Co, year to date",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 05"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-05"
+ },
+ {
+  "id": "F229",
+  "name": "ytd.client.c-06.actual",
+  "label": "Revenue from Client 06 Technology Inc, actual, year to date",
+  "value": "515317.50",
+  "unit": "usd",
+  "shown_as": "$515,318",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 06"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-06"
+ },
+ {
+  "id": "F230",
+  "name": "ytd.client.c-06.var",
+  "label": "Revenue from Client 06 Technology Inc, actual less budget, year to date",
+  "value": "22477.50",
+  "unit": "usd",
+  "shown_as": "$22,478",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 06"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-06"
+ },
+ {
+  "id": "F231",
+  "name": "ytd.client.c-06.hours_var",
+  "label": "Billable hours for Client 06 Technology Inc, actual less budget, year to date",
+  "value": "32",
+  "unit": "hours",
+  "shown_as": "32 hours",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 06"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-06"
+ },
+ {
+  "id": "F232",
+  "name": "ytd.client.c-06.rate_effect",
+  "label": "Revenue effect of billing rates for Client 06 Technology Inc, year to date",
+  "value": "16557.50",
+  "unit": "usd",
+  "shown_as": "$16,558",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 06"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-06"
+ },
+ {
+  "id": "F233",
+  "name": "ytd.client.c-07.actual",
+  "label": "Revenue from Client 07 Healthcare Inc, actual, year to date",
+  "value": "376425.00",
+  "unit": "usd",
+  "shown_as": "$376,425",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 07"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-07"
+ },
+ {
+  "id": "F234",
+  "name": "ytd.client.c-07.var",
+  "label": "Revenue from Client 07 Healthcare Inc, actual less budget, year to date",
+  "value": "-12250.00",
+  "unit": "usd",
+  "shown_as": "-$12,250",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 07"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-07"
+ },
+ {
+  "id": "F235",
+  "name": "ytd.client.c-07.hours_var",
+  "label": "Billable hours for Client 07 Healthcare Inc, actual less budget, year to date",
+  "value": "-70",
+  "unit": "hours",
+  "shown_as": "-70 hours",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 07"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-07"
+ },
+ {
+  "id": "F236",
+  "name": "ytd.client.c-07.rate_effect",
+  "label": "Revenue effect of billing rates for Client 07 Healthcare Inc, year to date",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 07"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-07"
+ },
+ {
+  "id": "F237",
+  "name": "ytd.client.c-08.actual",
+  "label": "Revenue from Client 08 Technology Inc, actual, year to date",
+  "value": "384636.00",
+  "unit": "usd",
+  "shown_as": "$384,636",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 08"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-08"
+ },
+ {
+  "id": "F238",
+  "name": "ytd.client.c-08.var",
+  "label": "Revenue from Client 08 Technology Inc, actual less budget, year to date",
+  "value": "13376.00",
+  "unit": "usd",
+  "shown_as": "$13,376",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 08"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-08"
+ },
+ {
+  "id": "F239",
+  "name": "ytd.client.c-08.hours_var",
+  "label": "Billable hours for Client 08 Technology Inc, actual less budget, year to date",
+  "value": "5",
+  "unit": "hours",
+  "shown_as": "5 hours",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 08"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-08"
+ },
+ {
+  "id": "F240",
+  "name": "ytd.client.c-08.rate_effect",
+  "label": "Revenue effect of billing rates for Client 08 Technology Inc, year to date",
+  "value": "12426.00",
+  "unit": "usd",
+  "shown_as": "$12,426",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 08"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-08"
+ },
+ {
+  "id": "F241",
+  "name": "ytd.client.c-09.actual",
+  "label": "Revenue from Client 09 Industrial Inc, actual, year to date",
+  "value": "274720.00",
+  "unit": "usd",
+  "shown_as": "$274,720",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 09"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-09"
+ },
+ {
+  "id": "F242",
+  "name": "ytd.client.c-09.var",
+  "label": "Revenue from Client 09 Industrial Inc, actual less budget, year to date",
+  "value": "3060.00",
+  "unit": "usd",
+  "shown_as": "$3,060",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 09"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-09"
+ },
+ {
+  "id": "F243",
+  "name": "ytd.client.c-09.hours_var",
+  "label": "Billable hours for Client 09 Industrial Inc, actual less budget, year to date",
+  "value": "18",
+  "unit": "hours",
+  "shown_as": "18 hours",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 09"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-09"
+ },
+ {
+  "id": "F244",
+  "name": "ytd.client.c-09.rate_effect",
+  "label": "Revenue effect of billing rates for Client 09 Industrial Inc, year to date",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 09"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-09"
+ },
+ {
+  "id": "F245",
+  "name": "ytd.client.c-10.actual",
+  "label": "Revenue from Client 10 Retail B.V., actual, year to date",
+  "value": "383429.06",
+  "unit": "usd",
+  "shown_as": "$383,429",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 10"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-10"
+ },
+ {
+  "id": "F246",
+  "name": "ytd.client.c-10.var",
+  "label": "Revenue from Client 10 Retail B.V., actual less budget, year to date",
+  "value": "-24956.94",
+  "unit": "usd",
+  "shown_as": "-$24,957",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 10"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-10"
+ },
+ {
+  "id": "F247",
+  "name": "ytd.client.c-10.hours_var",
+  "label": "Billable hours for Client 10 Retail B.V., actual less budget, year to date",
+  "value": "0",
+  "unit": "hours",
+  "shown_as": "0 hours",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 10"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-10"
+ },
+ {
+  "id": "F248",
+  "name": "ytd.client.c-10.rate_effect",
+  "label": "Revenue effect of billing rates for Client 10 Retail B.V., year to date",
+  "value": "-16335.44",
+  "unit": "usd",
+  "shown_as": "-$16,335",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 10"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-10"
+ },
+ {
+  "id": "F249",
+  "name": "ytd.client.c-11.actual",
+  "label": "Revenue from Client 11 Technology B.V., actual, year to date",
+  "value": "598970.52",
+  "unit": "usd",
+  "shown_as": "$598,971",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 11"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-11"
+ },
+ {
+  "id": "F250",
+  "name": "ytd.client.c-11.var",
+  "label": "Revenue from Client 11 Technology B.V., actual less budget, year to date",
+  "value": "-16589.48",
+  "unit": "usd",
+  "shown_as": "-$16,589",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 11"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-11"
+ },
+ {
+  "id": "F251",
+  "name": "ytd.client.c-11.hours_var",
+  "label": "Billable hours for Client 11 Technology B.V., actual less budget, year to date",
+  "value": "-18",
+  "unit": "hours",
+  "shown_as": "-18 hours",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 11"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-11"
+ },
+ {
+  "id": "F252",
+  "name": "ytd.client.c-11.rate_effect",
+  "label": "Revenue effect of billing rates for Client 11 Technology B.V., year to date",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 11"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-11"
+ },
+ {
+  "id": "F253",
+  "name": "ytd.client.c-12.actual",
+  "label": "Revenue from Client 12 Healthcare B.V., actual, year to date",
+  "value": "324248.02",
+  "unit": "usd",
+  "shown_as": "$324,248",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 12"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-12"
+ },
+ {
+  "id": "F254",
+  "name": "ytd.client.c-12.var",
+  "label": "Revenue from Client 12 Healthcare B.V., actual less budget, year to date",
+  "value": "-944.98",
+  "unit": "usd",
+  "shown_as": "-$945",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 12"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-12"
+ },
+ {
+  "id": "F255",
+  "name": "ytd.client.c-12.hours_var",
+  "label": "Billable hours for Client 12 Healthcare B.V., actual less budget, year to date",
+  "value": "31",
+  "unit": "hours",
+  "shown_as": "31 hours",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 12"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-12"
+ },
+ {
+  "id": "F256",
+  "name": "ytd.client.c-12.rate_effect",
+  "label": "Revenue effect of billing rates for Client 12 Healthcare B.V., year to date",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 12"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-12"
+ },
+ {
+  "id": "F257",
+  "name": "ytd.client.c-13.actual",
+  "label": "Revenue from Client 13 Industrial B.V., actual, year to date",
+  "value": "237129.85",
+  "unit": "usd",
+  "shown_as": "$237,130",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 13"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-13"
+ },
+ {
+  "id": "F258",
+  "name": "ytd.client.c-13.var",
+  "label": "Revenue from Client 13 Industrial B.V., actual less budget, year to date",
+  "value": "-5150.65",
+  "unit": "usd",
+  "shown_as": "-$5,151",
+  "period": "ytd",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "Client 13"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-13"
+ },
+ {
+  "id": "F259",
+  "name": "ytd.client.c-13.hours_var",
+  "label": "Billable hours for Client 13 Industrial B.V., actual less budget, year to date",
+  "value": "1",
+  "unit": "hours",
+  "shown_as": "1 hour",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 13"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-13"
+ },
+ {
+  "id": "F260",
+  "name": "ytd.client.c-13.rate_effect",
+  "label": "Revenue effect of billing rates for Client 13 Industrial B.V., year to date",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 13"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-13"
+ },
+ {
+  "id": "F261",
+  "name": "ytd.client.c-14.actual",
+  "label": "Revenue from Client 14 Technology B.V., actual, year to date",
+  "value": "114090.85",
+  "unit": "usd",
+  "shown_as": "$114,091",
+  "period": "ytd",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Client 14"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-14"
+ },
+ {
+  "id": "F262",
+  "name": "ytd.client.c-14.var",
+  "label": "Revenue from Client 14 Technology B.V., actual less budget, year to date",
+  "value": "114090.85",
+  "unit": "usd",
+  "shown_as": "$114,091",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 14"
+   ],
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-14"
+ },
+ {
+  "id": "F263",
+  "name": "ytd.client.c-14.hours_var",
+  "label": "Billable hours for Client 14 Technology B.V., actual less budget, year to date",
+  "value": "677",
+  "unit": "hours",
+  "shown_as": "677 hours",
+  "period": "ytd",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "Client 14"
+   ],
+   [
+    "hours"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-14"
+ },
+ {
+  "id": "F264",
+  "name": "ytd.client.c-14.rate_effect",
+  "label": "Revenue effect of billing rates for Client 14 Technology B.V., year to date",
+  "value": "0.00",
+  "unit": "usd",
+  "shown_as": "$0",
+  "period": "ytd",
+  "direction": "flat",
+  "effect": "on budget",
+  "must_mention": [
+   [
+    "Client 14"
+   ],
+   [
+    "rate",
+    "rates",
+    "price",
+    "discount",
+    "uplift"
+   ],
+   [
+    "year to date",
+    "year-to-date",
+    "YTD"
+   ]
+  ],
+  "source": "variance/revenue_by_client_ytd.csv#C-14"
+ },
+ {
+  "id": "F265",
+  "name": "m.document.1",
+  "label": "Single document: Annual analytics licence, Vendor 29 Licensing (HBS-US, IT, AP-2709-018)",
+  "value": "24000.00",
+  "unit": "usd",
+  "shown_as": "$24,000",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Vendor 29 Licensing",
+    "annual analytics licence"
+   ]
+  ],
+  "source": "05_Combined_Data.csv#2027-09-HBS-US_costs-019"
+ },
+ {
+  "id": "F266",
+  "name": "m.document.2",
+  "label": "Single document: Marketing, Vendor 41 Marketing (HBS-AN, Sales, B2709016)",
+  "value": "6000.00",
+  "unit": "usd",
+  "shown_as": "$6,000",
+  "period": "month",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "Vendor 41 Marketing",
+    "marketing"
+   ]
+  ],
+  "source": "05_Combined_Data.csv#2027-09-HBS-AN_month_end-032"
+ },
+ {
+  "id": "F267",
+  "name": "fy.rev.outlook",
+  "label": "Revenue, full-year outlook (actual to date plus run-rate forecast)",
+  "value": "7809471.61",
+  "unit": "usd",
+  "shown_as": "$7,809,472",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#REV"
+ },
+ {
+  "id": "F268",
+  "name": "fy.rev.budget",
+  "label": "Revenue, full-year budget",
+  "value": "7804453.50",
+  "unit": "usd",
+  "shown_as": "$7,804,454",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#REV"
+ },
+ {
+  "id": "F269",
+  "name": "fy.rev.var",
+  "label": "Revenue, full-year outlook less budget",
+  "value": "5018.11",
+  "unit": "usd",
+  "shown_as": "$5,018",
+  "period": "fy",
+  "direction": "up",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#REV"
+ },
+ {
+  "id": "F270",
+  "name": "q4.rev.forecast",
+  "label": "Revenue, run-rate forecast for 2027-10 to 2027-12",
+  "value": "1954694.77",
+  "unit": "usd",
+  "shown_as": "$1,954,695",
+  "period": "q4",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#REV"
+ },
+ {
+  "id": "F271",
+  "name": "q4.rev.budget",
+  "label": "Revenue, budget for 2027-10 to 2027-12",
+  "value": "1980879.00",
+  "unit": "usd",
+  "shown_as": "$1,980,879",
+  "period": "q4",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#REV"
+ },
+ {
+  "id": "F272",
+  "name": "q4.rev.var",
+  "label": "Revenue, forecast less budget for 2027-10 to 2027-12",
+  "value": "-26184.23",
+  "unit": "usd",
+  "shown_as": "-$26,184",
+  "period": "q4",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "revenue"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#REV"
+ },
+ {
+  "id": "F273",
+  "name": "fy.dc.outlook",
+  "label": "Delivery cost, full-year outlook (actual to date plus run-rate forecast)",
+  "value": "3728743.43",
+  "unit": "usd",
+  "shown_as": "$3,728,743",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#DC"
+ },
+ {
+  "id": "F274",
+  "name": "fy.dc.budget",
+  "label": "Delivery cost, full-year budget",
+  "value": "3652472.40",
+  "unit": "usd",
+  "shown_as": "$3,652,472",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#DC"
+ },
+ {
+  "id": "F275",
+  "name": "fy.dc.var",
+  "label": "Delivery cost, full-year outlook less budget",
+  "value": "76271.03",
+  "unit": "usd",
+  "shown_as": "$76,271",
+  "period": "fy",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#DC"
+ },
+ {
+  "id": "F276",
+  "name": "q4.dc.forecast",
+  "label": "Delivery cost, run-rate forecast for 2027-10 to 2027-12",
+  "value": "942154.32",
+  "unit": "usd",
+  "shown_as": "$942,154",
+  "period": "q4",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#DC"
+ },
+ {
+  "id": "F277",
+  "name": "q4.dc.budget",
+  "label": "Delivery cost, budget for 2027-10 to 2027-12",
+  "value": "927047.60",
+  "unit": "usd",
+  "shown_as": "$927,048",
+  "period": "q4",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#DC"
+ },
+ {
+  "id": "F278",
+  "name": "q4.dc.var",
+  "label": "Delivery cost, forecast less budget for 2027-10 to 2027-12",
+  "value": "15106.72",
+  "unit": "usd",
+  "shown_as": "$15,107",
+  "period": "q4",
+  "direction": "up",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "delivery"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#DC"
+ },
+ {
+  "id": "F279",
+  "name": "fy.gm.outlook",
+  "label": "Gross margin, full-year outlook (actual to date plus run-rate forecast)",
+  "value": "4080728.19",
+  "unit": "usd",
+  "shown_as": "$4,080,728",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#GM"
+ },
+ {
+  "id": "F280",
+  "name": "fy.gm.budget",
+  "label": "Gross margin, full-year budget",
+  "value": "4151981.10",
+  "unit": "usd",
+  "shown_as": "$4,151,981",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#GM"
+ },
+ {
+  "id": "F281",
+  "name": "fy.gm.var",
+  "label": "Gross margin, full-year outlook less budget",
+  "value": "-71252.91",
+  "unit": "usd",
+  "shown_as": "-$71,253",
+  "period": "fy",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#GM"
+ },
+ {
+  "id": "F282",
+  "name": "q4.gm.forecast",
+  "label": "Gross margin, run-rate forecast for 2027-10 to 2027-12",
+  "value": "1012540.46",
+  "unit": "usd",
+  "shown_as": "$1,012,540",
+  "period": "q4",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#GM"
+ },
+ {
+  "id": "F283",
+  "name": "q4.gm.budget",
+  "label": "Gross margin, budget for 2027-10 to 2027-12",
+  "value": "1053831.40",
+  "unit": "usd",
+  "shown_as": "$1,053,831",
+  "period": "q4",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#GM"
+ },
+ {
+  "id": "F284",
+  "name": "q4.gm.var",
+  "label": "Gross margin, forecast less budget for 2027-10 to 2027-12",
+  "value": "-41290.94",
+  "unit": "usd",
+  "shown_as": "-$41,291",
+  "period": "q4",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "gross margin",
+    "gross profit"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#GM"
+ },
+ {
+  "id": "F285",
+  "name": "fy.opex.outlook",
+  "label": "Operating expenses, full-year outlook (actual to date plus run-rate forecast)",
+  "value": "2589577.14",
+  "unit": "usd",
+  "shown_as": "$2,589,577",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#OPEX"
+ },
+ {
+  "id": "F286",
+  "name": "fy.opex.budget",
+  "label": "Operating expenses, full-year budget",
+  "value": "2599920.00",
+  "unit": "usd",
+  "shown_as": "$2,599,920",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#OPEX"
+ },
+ {
+  "id": "F287",
+  "name": "fy.opex.var",
+  "label": "Operating expenses, full-year outlook less budget",
+  "value": "-10342.86",
+  "unit": "usd",
+  "shown_as": "-$10,343",
+  "period": "fy",
+  "direction": "down",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#OPEX"
+ },
+ {
+  "id": "F288",
+  "name": "q4.opex.forecast",
+  "label": "Operating expenses, run-rate forecast for 2027-10 to 2027-12",
+  "value": "638514.66",
+  "unit": "usd",
+  "shown_as": "$638,515",
+  "period": "q4",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#OPEX"
+ },
+ {
+  "id": "F289",
+  "name": "q4.opex.budget",
+  "label": "Operating expenses, budget for 2027-10 to 2027-12",
+  "value": "649980.00",
+  "unit": "usd",
+  "shown_as": "$649,980",
+  "period": "q4",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#OPEX"
+ },
+ {
+  "id": "F290",
+  "name": "q4.opex.var",
+  "label": "Operating expenses, forecast less budget for 2027-10 to 2027-12",
+  "value": "-11465.34",
+  "unit": "usd",
+  "shown_as": "-$11,465",
+  "period": "q4",
+  "direction": "down",
+  "effect": "favourable",
+  "must_mention": [
+   [
+    "operating expenses",
+    "operating costs",
+    "overheads"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#OPEX"
+ },
+ {
+  "id": "F291",
+  "name": "fy.ebitda.outlook",
+  "label": "EBITDA, full-year outlook (actual to date plus run-rate forecast)",
+  "value": "1491151.06",
+  "unit": "usd",
+  "shown_as": "$1,491,151",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#EBITDA"
+ },
+ {
+  "id": "F292",
+  "name": "fy.ebitda.budget",
+  "label": "EBITDA, full-year budget",
+  "value": "1552061.10",
+  "unit": "usd",
+  "shown_as": "$1,552,061",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#EBITDA"
+ },
+ {
+  "id": "F293",
+  "name": "fy.ebitda.var",
+  "label": "EBITDA, full-year outlook less budget",
+  "value": "-60910.04",
+  "unit": "usd",
+  "shown_as": "-$60,910",
+  "period": "fy",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#EBITDA"
+ },
+ {
+  "id": "F294",
+  "name": "q4.ebitda.forecast",
+  "label": "EBITDA, run-rate forecast for 2027-10 to 2027-12",
+  "value": "374025.80",
+  "unit": "usd",
+  "shown_as": "$374,026",
+  "period": "q4",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#EBITDA"
+ },
+ {
+  "id": "F295",
+  "name": "q4.ebitda.budget",
+  "label": "EBITDA, budget for 2027-10 to 2027-12",
+  "value": "403851.40",
+  "unit": "usd",
+  "shown_as": "$403,851",
+  "period": "q4",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#EBITDA"
+ },
+ {
+  "id": "F296",
+  "name": "q4.ebitda.var",
+  "label": "EBITDA, forecast less budget for 2027-10 to 2027-12",
+  "value": "-29825.60",
+  "unit": "usd",
+  "shown_as": "-$29,826",
+  "period": "q4",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "fourth quarter",
+    "Q4",
+    "remaining months",
+    "last three months",
+    "October to December"
+   ]
+  ],
+  "source": "forecast/outlook.csv#EBITDA"
+ },
+ {
+  "id": "F297",
+  "name": "fy.ebitda_pct.outlook",
+  "label": "EBITDA margin, full-year outlook",
+  "value": "19.09",
+  "unit": "pct",
+  "shown_as": "19.1%",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "margin"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#EBITDA/REV"
+ },
+ {
+  "id": "F298",
+  "name": "fy.ebitda_pct.budget",
+  "label": "EBITDA margin, full-year budget",
+  "value": "19.89",
+  "unit": "pct",
+  "shown_as": "19.9%",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "margin"
+   ],
+   [
+    "budget",
+    "budgeted",
+    "plan",
+    "planned"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#EBITDA/REV"
+ },
+ {
+  "id": "F299",
+  "name": "fy.ebitda_pct.target",
+  "label": "EBITDA margin target set by management",
+  "value": "20.00",
+  "unit": "pct",
+  "shown_as": "20.0%",
+  "period": "fy",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "margin"
+   ],
+   [
+    "target"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "config/engagement.json#target_ebitda_margin"
+ },
+ {
+  "id": "F300",
+  "name": "fy.gap_to_target",
+  "label": "Full-year outlook EBITDA less the EBITDA the margin target requires",
+  "value": "-70743.26",
+  "unit": "usd",
+  "shown_as": "-$70,743",
+  "period": "fy",
+  "direction": "down",
+  "effect": "unfavourable",
+  "must_mention": [
+   [
+    "EBITDA"
+   ],
+   [
+    "target"
+   ],
+   [
+    "full year",
+    "full-year",
+    "outlook"
+   ]
+  ],
+  "source": "forecast/outlook.csv#GAP"
+ },
+ {
+  "id": "F301",
+  "name": "run.files",
+  "label": "Source files read",
+  "value": "5",
+  "unit": "count",
+  "shown_as": "5",
+  "period": "run",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "file",
+    "files",
+    "row",
+    "rows",
+    "item",
+    "items",
+    "control",
+    "controls",
+    "check",
+    "checks"
+   ]
+  ],
+  "source": "release_controls.csv / 10_Exceptions.csv"
+ },
+ {
+  "id": "F302",
+  "name": "run.rows_read",
+  "label": "Source rows read",
+  "value": "101",
+  "unit": "count",
+  "shown_as": "101",
+  "period": "run",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "file",
+    "files",
+    "row",
+    "rows",
+    "item",
+    "items",
+    "control",
+    "controls",
+    "check",
+    "checks"
+   ]
+  ],
+  "source": "release_controls.csv / 10_Exceptions.csv"
+ },
+ {
+  "id": "F303",
+  "name": "run.rows_accepted",
+  "label": "Source rows accepted into the ledger",
+  "value": "101",
+  "unit": "count",
+  "shown_as": "101",
+  "period": "run",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "file",
+    "files",
+    "row",
+    "rows",
+    "item",
+    "items",
+    "control",
+    "controls",
+    "check",
+    "checks"
+   ]
+  ],
+  "source": "release_controls.csv / 10_Exceptions.csv"
+ },
+ {
+  "id": "F304",
+  "name": "run.rows_rejected",
+  "label": "Source rows rejected and listed",
+  "value": "0",
+  "unit": "count",
+  "shown_as": "0",
+  "period": "run",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "file",
+    "files",
+    "row",
+    "rows",
+    "item",
+    "items",
+    "control",
+    "controls",
+    "check",
+    "checks"
+   ]
+  ],
+  "source": "release_controls.csv / 10_Exceptions.csv"
+ },
+ {
+  "id": "F305",
+  "name": "run.exceptions",
+  "label": "Items on the exception log",
+  "value": "2",
+  "unit": "count",
+  "shown_as": "2",
+  "period": "run",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "file",
+    "files",
+    "row",
+    "rows",
+    "item",
+    "items",
+    "control",
+    "controls",
+    "check",
+    "checks"
+   ]
+  ],
+  "source": "release_controls.csv / 10_Exceptions.csv"
+ },
+ {
+  "id": "F306",
+  "name": "run.review_items",
+  "label": "Exception items left for review",
+  "value": "2",
+  "unit": "count",
+  "shown_as": "2",
+  "period": "run",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "file",
+    "files",
+    "row",
+    "rows",
+    "item",
+    "items",
+    "control",
+    "controls",
+    "check",
+    "checks"
+   ]
+  ],
+  "source": "release_controls.csv / 10_Exceptions.csv"
+ },
+ {
+  "id": "F307",
+  "name": "run.controls_pass",
+  "label": "Release controls passed",
+  "value": "11",
+  "unit": "count",
+  "shown_as": "11",
+  "period": "run",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "file",
+    "files",
+    "row",
+    "rows",
+    "item",
+    "items",
+    "control",
+    "controls",
+    "check",
+    "checks"
+   ]
+  ],
+  "source": "release_controls.csv / 10_Exceptions.csv"
+ },
+ {
+  "id": "F308",
+  "name": "run.controls_fail",
+  "label": "Release controls failed",
+  "value": "0",
+  "unit": "count",
+  "shown_as": "0",
+  "period": "run",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "file",
+    "files",
+    "row",
+    "rows",
+    "item",
+    "items",
+    "control",
+    "controls",
+    "check",
+    "checks"
+   ]
+  ],
+  "source": "release_controls.csv / 10_Exceptions.csv"
+ },
+ {
+  "id": "F309",
+  "name": "run.controls_na",
+  "label": "Release controls not applicable to this scope",
+  "value": "2",
+  "unit": "count",
+  "shown_as": "2",
+  "period": "run",
+  "direction": "",
+  "effect": "",
+  "must_mention": [
+   [
+    "file",
+    "files",
+    "row",
+    "rows",
+    "item",
+    "items",
+    "control",
+    "controls",
+    "check",
+    "checks"
+   ]
+  ],
+  "source": "release_controls.csv / 10_Exceptions.csv"
+ }
+]

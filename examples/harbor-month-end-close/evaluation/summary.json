@@ -1,0 +1,1107 @@
+{
+ "missed_variants_under_extended": {
+  "P15": [
+   "/10 on a one-off cost",
+   "/10 on a one-off cost",
+   "x100 on a one-off cost",
+   "x10 on a one-off cost",
+   "x10 on a one-off cost",
+   "/10 on a one-off cost"
+  ],
+  "P20": [
+   "+2%",
+   "-2%",
+   "+2%",
+   "+2%",
+   "+2%",
+   "-2%",
+   "-2%",
+   "+2%",
+   "-2%",
+   "+2%",
+   "+2%",
+   "-2%",
+   "-2%",
+   "-2%"
+  ],
+  "P21": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "P19": [
+   "one-off document",
+   "one-off document",
+   "one-off document",
+   "one-off document",
+   "one-off document",
+   "one-off document",
+   "one-off document",
+   "one-off document",
+   "one-off document",
+   "one-off document",
+   "one-off document",
+   "one-off document"
+  ],
+  "P22": [
+   "client billed for under six months",
+   "client billed for under six months",
+   "client billed for under six months",
+   "client billed for under six months",
+   "client billed for under six months",
+   "client billed for under six months",
+   "client billed for under six months"
+  ],
+  "P16": [
+   "file has no document type; one-off cost"
+  ]
+ },
+ "seeds": [
+  101,
+  125
+ ],
+ "close_month": "2027-09",
+ "detection": {
+  "runs": 550,
+  "seeds": 25,
+  "error_types": 22,
+  "by_error": [
+   {
+    "error_id": "P01",
+    "name": "Invoice exported twice",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 9000.0,
+    "median_largest_line_effect_usd": 9000.0,
+    "playbook_stopped": 25,
+    "playbook_flagged": 0,
+    "playbook_missed": 0,
+    "extended_stopped": 25,
+    "extended_flagged": 0,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P02",
+    "name": "Same document number, two amounts",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 19851.24,
+    "median_largest_line_effect_usd": 19851.24,
+    "playbook_stopped": 25,
+    "playbook_flagged": 0,
+    "playbook_missed": 0,
+    "extended_stopped": 25,
+    "extended_flagged": 0,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P03",
+    "name": "Amount that cannot be read",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 3997.6,
+    "median_largest_line_effect_usd": 3997.6,
+    "playbook_stopped": 25,
+    "playbook_flagged": 0,
+    "playbook_missed": 0,
+    "extended_stopped": 25,
+    "extended_flagged": 0,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P04",
+    "name": "Date typed in the wrong order",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 0.0,
+    "median_largest_line_effect_usd": 0.0,
+    "playbook_stopped": 25,
+    "playbook_flagged": 0,
+    "playbook_missed": 0,
+    "extended_stopped": 25,
+    "extended_flagged": 0,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P05",
+    "name": "Next month's document in the file",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 2476.0,
+    "median_largest_line_effect_usd": 2476.0,
+    "playbook_stopped": 25,
+    "playbook_flagged": 0,
+    "playbook_missed": 0,
+    "extended_stopped": 25,
+    "extended_flagged": 0,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P06",
+    "name": "Account with no mapping",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 4500.0,
+    "median_largest_line_effect_usd": 4500.0,
+    "playbook_stopped": 25,
+    "playbook_flagged": 0,
+    "playbook_missed": 0,
+    "extended_stopped": 25,
+    "extended_flagged": 0,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P07",
+    "name": "Client name not in the crosswalk",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 0.0,
+    "median_largest_line_effect_usd": 0.0,
+    "playbook_stopped": 25,
+    "playbook_flagged": 0,
+    "playbook_missed": 0,
+    "extended_stopped": 25,
+    "extended_flagged": 0,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P08",
+    "name": "Wrong or missing currency",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 27.27,
+    "median_largest_line_effect_usd": 27.27,
+    "playbook_stopped": 25,
+    "playbook_flagged": 0,
+    "playbook_missed": 0,
+    "extended_stopped": 25,
+    "extended_flagged": 0,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P09",
+    "name": "Rows lost after the total was printed",
+    "origin": "in transit",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 43193.5,
+    "median_largest_line_effect_usd": 43193.5,
+    "playbook_stopped": 25,
+    "playbook_flagged": 0,
+    "playbook_missed": 0,
+    "extended_stopped": 25,
+    "extended_flagged": 0,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P10",
+    "name": "Amount does not equal hours times rate",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 36000.0,
+    "median_largest_line_effect_usd": 36000.0,
+    "playbook_stopped": 0,
+    "playbook_flagged": 0,
+    "playbook_missed": 25,
+    "extended_stopped": 0,
+    "extended_flagged": 25,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P11",
+    "name": "Invoice keyed twice under a new number",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 2472.25,
+    "median_largest_line_effect_usd": 2472.25,
+    "playbook_stopped": 0,
+    "playbook_flagged": 25,
+    "playbook_missed": 0,
+    "extended_stopped": 0,
+    "extended_flagged": 25,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P12",
+    "name": "Intercompany fee booked differently",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 1100.01,
+    "median_largest_line_effect_usd": 1100.01,
+    "playbook_stopped": 8,
+    "playbook_flagged": 17,
+    "playbook_missed": 0,
+    "extended_stopped": 8,
+    "extended_flagged": 17,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P13",
+    "name": "Exchange rate typed wrongly",
+    "origin": "reference data",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 3062.08,
+    "median_largest_line_effect_usd": 19312.29,
+    "playbook_stopped": 9,
+    "playbook_flagged": 16,
+    "playbook_missed": 0,
+    "extended_stopped": 16,
+    "extended_flagged": 9,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P14",
+    "name": "Last month's exchange rate reused",
+    "origin": "reference data",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 246.19,
+    "median_largest_line_effect_usd": 1510.47,
+    "playbook_stopped": 0,
+    "playbook_flagged": 25,
+    "playbook_missed": 0,
+    "extended_stopped": 0,
+    "extended_flagged": 25,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P15",
+    "name": "Decimal point shifted",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 13588.47,
+    "median_largest_line_effect_usd": 13588.47,
+    "playbook_stopped": 0,
+    "playbook_flagged": 0,
+    "playbook_missed": 25,
+    "extended_stopped": 0,
+    "extended_flagged": 19,
+    "extended_missed": 6
+   },
+   {
+    "error_id": "P16",
+    "name": "Sign flipped",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 13000.0,
+    "median_largest_line_effect_usd": 13000.0,
+    "playbook_stopped": 18,
+    "playbook_flagged": 0,
+    "playbook_missed": 7,
+    "extended_stopped": 18,
+    "extended_flagged": 6,
+    "extended_missed": 1
+   },
+   {
+    "error_id": "P17",
+    "name": "Monthly cost not booked",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 6312.0,
+    "median_largest_line_effect_usd": 6312.0,
+    "playbook_stopped": 0,
+    "playbook_flagged": 0,
+    "playbook_missed": 25,
+    "extended_stopped": 0,
+    "extended_flagged": 25,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P18",
+    "name": "Superseded budget version delivered",
+    "origin": "reference data",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 0.0,
+    "median_largest_line_effect_usd": 0.0,
+    "playbook_stopped": 25,
+    "playbook_flagged": 0,
+    "playbook_missed": 0,
+    "extended_stopped": 25,
+    "extended_flagged": 0,
+    "extended_missed": 0
+   },
+   {
+    "error_id": "P19",
+    "name": "Cost coded to the wrong valid account",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 0.0,
+    "median_largest_line_effect_usd": 1543.05,
+    "playbook_stopped": 0,
+    "playbook_flagged": 0,
+    "playbook_missed": 25,
+    "extended_stopped": 0,
+    "extended_flagged": 13,
+    "extended_missed": 12
+   },
+   {
+    "error_id": "P20",
+    "name": "Billing rate differs from the contract",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 783.2,
+    "median_largest_line_effect_usd": 783.2,
+    "playbook_stopped": 0,
+    "playbook_flagged": 0,
+    "playbook_missed": 25,
+    "extended_stopped": 0,
+    "extended_flagged": 11,
+    "extended_missed": 14
+   },
+   {
+    "error_id": "P21",
+    "name": "Next month's cost dated in this month",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 3015.9,
+    "median_largest_line_effect_usd": 3015.9,
+    "playbook_stopped": 0,
+    "playbook_flagged": 0,
+    "playbook_missed": 25,
+    "extended_stopped": 0,
+    "extended_flagged": 0,
+    "extended_missed": 25
+   },
+   {
+    "error_id": "P22",
+    "name": "Invoice missing from a file with no total",
+    "origin": "source system",
+    "runs": 25,
+    "median_abs_ebitda_effect_usd": 13970.56,
+    "median_largest_line_effect_usd": 13970.56,
+    "playbook_stopped": 0,
+    "playbook_flagged": 0,
+    "playbook_missed": 25,
+    "extended_stopped": 0,
+    "extended_flagged": 18,
+    "extended_missed": 7
+   }
+  ],
+  "playbook": {
+   "caught_runs": 368,
+   "caught_share": 0.6691,
+   "stopped_runs": 285,
+   "flagged_runs": 83,
+   "missed_runs": 182,
+   "types_always_caught": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P18"
+   ],
+   "types_never_caught": [
+    "P10",
+    "P15",
+    "P17",
+    "P19",
+    "P20",
+    "P21",
+    "P22"
+   ],
+   "types_sometimes_caught": [
+    "P16"
+   ],
+   "ebitda_exposure_usd": 12135770.65,
+   "ebitda_exposure_caught_usd": 5720302.17,
+   "ebitda_exposure_caught_share": 0.4714,
+   "items_on_clean_month_mean": 2.0,
+   "items_on_clean_month_by_code": {
+    "DUPLICATE_POSSIBLE": 50
+   }
+  },
+  "extended": {
+   "caught_runs": 485,
+   "caught_share": 0.8818,
+   "stopped_runs": 292,
+   "flagged_runs": 193,
+   "missed_runs": 65,
+   "types_always_caught": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P17",
+    "P18"
+   ],
+   "types_never_caught": [
+    "P21"
+   ],
+   "types_sometimes_caught": [
+    "P15",
+    "P16",
+    "P19",
+    "P20",
+    "P22"
+   ],
+   "ebitda_exposure_usd": 12135770.65,
+   "ebitda_exposure_caught_usd": 11900636.27,
+   "ebitda_exposure_caught_share": 0.9806,
+   "items_on_clean_month_mean": 2.0,
+   "items_on_clean_month_by_code": {
+    "DUPLICATE_POSSIBLE": 50
+   }
+  }
+ },
+ "variants_under_extended": {
+  "P03": {
+   "error": {
+    "stopped": 10
+   },
+   "foreign notation": {
+    "stopped": 12
+   },
+   "text": {
+    "stopped": 3
+   }
+  },
+  "P04": {
+   "reads as another month": {
+    "stopped": 3
+   },
+   "not a valid date": {
+    "stopped": 22
+   }
+  },
+  "P07": {
+   "new legal name": {
+    "stopped": 18
+   },
+   "misspelled": {
+    "stopped": 7
+   }
+  },
+  "P08": {
+   "blank": {
+    "stopped": 12
+   },
+   "other currency": {
+    "stopped": 13
+   }
+  },
+  "P12": {
+   "short by a tenth": {
+    "flagged": 14
+   },
+   "last month's rate": {
+    "flagged": 3
+   },
+   "not booked": {
+    "stopped": 8
+   }
+  },
+  "P13": {
+   "digits swapped": {
+    "flagged": 9
+   },
+   "inverse": {
+    "stopped": 7
+   },
+   "decimal slip": {
+    "stopped": 9
+   }
+  },
+  "P15": {
+   "/10 on a one-off cost": {
+    "missed": 3
+   },
+   "/10 on a monthly cost": {
+    "flagged": 7
+   },
+   "x100 on a monthly cost": {
+    "flagged": 7
+   },
+   "x10 on a monthly cost": {
+    "flagged": 5
+   },
+   "x100 on a one-off cost": {
+    "missed": 1
+   },
+   "x10 on a one-off cost": {
+    "missed": 2
+   }
+  },
+  "P16": {
+   "file has no document type; monthly cost": {
+    "flagged": 5
+   },
+   "file states the document type; revenue invoice": {
+    "stopped": 8
+   },
+   "file states the document type; monthly cost": {
+    "stopped": 7
+   },
+   "file states the document type; one-off cost": {
+    "stopped": 2
+   },
+   "file states the document type; delivery invoice": {
+    "stopped": 1
+   },
+   "file has no document type; delivery invoice": {
+    "flagged": 1
+   },
+   "file has no document type; one-off cost": {
+    "missed": 1
+   }
+  },
+  "P19": {
+   "monthly document": {
+    "flagged": 13
+   },
+   "one-off document": {
+    "missed": 12
+   }
+  },
+  "P20": {
+   "+2%": {
+    "missed": 7
+   },
+   "-2%": {
+    "missed": 7
+   },
+   "+8%": {
+    "flagged": 8
+   },
+   "-5%": {
+    "flagged": 3
+   }
+  },
+  "P22": {
+   "client billed for six months or more": {
+    "flagged": 18
+   },
+   "client billed for under six months": {
+    "missed": 7
+   }
+  }
+ },
+ "clean_months": {
+  "closes": 150,
+  "playbook": {
+   "items": 300,
+   "items_per_close": 2.0,
+   "by_code": {
+    "DUPLICATE_POSSIBLE": 300
+   }
+  },
+  "extended": {
+   "items": 300,
+   "items_per_close": 2.0,
+   "by_code": {
+    "DUPLICATE_POSSIBLE": 300
+   }
+  }
+ },
+ "legitimate": {
+  "runs": 225,
+  "kinds": 9,
+  "by_item": [
+   {
+    "item_id": "L01",
+    "name": "Genuine credit note",
+    "runs": 25,
+    "playbook_quiet": 24,
+    "playbook_flagged": 1,
+    "playbook_stopped": 0,
+    "extended_quiet": 24,
+    "extended_flagged": 1,
+    "extended_stopped": 0
+   },
+   {
+    "item_id": "L02",
+    "name": "Large one-off invoice from a new vendor",
+    "runs": 25,
+    "playbook_quiet": 25,
+    "playbook_flagged": 0,
+    "playbook_stopped": 0,
+    "extended_quiet": 11,
+    "extended_flagged": 14,
+    "extended_stopped": 0
+   },
+   {
+    "item_id": "L03",
+    "name": "Annual true-up from a monthly vendor",
+    "runs": 25,
+    "playbook_quiet": 25,
+    "playbook_flagged": 0,
+    "playbook_stopped": 0,
+    "extended_quiet": 1,
+    "extended_flagged": 24,
+    "extended_stopped": 0
+   },
+   {
+    "item_id": "L04",
+    "name": "No recruiting fee this month",
+    "runs": 25,
+    "playbook_quiet": 25,
+    "playbook_flagged": 0,
+    "playbook_stopped": 0,
+    "extended_quiet": 0,
+    "extended_flagged": 25,
+    "extended_stopped": 0
+   },
+   {
+    "item_id": "L05",
+    "name": "Two genuine invoices, same vendor, amount and day",
+    "runs": 25,
+    "playbook_quiet": 0,
+    "playbook_flagged": 25,
+    "playbook_stopped": 0,
+    "extended_quiet": 0,
+    "extended_flagged": 25,
+    "extended_stopped": 0
+   },
+   {
+    "item_id": "L06",
+    "name": "Invoice at a specially agreed rate",
+    "runs": 25,
+    "playbook_quiet": 25,
+    "playbook_flagged": 0,
+    "playbook_stopped": 0,
+    "extended_quiet": 0,
+    "extended_flagged": 25,
+    "extended_stopped": 0
+   },
+   {
+    "item_id": "L07",
+    "name": "Invoice net of an agreed lump-sum credit",
+    "runs": 25,
+    "playbook_quiet": 25,
+    "playbook_flagged": 0,
+    "playbook_stopped": 0,
+    "extended_quiet": 0,
+    "extended_flagged": 25,
+    "extended_stopped": 0
+   },
+   {
+    "item_id": "L08",
+    "name": "Exchange rate really moved more than 5%",
+    "runs": 25,
+    "playbook_quiet": 25,
+    "playbook_flagged": 0,
+    "playbook_stopped": 0,
+    "extended_quiet": 0,
+    "extended_flagged": 0,
+    "extended_stopped": 25
+   },
+   {
+    "item_id": "L09",
+    "name": "Exchange rate really unchanged",
+    "runs": 25,
+    "playbook_quiet": 25,
+    "playbook_flagged": 0,
+    "playbook_stopped": 0,
+    "extended_quiet": 0,
+    "extended_flagged": 25,
+    "extended_stopped": 0
+   }
+  ],
+  "playbook": {
+   "raised_runs": 26,
+   "raised_share": 0.1156,
+   "kinds_never_raised": [
+    "L02",
+    "L03",
+    "L04",
+    "L06",
+    "L07",
+    "L08",
+    "L09"
+   ]
+  },
+  "extended": {
+   "raised_runs": 189,
+   "raised_share": 0.84,
+   "kinds_never_raised": []
+  }
+ },
+ "forecast": {
+  "all": {
+   "REV": {
+    "reforecast": 2.5228,
+    "budget": 0.8221,
+    "latest_month_repeated": 5.6624,
+    "average_month_repeated": 2.0378
+   },
+   "EBITDA": {
+    "reforecast": 14.84,
+    "budget": 11.2943,
+    "latest_month_repeated": 22.0063,
+    "average_month_repeated": 11.085
+   }
+  },
+  "after_2027-09": {
+   "REV": {
+    "reforecast": 1.6289,
+    "budget": 0.5057,
+    "latest_month_repeated": 0.6553,
+    "average_month_repeated": 1.3114
+   },
+   "EBITDA": {
+    "reforecast": 7.4942,
+    "budget": 6.1531,
+    "latest_month_repeated": 27.8541,
+    "average_month_repeated": 4.0686
+   }
+  },
+  "mean_error_usd_after_2027-09": {
+   "REV": {
+    "reforecast": -32196.6564,
+    "budget": 6755.4412,
+    "latest_month_repeated": 8693.9092,
+    "average_month_repeated": -25935.962
+   },
+   "EBITDA": {
+    "reforecast": -28657.9864,
+    "budget": 23245.8868,
+    "latest_month_repeated": -106034.5536,
+    "average_month_repeated": -15501.624
+   }
+  },
+  "worked_example_abs_error_pct": {
+   "reforecast": 3.2585,
+   "budget": 10.0939,
+   "latest_month_repeated": 23.734,
+   "average_month_repeated": 1.9222
+  }
+ },
+ "worked_example": {
+  "planted": 10,
+  "true_ebitda_usd": 93254.04,
+  "first_submission_at_face_value_ebitda_usd": -18436.34,
+  "playbook": {
+   "caught": 6,
+   "missed": [
+    "P19",
+    "P21",
+    "P15",
+    "P17"
+   ],
+   "second_submission_status": "Prepared \u2014 awaiting finance review",
+   "second_submission_ebitda_usd": -50583.81,
+   "left_in_ebitda_usd": -143837.85
+  },
+  "extended": {
+   "caught": 8,
+   "missed": [
+    "P19",
+    "P21"
+   ],
+   "second_submission_status": "Prepared \u2014 awaiting finance review",
+   "second_submission_ebitda_usd": 88753.14,
+   "left_in_ebitda_usd": -4500.9
+  },
+  "rows": [
+   {
+    "error_id": "P19",
+    "detail": "AP-2709-021 (Vendor 71 Travel) coded to 65500 instead of 63500",
+    "ebitda_effect_alone_usd": 0.0,
+    "playbook_outcome": "missed",
+    "extended_outcome": "missed"
+   },
+   {
+    "error_id": "P21",
+    "detail": "AP-2709-025: next month's Marketing agency retainer (Vendor 21 Marketing) dated 2027-09-30",
+    "ebitda_effect_alone_usd": -4500.9,
+    "playbook_outcome": "missed",
+    "extended_outcome": "missed"
+   },
+   {
+    "error_id": "P01",
+    "detail": "F2709004 appears twice, identical",
+    "ebitda_effect_alone_usd": 21949.98,
+    "playbook_outcome": "stopped",
+    "extended_outcome": "stopped"
+   },
+   {
+    "error_id": "P06",
+    "detail": "B2709004 carries account MISC",
+    "ebitda_effect_alone_usd": 16896.0,
+    "playbook_outcome": "stopped",
+    "extended_outcome": "stopped"
+   },
+   {
+    "error_id": "P05",
+    "detail": "B2709021 is dated in the next month",
+    "ebitda_effect_alone_usd": -2000.0,
+    "playbook_outcome": "stopped",
+    "extended_outcome": "stopped"
+   },
+   {
+    "error_id": "P12",
+    "detail": "B2709020 booked at 8100.00 instead of 9000.00",
+    "ebitda_effect_alone_usd": 900.0,
+    "playbook_outcome": "flagged",
+    "extended_outcome": "flagged"
+   },
+   {
+    "error_id": "P13",
+    "detail": "Average rate 1.0520 entered as 0.9506",
+    "ebitda_effect_alone_usd": -2919.85,
+    "playbook_outcome": "flagged",
+    "extended_outcome": "stopped"
+   },
+   {
+    "error_id": "P15",
+    "detail": "B2709008 amount 1468.05 keyed as 146805.00",
+    "ebitda_effect_alone_usd": -145336.95,
+    "playbook_outcome": "missed",
+    "extended_outcome": "flagged"
+   },
+   {
+    "error_id": "P17",
+    "detail": "Cloud platform subscription (Vendor 25 Cloud, 6000.00) is not in HBS-US_costs_2027-09.csv",
+    "ebitda_effect_alone_usd": 6000.0,
+    "playbook_outcome": "missed",
+    "extended_outcome": "flagged"
+   },
+   {
+    "error_id": "P11",
+    "detail": "K2709017 entered again as K2709024",
+    "ebitda_effect_alone_usd": -622.99,
+    "playbook_outcome": "flagged",
+    "extended_outcome": "flagged"
+   }
+  ]
+ },
+ "commentary": {
+  "figures_in_commentary": 87,
+  "facts_used": 60,
+  "facts_available": 309,
+  "findings_on_the_real_text": 0,
+  "words_in_executive_summary": 176,
+  "notes_cited": 10,
+  "generated_mutants": 429,
+  "generated_caught": 421,
+  "generated_by_kind": [
+   {
+    "kind": "another subject's figure",
+    "mutants": 76,
+    "caught": 68
+   },
+   {
+    "kind": "direction word flipped",
+    "mutants": 46,
+    "caught": 46
+   },
+   {
+    "kind": "figure typed in by hand",
+    "mutants": 87,
+    "caught": 87
+   },
+   {
+    "kind": "note swapped for another note",
+    "mutants": 22,
+    "caught": 22
+   },
+   {
+    "kind": "note that does not exist",
+    "mutants": 22,
+    "caught": 22
+   },
+   {
+    "kind": "reason left without its note",
+    "mutants": 4,
+    "caught": 4
+   },
+   {
+    "kind": "reference to a fact that does not exist",
+    "mutants": 87,
+    "caught": 87
+   },
+   {
+    "kind": "sign flag dropped",
+    "mutants": 33,
+    "caught": 33
+   },
+   {
+    "kind": "the other period's figure",
+    "mutants": 52,
+    "caught": 52
+   }
+  ],
+  "hand_written": [
+   {
+    "kind": "unsupported cause, no trigger word",
+    "sentence": "The result for September reflects the departure of a senior consultant.",
+    "caught": "no",
+    "rules": ""
+   },
+   {
+    "kind": "invented fact about a client",
+    "sentence": "Client 14 has confirmed a larger scope for next year.",
+    "caught": "no",
+    "rules": ""
+   },
+   {
+    "kind": "invented statement by management",
+    "sentence": "Management expects to recover the gap in the fourth quarter.",
+    "caught": "no",
+    "rules": ""
+   },
+   {
+    "kind": "wrong cause, real note on the same subject",
+    "sentence": "The campaign is the reason IT is where it is (N12).",
+    "caught": "no",
+    "rules": ""
+   },
+   {
+    "kind": "false ranking, no figure",
+    "sentence": "Revenue was the main driver of the EBITDA result.",
+    "caught": "no",
+    "rules": ""
+   },
+   {
+    "kind": "quantity in words",
+    "sentence": "Roughly half of the gap will reverse in October.",
+    "caught": "yes",
+    "rules": "R6"
+   },
+   {
+    "kind": "false direction, no figure",
+    "sentence": "Delivery cost improved in September.",
+    "caught": "yes",
+    "rules": "R11"
+   },
+   {
+    "kind": "invented fact about next year",
+    "sentence": "The licence will not recur next year.",
+    "caught": "no",
+    "rules": ""
+   },
+   {
+    "kind": "false direction, no figure",
+    "sentence": "Revenue fell sharply.",
+    "caught": "yes",
+    "rules": "R11"
+   },
+   {
+    "kind": "false superlative next to a true figure",
+    "sentence": "September EBITDA was {m.ebitda.actual}, the best month of the year.",
+    "caught": "no",
+    "rules": ""
+   },
+   {
+    "kind": "reason without a note",
+    "sentence": "Revenue held up because clients extended their contracts.",
+    "caught": "yes",
+    "rules": "R10 R11"
+   },
+   {
+    "kind": "true figure, wrong reading",
+    "sentence": "EBITDA of {m.ebitda.actual} shows the business is on plan.",
+    "caught": "no",
+    "rules": ""
+   }
+  ],
+  "hand_written_caught": 4
+ },
+ "facts": {
+  "facts": 309,
+  "recomputed": 288,
+  "tied_to_forecast_schedule": 21,
+  "not_recomputed": [],
+  "disagreements": [],
+  "used_in_commentary": 60,
+  "used_and_recomputed": 53,
+  "used_and_tied": 7,
+  "used_and_unchecked": []
+ },
+ "playbooks": {
+  "requirements": 26,
+  "in_both": 25,
+  "version_2_only": [
+   "One version of the numbers across the pack"
+  ],
+  "version_1_only": [],
+  "not_found": [],
+  "extended_checks": 5,
+  "extended_named_in_a_playbook": [
+   "Amount far from the history of the same kind of document"
+  ],
+  "lines": {
+   "version_1": 2195,
+   "version_2": 2816
+  },
+  "format_alignment_exception_codes": {
+   "version_1": 13,
+   "version_2": 18
+  },
+  "format_alignment_test_cases": {
+   "version_1": 18,
+   "version_2": 20
+  }
+ },
+ "pilot_thresholds": [
+  {
+   "payback": "business case as written",
+   "net_hours_saved_per_month": 110.0,
+   "share_of_baseline_hours": 45.83,
+   "payback_months": 10.52
+  },
+  {
+   "payback": "12",
+   "net_hours_saved_per_month": 96.3,
+   "share_of_baseline_hours": 40.12,
+   "payback_months": 12
+  },
+  {
+   "payback": "18",
+   "net_hours_saved_per_month": 68.4,
+   "share_of_baseline_hours": 28.5,
+   "payback_months": 18
+  },
+  {
+   "payback": "24",
+   "net_hours_saved_per_month": 56.5,
+   "share_of_baseline_hours": 23.54,
+   "payback_months": 24
+  },
+  {
+   "payback": "36",
+   "net_hours_saved_per_month": 45.7,
+   "share_of_baseline_hours": 19.04,
+   "payback_months": 36
+  }
+ ],
+ "pilot_participants_timed": 0
+}

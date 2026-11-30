@@ -1,0 +1,14 @@
+control,status,evidence
+Completeness,PASS,5 of 5 expected files read; 0 source rows rejected and listed
+Source integrity,PASS,3 of 5 files carry a source control total; 0 file(s) do not reconcile
+Mapping,PASS,"0 unmapped account(s), 0 invalid dimension(s)"
+Duplicate and join,PASS,"0 exact copy(ies) excluded, 0 conflict row(s) held, 2 possible duplicate row(s) flagged"
+Period and scenario,PASS,0 row(s) outside the period or undated; budget version is the approved one
+Currency,PASS,HBS-US USD at 1 (USD-PAR); HBS-AN USD at 1 (USD-PAR); HBS-EU EUR at 1.0520 (FX-EURUSD-2027-09-AVE)
+Entity reconciliation,PASS,Absolute amounts in the ledger equal the accepted amounts of each entity's files
+Accounting integrity,NOT APPLICABLE,Document-level income statement only; no trial balance or journals in scope
+Intercompany,PASS,2 pair(s) compared from both sides; 0 open; unresolved difference 0.00 USD
+Consolidation bridge,PASS,"Entities add to the pre-elimination amount, and that plus eliminations gives the consolidated amount, line by line"
+Ownership and CTA,NOT APPLICABLE,No balance sheet in scope
+Output quality,PASS,EBITDA recomputed by a second route from the translated ledger
+Repeatability,PASS,"Run twice from the same files: identical ledger, exception log and statement (sha256 540c97de12b0)"
