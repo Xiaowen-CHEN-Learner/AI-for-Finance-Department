@@ -1,0 +1,11 @@
+error_id,name,origin,variant,where,detail,codes_that_count,ebitda_effect_alone_usd,playbook_outcome,playbook_codes,extended_outcome,extended_codes
+P19,Cost coded to the wrong valid account,source system,one-off document,HBS-US ledger,AP-2709-021 (Vendor 71 Travel) coded to 65500 instead of 63500,RECURRING_MISSING,0.00,missed,,missed,
+P21,Next month's cost dated in this month,source system,,HBS-US_costs_2027-09.csv,AP-2709-025: next month's Marketing agency retainer (Vendor 21 Marketing) dated 2027-09-30,DUPLICATE_POSSIBLE OUTLIER_AMOUNT,-4500.90,missed,,missed,
+P01,Invoice exported twice,source system,,HBS-EU_verkopen_2027-09.csv,"F2709004 appears twice, identical",DUPLICATE_EXACT,21949.98,stopped,DUPLICATE_EXACT,stopped,DUPLICATE_EXACT
+P06,Account with no mapping,source system,,HBS-AN_month_end_2027-09.csv,B2709004 carries account MISC,ACCOUNT_UNMAPPED,16896.00,stopped,ACCOUNT_UNMAPPED,stopped,ACCOUNT_UNMAPPED
+P05,Next month's document in the file,source system,,HBS-AN_month_end_2027-09.csv,B2709021 is dated in the next month,PERIOD_INELIGIBLE,-2000.00,stopped,PERIOD_INELIGIBLE,stopped,PERIOD_INELIGIBLE
+P12,Intercompany fee booked differently,source system,short by a tenth,intercompany,B2709020 booked at 8100.00 instead of 9000.00,IC_MISMATCH,900.00,flagged,IC_MISMATCH,flagged,IC_MISMATCH
+P13,Exchange rate typed wrongly,reference data,inverse,fx_rates.csv,Average rate 1.0520 entered as 0.9506,FX_RATE_IMPLAUSIBLE IC_MISMATCH,-2919.85,flagged,IC_MISMATCH,stopped,FX_RATE_IMPLAUSIBLE IC_MISMATCH
+P15,Decimal point shifted,source system,x100 on a monthly cost,HBS-AN_month_end_2027-09.csv,B2709008 amount 1468.05 keyed as 146805.00,OUTLIER_AMOUNT,-145336.95,missed,,flagged,OUTLIER_AMOUNT
+P17,Monthly cost not booked,source system,,HBS-US ledger,"Cloud platform subscription (Vendor 25 Cloud, 6000.00) is not in HBS-US_costs_2027-09.csv",RECURRING_MISSING,6000.00,missed,,flagged,RECURRING_MISSING
+P11,Invoice keyed twice under a new number,source system,,HBS-EU_kosten_2027-09.csv,K2709017 entered again as K2709024,DUPLICATE_POSSIBLE,-622.99,flagged,DUPLICATE_POSSIBLE,flagged,DUPLICATE_POSSIBLE

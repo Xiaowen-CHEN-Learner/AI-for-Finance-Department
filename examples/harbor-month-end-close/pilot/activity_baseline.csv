@@ -1,0 +1,5 @@
+activity_id,activity,baseline_hours_per_month,pilot_task,source
+A1,Collect and clean exports and documents,50,Read the five September exports into one table with consistent columns,../ai-implementation-business-case/README.md section 1
+A2,Map accounts and reconcile transactions,95,"Map accounts and clients, find duplicates, tie to source totals, match intercompany, translate",../ai-implementation-business-case/README.md section 1
+A3,Prepare variance commentary and reporting,55,"Budget versus actual, the bridge, commentary and the pack",../ai-implementation-business-case/README.md section 1
+A4,Correct errors and rework the pack,40,Take the second submission and reissue everything,../ai-implementation-business-case/README.md section 1

@@ -1,0 +1,9 @@
+participant_id,role,years_of_close_experience,arm,order,dataset_seed,activity_id,minutes,of_which_review_minutes,planted_errors_found,false_findings,notes
+ILLUSTRATION-1,invented row,0,manual,1,2027,A1,60,0,,,Invented to show the arithmetic. Not a measurement.
+ILLUSTRATION-1,invented row,0,manual,1,2027,A2,120,0,,,Invented to show the arithmetic. Not a measurement.
+ILLUSTRATION-1,invented row,0,manual,1,2027,A3,90,0,,,Invented to show the arithmetic. Not a measurement.
+ILLUSTRATION-1,invented row,0,manual,1,2027,A4,45,0,5,1,Invented to show the arithmetic. Not a measurement.
+ILLUSTRATION-1,invented row,0,assisted,2,3031,A1,15,10,,,Invented to show the arithmetic. Not a measurement.
+ILLUSTRATION-1,invented row,0,assisted,2,3031,A2,60,45,,,Invented to show the arithmetic. Not a measurement.
+ILLUSTRATION-1,invented row,0,assisted,2,3031,A3,60,40,,,Invented to show the arithmetic. Not a measurement.
+ILLUSTRATION-1,invented row,0,assisted,2,3031,A4,15,10,8,3,Invented to show the arithmetic. Not a measurement.

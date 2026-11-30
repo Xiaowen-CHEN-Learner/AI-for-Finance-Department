@@ -1,0 +1,442 @@
+kind,where,caught,rules,group
+figure typed in by hand,fy.gap_to_target,yes,R2,generated
+reference to a fact that does not exist,fy.gap_to_target,yes,R1,generated
+another subject's figure,fy.gap_to_target,yes,R3 R4,generated
+sign flag dropped,fy.gap_to_target,yes,R4,generated
+direction word flipped,fy.gap_to_target,yes,R4,generated
+figure typed in by hand,fy.ebitda_pct.target,yes,R2,generated
+reference to a fact that does not exist,fy.ebitda_pct.target,yes,R1,generated
+another subject's figure,fy.ebitda_pct.target,no,,generated
+figure typed in by hand,m.ebitda.actual,yes,R2,generated
+reference to a fact that does not exist,m.ebitda.actual,yes,R1,generated
+another subject's figure,m.ebitda.actual,yes,R3,generated
+the other period's figure,m.ebitda.actual,yes,R3,generated
+figure typed in by hand,m.ebitda.var,yes,R2,generated
+reference to a fact that does not exist,m.ebitda.var,yes,R1,generated
+another subject's figure,m.ebitda.var,yes,R3,generated
+the other period's figure,m.ebitda.var,yes,R3,generated
+sign flag dropped,m.ebitda.var,yes,R4,generated
+direction word flipped,m.ebitda.var,yes,R4,generated
+figure typed in by hand,ytd.ebitda.actual,yes,R2,generated
+reference to a fact that does not exist,ytd.ebitda.actual,yes,R1,generated
+another subject's figure,ytd.ebitda.actual,yes,R3,generated
+the other period's figure,ytd.ebitda.actual,yes,R5,generated
+figure typed in by hand,ytd.ebitda.var,yes,R2,generated
+reference to a fact that does not exist,ytd.ebitda.var,yes,R1,generated
+another subject's figure,ytd.ebitda.var,yes,R3 R4,generated
+the other period's figure,ytd.ebitda.var,yes,R5,generated
+sign flag dropped,ytd.ebitda.var,yes,R4,generated
+direction word flipped,ytd.ebitda.var,yes,R4,generated
+figure typed in by hand,run.rows_read,yes,R2,generated
+reference to a fact that does not exist,run.rows_read,yes,R1,generated
+figure typed in by hand,run.files,yes,R2,generated
+reference to a fact that does not exist,run.files,yes,R1,generated
+figure typed in by hand,run.controls_pass,yes,R2,generated
+reference to a fact that does not exist,run.controls_pass,yes,R1,generated
+figure typed in by hand,run.controls_fail,yes,R2,generated
+reference to a fact that does not exist,run.controls_fail,yes,R1,generated
+figure typed in by hand,m.ebitda.var_pct,yes,R11 R2,generated
+reference to a fact that does not exist,m.ebitda.var_pct,yes,R1,generated
+another subject's figure,m.ebitda.var_pct,yes,R3,generated
+the other period's figure,m.ebitda.var_pct,yes,R3,generated
+sign flag dropped,m.ebitda.var_pct,yes,R4,generated
+direction word flipped,m.ebitda.var_pct,yes,R4,generated
+figure typed in by hand,m.document.1,yes,R2,generated
+reference to a fact that does not exist,m.document.1,yes,R1,generated
+another subject's figure,m.document.1,yes,R3,generated
+figure typed in by hand,m.bridge.spend_sales,yes,R2,generated
+reference to a fact that does not exist,m.bridge.spend_sales,yes,R1,generated
+another subject's figure,m.bridge.spend_sales,yes,R3 R4,generated
+the other period's figure,m.bridge.spend_sales,yes,R3,generated
+sign flag dropped,m.bridge.spend_sales,yes,R4,generated
+direction word flipped,m.bridge.spend_sales,yes,R4,generated
+figure typed in by hand,m.bridge.del_efficiency,yes,R2,generated
+reference to a fact that does not exist,m.bridge.del_efficiency,yes,R1,generated
+another subject's figure,m.bridge.del_efficiency,yes,R3,generated
+the other period's figure,m.bridge.del_efficiency,yes,R3,generated
+sign flag dropped,m.bridge.del_efficiency,yes,R4,generated
+direction word flipped,m.bridge.del_efficiency,yes,R4,generated
+figure typed in by hand,m.ebitda.actual,yes,R2,generated
+reference to a fact that does not exist,m.ebitda.actual,yes,R1,generated
+another subject's figure,m.ebitda.actual,yes,R3,generated
+the other period's figure,m.ebitda.actual,yes,R3,generated
+figure typed in by hand,m.ebitda.var,yes,R2,generated
+reference to a fact that does not exist,m.ebitda.var,yes,R1,generated
+another subject's figure,m.ebitda.var,yes,R3,generated
+the other period's figure,m.ebitda.var,yes,R3,generated
+sign flag dropped,m.ebitda.var,yes,R4,generated
+direction word flipped,m.ebitda.var,yes,R4,generated
+figure typed in by hand,m.ebitda_pct.actual,yes,R2,generated
+reference to a fact that does not exist,m.ebitda_pct.actual,yes,R1,generated
+another subject's figure,m.ebitda_pct.actual,yes,R3,generated
+the other period's figure,m.ebitda_pct.actual,yes,R3,generated
+figure typed in by hand,m.ebitda_pct.budget,yes,R2,generated
+reference to a fact that does not exist,m.ebitda_pct.budget,yes,R1,generated
+another subject's figure,m.ebitda_pct.budget,yes,R3,generated
+the other period's figure,m.ebitda_pct.budget,yes,R3,generated
+figure typed in by hand,m.rev.var,yes,R11 R2,generated
+reference to a fact that does not exist,m.rev.var,yes,R1,generated
+another subject's figure,m.rev.var,yes,R3 R4,generated
+the other period's figure,m.rev.var,yes,R3 R4,generated
+sign flag dropped,m.rev.var,yes,R4,generated
+direction word flipped,m.rev.var,yes,R4,generated
+figure typed in by hand,m.client.c-01.var,yes,R2,generated
+reference to a fact that does not exist,m.client.c-01.var,yes,R1,generated
+another subject's figure,m.client.c-01.var,yes,R3,generated
+the other period's figure,m.client.c-01.var,yes,R3,generated
+sign flag dropped,m.client.c-01.var,yes,R4,generated
+direction word flipped,m.client.c-01.var,yes,R4,generated
+figure typed in by hand,m.client.c-14.actual,yes,R2,generated
+reference to a fact that does not exist,m.client.c-14.actual,yes,R1,generated
+another subject's figure,m.client.c-14.actual,yes,R3,generated
+the other period's figure,m.client.c-14.actual,yes,R3,generated
+figure typed in by hand,m.opex.var,yes,R2,generated
+reference to a fact that does not exist,m.opex.var,yes,R1,generated
+another subject's figure,m.opex.var,yes,R3 R4,generated
+the other period's figure,m.opex.var,yes,R3,generated
+direction word flipped,m.opex.var,yes,R4,generated
+figure typed in by hand,m.dc.var,yes,R2,generated
+reference to a fact that does not exist,m.dc.var,yes,R1,generated
+another subject's figure,m.dc.var,yes,R3 R4,generated
+the other period's figure,m.dc.var,yes,R3,generated
+direction word flipped,m.dc.var,yes,R4,generated
+figure typed in by hand,m.opex_it.var,yes,R2,generated
+reference to a fact that does not exist,m.opex_it.var,yes,R1,generated
+another subject's figure,m.opex_it.var,yes,R3,generated
+the other period's figure,m.opex_it.var,yes,R3,generated
+direction word flipped,m.opex_it.var,yes,R4,generated
+figure typed in by hand,m.document.1,yes,R2,generated
+reference to a fact that does not exist,m.document.1,yes,R1,generated
+another subject's figure,m.document.1,yes,R3,generated
+figure typed in by hand,m.bridge.del_efficiency,yes,R11 R2,generated
+reference to a fact that does not exist,m.bridge.del_efficiency,yes,R1,generated
+another subject's figure,m.bridge.del_efficiency,yes,R3,generated
+the other period's figure,m.bridge.del_efficiency,yes,R3,generated
+sign flag dropped,m.bridge.del_efficiency,yes,R4,generated
+direction word flipped,m.bridge.del_efficiency,yes,R4,generated
+figure typed in by hand,ytd.ebitda.var,yes,R11 R2,generated
+reference to a fact that does not exist,ytd.ebitda.var,yes,R1,generated
+another subject's figure,ytd.ebitda.var,yes,R3 R4,generated
+the other period's figure,ytd.ebitda.var,yes,R5,generated
+sign flag dropped,ytd.ebitda.var,yes,R4,generated
+direction word flipped,ytd.ebitda.var,yes,R4,generated
+figure typed in by hand,fy.ebitda.outlook,yes,R2,generated
+reference to a fact that does not exist,fy.ebitda.outlook,yes,R1,generated
+another subject's figure,fy.ebitda.outlook,yes,R3,generated
+figure typed in by hand,fy.ebitda.var,yes,R2,generated
+reference to a fact that does not exist,fy.ebitda.var,yes,R1,generated
+another subject's figure,fy.ebitda.var,yes,R3,generated
+sign flag dropped,fy.ebitda.var,yes,R4,generated
+direction word flipped,fy.ebitda.var,yes,R4,generated
+figure typed in by hand,fy.ebitda_pct.outlook,yes,R2,generated
+reference to a fact that does not exist,fy.ebitda_pct.outlook,yes,R1,generated
+another subject's figure,fy.ebitda_pct.outlook,yes,R3,generated
+figure typed in by hand,fy.ebitda_pct.target,yes,R2,generated
+reference to a fact that does not exist,fy.ebitda_pct.target,yes,R1,generated
+another subject's figure,fy.ebitda_pct.target,no,,generated
+figure typed in by hand,m.rev.actual,yes,R2,generated
+reference to a fact that does not exist,m.rev.actual,yes,R1,generated
+another subject's figure,m.rev.actual,yes,R3,generated
+the other period's figure,m.rev.actual,yes,R3,generated
+figure typed in by hand,m.rev.var,yes,R2,generated
+reference to a fact that does not exist,m.rev.var,yes,R1,generated
+another subject's figure,m.rev.var,yes,R3 R4,generated
+the other period's figure,m.rev.var,yes,R3 R4,generated
+sign flag dropped,m.rev.var,yes,R4,generated
+direction word flipped,m.rev.var,yes,R4,generated
+figure typed in by hand,m.rev.var_pct,yes,R2,generated
+reference to a fact that does not exist,m.rev.var_pct,yes,R1,generated
+another subject's figure,m.rev.var_pct,yes,R3 R4,generated
+the other period's figure,m.rev.var_pct,yes,R3 R4,generated
+sign flag dropped,m.rev.var_pct,yes,R4,generated
+direction word flipped,m.rev.var_pct,yes,R4,generated
+figure typed in by hand,m.hours.var,yes,R2,generated
+reference to a fact that does not exist,m.hours.var,yes,R1,generated
+another subject's figure,m.hours.var,yes,R3,generated
+the other period's figure,m.hours.var,yes,R3,generated
+figure typed in by hand,m.bridge.mix,yes,R2,generated
+reference to a fact that does not exist,m.bridge.mix,yes,R1,generated
+another subject's figure,m.bridge.mix,yes,R3 R4,generated
+the other period's figure,m.bridge.mix,yes,R3,generated
+sign flag dropped,m.bridge.mix,yes,R4,generated
+direction word flipped,m.bridge.mix,yes,R4,generated
+figure typed in by hand,m.bridge.fx,yes,R2,generated
+reference to a fact that does not exist,m.bridge.fx,yes,R1,generated
+another subject's figure,m.bridge.fx,yes,R3,generated
+the other period's figure,m.bridge.fx,yes,R3,generated
+sign flag dropped,m.bridge.fx,yes,R4,generated
+direction word flipped,m.bridge.fx,yes,R4,generated
+figure typed in by hand,m.bridge.price,yes,R11 R2,generated
+reference to a fact that does not exist,m.bridge.price,yes,R1,generated
+another subject's figure,m.bridge.price,yes,R3,generated
+the other period's figure,m.bridge.price,yes,R3,generated
+direction word flipped,m.bridge.price,yes,R4,generated
+figure typed in by hand,m.client.c-01.var,yes,R2,generated
+reference to a fact that does not exist,m.client.c-01.var,yes,R1,generated
+another subject's figure,m.client.c-01.var,yes,R3,generated
+the other period's figure,m.client.c-01.var,yes,R3,generated
+sign flag dropped,m.client.c-01.var,yes,R4,generated
+direction word flipped,m.client.c-01.var,yes,R4,generated
+figure typed in by hand,m.client.c-01.hours_var,yes,R2,generated
+reference to a fact that does not exist,m.client.c-01.hours_var,yes,R1,generated
+another subject's figure,m.client.c-01.hours_var,yes,R3 R4,generated
+the other period's figure,m.client.c-01.hours_var,yes,R3,generated
+sign flag dropped,m.client.c-01.hours_var,yes,R4,generated
+direction word flipped,m.client.c-01.hours_var,yes,R4,generated
+figure typed in by hand,m.client.c-14.actual,yes,R2,generated
+reference to a fact that does not exist,m.client.c-14.actual,yes,R1,generated
+another subject's figure,m.client.c-14.actual,yes,R3,generated
+the other period's figure,m.client.c-14.actual,yes,R3,generated
+figure typed in by hand,m.client.c-02.var,yes,R2,generated
+reference to a fact that does not exist,m.client.c-02.var,yes,R1,generated
+another subject's figure,m.client.c-02.var,yes,R3,generated
+the other period's figure,m.client.c-02.var,yes,R3,generated
+direction word flipped,m.client.c-02.var,yes,R4,generated
+figure typed in by hand,m.client.c-06.rate_effect,yes,R2,generated
+reference to a fact that does not exist,m.client.c-06.rate_effect,yes,R1,generated
+another subject's figure,m.client.c-06.rate_effect,yes,R3 R4,generated
+the other period's figure,m.client.c-06.rate_effect,yes,R3,generated
+figure typed in by hand,m.client.c-08.rate_effect,yes,R2,generated
+reference to a fact that does not exist,m.client.c-08.rate_effect,yes,R1,generated
+another subject's figure,m.client.c-08.rate_effect,yes,R3,generated
+the other period's figure,m.client.c-08.rate_effect,yes,R3,generated
+figure typed in by hand,m.client.c-10.rate_effect,yes,R2,generated
+reference to a fact that does not exist,m.client.c-10.rate_effect,yes,R1,generated
+another subject's figure,m.client.c-10.rate_effect,yes,R3,generated
+the other period's figure,m.client.c-10.rate_effect,yes,R3,generated
+sign flag dropped,m.client.c-10.rate_effect,yes,R4,generated
+direction word flipped,m.client.c-10.rate_effect,yes,R4,generated
+figure typed in by hand,m.dc.var,yes,R11 R2,generated
+reference to a fact that does not exist,m.dc.var,yes,R1,generated
+another subject's figure,m.dc.var,yes,R3 R4,generated
+the other period's figure,m.dc.var,yes,R3,generated
+direction word flipped,m.dc.var,yes,R4,generated
+figure typed in by hand,m.bridge.del_efficiency,yes,R11 R2,generated
+reference to a fact that does not exist,m.bridge.del_efficiency,yes,R1,generated
+another subject's figure,m.bridge.del_efficiency,yes,R3,generated
+the other period's figure,m.bridge.del_efficiency,yes,R3,generated
+sign flag dropped,m.bridge.del_efficiency,yes,R4,generated
+direction word flipped,m.bridge.del_efficiency,yes,R4,generated
+figure typed in by hand,m.efficiency.hbs-us,yes,R2,generated
+reference to a fact that does not exist,m.efficiency.hbs-us,yes,R1,generated
+another subject's figure,m.efficiency.hbs-us,yes,R3,generated
+the other period's figure,m.efficiency.hbs-us,yes,R3,generated
+figure typed in by hand,m.bridge.del_rate,yes,R11 R2,generated
+reference to a fact that does not exist,m.bridge.del_rate,yes,R1,generated
+another subject's figure,m.bridge.del_rate,yes,R3,generated
+the other period's figure,m.bridge.del_rate,yes,R3,generated
+sign flag dropped,m.bridge.del_rate,yes,R4,generated
+direction word flipped,m.bridge.del_rate,yes,R4,generated
+figure typed in by hand,m.opex.var,yes,R11 R2,generated
+reference to a fact that does not exist,m.opex.var,yes,R1,generated
+another subject's figure,m.opex.var,yes,R3 R4,generated
+the other period's figure,m.opex.var,yes,R3,generated
+direction word flipped,m.opex.var,yes,R4,generated
+figure typed in by hand,m.opex_it.var,yes,R2,generated
+reference to a fact that does not exist,m.opex_it.var,yes,R1,generated
+another subject's figure,m.opex_it.var,yes,R3,generated
+the other period's figure,m.opex_it.var,yes,R3,generated
+direction word flipped,m.opex_it.var,yes,R4,generated
+figure typed in by hand,m.document.1,yes,R2,generated
+reference to a fact that does not exist,m.document.1,yes,R1,generated
+another subject's figure,m.document.1,yes,R3,generated
+figure typed in by hand,m.opex_sales.var,yes,R2,generated
+reference to a fact that does not exist,m.opex_sales.var,yes,R1,generated
+another subject's figure,m.opex_sales.var,yes,R3 R4,generated
+the other period's figure,m.opex_sales.var,yes,R3,generated
+direction word flipped,m.opex_sales.var,yes,R4,generated
+figure typed in by hand,m.document.2,yes,R2,generated
+reference to a fact that does not exist,m.document.2,yes,R1,generated
+another subject's figure,m.document.2,yes,R3,generated
+figure typed in by hand,ytd.rev.var,yes,R2,generated
+reference to a fact that does not exist,ytd.rev.var,yes,R1,generated
+another subject's figure,ytd.rev.var,yes,R3,generated
+the other period's figure,ytd.rev.var,yes,R4 R5,generated
+direction word flipped,ytd.rev.var,yes,R4,generated
+figure typed in by hand,ytd.rev_anl.var,yes,R2,generated
+reference to a fact that does not exist,ytd.rev_anl.var,yes,R1,generated
+another subject's figure,ytd.rev_anl.var,no,,generated
+the other period's figure,ytd.rev_anl.var,yes,R5,generated
+direction word flipped,ytd.rev_anl.var,yes,R4,generated
+figure typed in by hand,ytd.rev_adv.var,yes,R2,generated
+reference to a fact that does not exist,ytd.rev_adv.var,yes,R1,generated
+another subject's figure,ytd.rev_adv.var,no,,generated
+the other period's figure,ytd.rev_adv.var,yes,R5,generated
+sign flag dropped,ytd.rev_adv.var,yes,R4,generated
+direction word flipped,ytd.rev_adv.var,yes,R4,generated
+figure typed in by hand,ytd.bridge.volume,yes,R2,generated
+reference to a fact that does not exist,ytd.bridge.volume,yes,R1,generated
+another subject's figure,ytd.bridge.volume,yes,R3 R4,generated
+the other period's figure,ytd.bridge.volume,yes,R4 R5,generated
+direction word flipped,ytd.bridge.volume,yes,R4,generated
+figure typed in by hand,ytd.bridge.del_volume,yes,R2,generated
+reference to a fact that does not exist,ytd.bridge.del_volume,yes,R1,generated
+another subject's figure,ytd.bridge.del_volume,no,,generated
+the other period's figure,ytd.bridge.del_volume,yes,R4 R5,generated
+sign flag dropped,ytd.bridge.del_volume,yes,R4,generated
+direction word flipped,ytd.bridge.del_volume,yes,R4,generated
+figure typed in by hand,ytd.opex_finance.var,yes,R2,generated
+reference to a fact that does not exist,ytd.opex_finance.var,yes,R1,generated
+another subject's figure,ytd.opex_finance.var,yes,R3 R4,generated
+the other period's figure,ytd.opex_finance.var,yes,R5,generated
+sign flag dropped,ytd.opex_finance.var,yes,R4,generated
+direction word flipped,ytd.opex_finance.var,yes,R4,generated
+figure typed in by hand,ytd.ebitda.actual,yes,R2,generated
+reference to a fact that does not exist,ytd.ebitda.actual,yes,R1,generated
+another subject's figure,ytd.ebitda.actual,yes,R3,generated
+the other period's figure,ytd.ebitda.actual,yes,R5,generated
+figure typed in by hand,ytd.ebitda.var,yes,R2,generated
+reference to a fact that does not exist,ytd.ebitda.var,yes,R1,generated
+another subject's figure,ytd.ebitda.var,yes,R3 R4,generated
+the other period's figure,ytd.ebitda.var,yes,R5,generated
+sign flag dropped,ytd.ebitda.var,yes,R4,generated
+direction word flipped,ytd.ebitda.var,yes,R4,generated
+figure typed in by hand,q4.ebitda.forecast,yes,R2,generated
+reference to a fact that does not exist,q4.ebitda.forecast,yes,R1,generated
+another subject's figure,q4.ebitda.forecast,yes,R3,generated
+figure typed in by hand,q4.ebitda.var,yes,R2,generated
+reference to a fact that does not exist,q4.ebitda.var,yes,R1,generated
+another subject's figure,q4.ebitda.var,yes,R3,generated
+sign flag dropped,q4.ebitda.var,yes,R4,generated
+direction word flipped,q4.ebitda.var,yes,R4,generated
+figure typed in by hand,fy.rev.outlook,yes,R2,generated
+reference to a fact that does not exist,fy.rev.outlook,yes,R1,generated
+another subject's figure,fy.rev.outlook,yes,R3,generated
+figure typed in by hand,fy.rev.var,yes,R2,generated
+reference to a fact that does not exist,fy.rev.var,yes,R1,generated
+another subject's figure,fy.rev.var,yes,R3,generated
+direction word flipped,fy.rev.var,yes,R4,generated
+figure typed in by hand,fy.ebitda.outlook,yes,R2,generated
+reference to a fact that does not exist,fy.ebitda.outlook,yes,R1,generated
+another subject's figure,fy.ebitda.outlook,yes,R3,generated
+figure typed in by hand,fy.ebitda.var,yes,R2,generated
+reference to a fact that does not exist,fy.ebitda.var,yes,R1,generated
+another subject's figure,fy.ebitda.var,yes,R3,generated
+sign flag dropped,fy.ebitda.var,yes,R4,generated
+direction word flipped,fy.ebitda.var,yes,R4,generated
+figure typed in by hand,fy.ebitda_pct.outlook,yes,R2,generated
+reference to a fact that does not exist,fy.ebitda_pct.outlook,yes,R1,generated
+another subject's figure,fy.ebitda_pct.outlook,yes,R3,generated
+figure typed in by hand,fy.ebitda_pct.budget,yes,R2,generated
+reference to a fact that does not exist,fy.ebitda_pct.budget,yes,R1,generated
+another subject's figure,fy.ebitda_pct.budget,yes,R3,generated
+figure typed in by hand,fy.ebitda_pct.target,yes,R2,generated
+reference to a fact that does not exist,fy.ebitda_pct.target,yes,R1,generated
+another subject's figure,fy.ebitda_pct.target,no,,generated
+figure typed in by hand,fy.gap_to_target,yes,R11 R2,generated
+reference to a fact that does not exist,fy.gap_to_target,yes,R1,generated
+another subject's figure,fy.gap_to_target,yes,R3 R4,generated
+sign flag dropped,fy.gap_to_target,yes,R4,generated
+direction word flipped,fy.gap_to_target,yes,R4,generated
+figure typed in by hand,ytd.bridge.del_efficiency,yes,R11 R2,generated
+reference to a fact that does not exist,ytd.bridge.del_efficiency,yes,R1,generated
+another subject's figure,ytd.bridge.del_efficiency,yes,R3,generated
+the other period's figure,ytd.bridge.del_efficiency,yes,R5,generated
+sign flag dropped,ytd.bridge.del_efficiency,yes,R4,generated
+direction word flipped,ytd.bridge.del_efficiency,yes,R4,generated
+figure typed in by hand,ytd.bridge.del_rate,yes,R2,generated
+reference to a fact that does not exist,ytd.bridge.del_rate,yes,R1,generated
+another subject's figure,ytd.bridge.del_rate,yes,R3,generated
+the other period's figure,ytd.bridge.del_rate,yes,R5,generated
+sign flag dropped,ytd.bridge.del_rate,yes,R4,generated
+direction word flipped,ytd.bridge.del_rate,yes,R4,generated
+figure typed in by hand,ytd.client.c-01.var,yes,R11 R2,generated
+reference to a fact that does not exist,ytd.client.c-01.var,yes,R1,generated
+another subject's figure,ytd.client.c-01.var,yes,R3,generated
+the other period's figure,ytd.client.c-01.var,yes,R5,generated
+sign flag dropped,ytd.client.c-01.var,yes,R4,generated
+direction word flipped,ytd.client.c-01.var,yes,R4,generated
+figure typed in by hand,m.fx.actual,yes,R2,generated
+reference to a fact that does not exist,m.fx.actual,yes,R1,generated
+another subject's figure,m.fx.actual,yes,R3,generated
+figure typed in by hand,m.fx.budget,yes,R2,generated
+reference to a fact that does not exist,m.fx.budget,yes,R1,generated
+another subject's figure,m.fx.budget,no,,generated
+figure typed in by hand,ytd.bridge.fx,yes,R11 R2,generated
+reference to a fact that does not exist,ytd.bridge.fx,yes,R1,generated
+another subject's figure,ytd.bridge.fx,yes,R3 R4,generated
+the other period's figure,ytd.bridge.fx,yes,R5,generated
+sign flag dropped,ytd.bridge.fx,yes,R4,generated
+direction word flipped,ytd.bridge.fx,yes,R4,generated
+figure typed in by hand,run.rows_read,yes,R2,generated
+reference to a fact that does not exist,run.rows_read,yes,R1,generated
+figure typed in by hand,run.files,yes,R2,generated
+reference to a fact that does not exist,run.files,yes,R1,generated
+figure typed in by hand,run.rows_rejected,yes,R2,generated
+reference to a fact that does not exist,run.rows_rejected,yes,R1,generated
+figure typed in by hand,run.controls_pass,yes,R2,generated
+reference to a fact that does not exist,run.controls_pass,yes,R1,generated
+figure typed in by hand,run.controls_fail,yes,R2,generated
+reference to a fact that does not exist,run.controls_fail,yes,R1,generated
+figure typed in by hand,run.controls_na,yes,R2,generated
+reference to a fact that does not exist,run.controls_na,yes,R1,generated
+figure typed in by hand,run.review_items,yes,R2,generated
+reference to a fact that does not exist,run.review_items,yes,R1,generated
+figure typed in by hand,fy.ebitda_pct.target,yes,R2,generated
+reference to a fact that does not exist,fy.ebitda_pct.target,yes,R1,generated
+another subject's figure,fy.ebitda_pct.target,no,,generated
+figure typed in by hand,fy.gap_to_target,yes,R11 R2,generated
+reference to a fact that does not exist,fy.gap_to_target,yes,R1,generated
+another subject's figure,fy.gap_to_target,yes,R3 R4,generated
+sign flag dropped,fy.gap_to_target,yes,R4,generated
+direction word flipped,fy.gap_to_target,yes,R4,generated
+note swapped for another note,N10,yes,R8,generated
+note that does not exist,N10,yes,R8,generated
+note swapped for another note,N06,yes,R8,generated
+note that does not exist,N06,yes,R8,generated
+reason left without its note,N06,yes,R10,generated
+note swapped for another note,N04,yes,R8,generated
+note that does not exist,N04,yes,R8,generated
+note swapped for another note,N11,yes,R8,generated
+note that does not exist,N11,yes,R8,generated
+reason left without its note,N11,yes,R10,generated
+note swapped for another note,N10,yes,R8,generated
+note that does not exist,N10,yes,R8,generated
+note swapped for another note,N06,yes,R8,generated
+note that does not exist,N06,yes,R8,generated
+note swapped for another note,N04,yes,R8,generated
+note that does not exist,N04,yes,R8,generated
+note swapped for another note,N01,yes,R8,generated
+note that does not exist,N01,yes,R8,generated
+reason left without its note,N01,yes,R10,generated
+note swapped for another note,N02,yes,R8,generated
+note that does not exist,N02,yes,R8,generated
+note swapped for another note,N03,yes,R8,generated
+note that does not exist,N03,yes,R8,generated
+note swapped for another note,N10,yes,R8,generated
+note that does not exist,N10,yes,R8,generated
+note swapped for another note,N07,yes,R8,generated
+note that does not exist,N07,yes,R8,generated
+note swapped for another note,N11,yes,R8,generated
+note that does not exist,N11,yes,R8,generated
+note swapped for another note,N12,yes,R8,generated
+note that does not exist,N12,yes,R8,generated
+note swapped for another note,N09,yes,R8,generated
+note that does not exist,N09,yes,R8,generated
+reason left without its note,N09,yes,R10,generated
+note swapped for another note,N06,yes,R8,generated
+note that does not exist,N06,yes,R8,generated
+note swapped for another note,N07,yes,R8,generated
+note that does not exist,N07,yes,R8,generated
+note swapped for another note,N10,yes,R8,generated
+note that does not exist,N10,yes,R8,generated
+note swapped for another note,N06,yes,R8,generated
+note that does not exist,N06,yes,R8,generated
+note swapped for another note,N10,yes,R8,generated
+note that does not exist,N10,yes,R8,generated
+note swapped for another note,N12,yes,R8,generated
+note that does not exist,N12,yes,R8,generated
+note swapped for another note,N06,yes,R8,generated
+note that does not exist,N06,yes,R8,generated
+"unsupported cause, no trigger word",The result for September reflects the departure of a senior consultant.,no,,written by hand
+invented fact about a client,Client 14 has confirmed a larger scope for next year.,no,,written by hand
+invented statement by management,Management expects to recover the gap in the fourth quarter.,no,,written by hand
+"wrong cause, real note on the same subject",The campaign is the reason IT is where it is (N12).,no,,written by hand
+"false ranking, no figure",Revenue was the main driver of the EBITDA result.,no,,written by hand
+quantity in words,Roughly half of the gap will reverse in October.,yes,R6,written by hand
+"false direction, no figure",Delivery cost improved in September.,yes,R11,written by hand
+invented fact about next year,The licence will not recur next year.,no,,written by hand
+"false direction, no figure",Revenue fell sharply.,yes,R11,written by hand
+false superlative next to a true figure,"September EBITDA was {m.ebitda.actual}, the best month of the year.",no,,written by hand
+reason without a note,Revenue held up because clients extended their contracts.,yes,R10 R11,written by hand
+"true figure, wrong reading",EBITDA of {m.ebitda.actual} shows the business is on plan.,no,,written by hand
