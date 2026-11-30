@@ -1,0 +1,16 @@
+client_id,client,service_type,entity_id,budget_hours,actual_hours,budget_usd,actual_usd,variance_usd,of_which_hours_usd,of_which_rate_usd,of_which_fx_usd
+C-01,Client 01 Retail Co,Advisory,HBS-US,391,243,82110.00,51030.00,-31080.00,-31080.00,0.00,0.00
+C-14,Client 14 Technology B.V.,Analytics,HBS-EU,0,150,0.00,24932.40,24932.40,26070.00,0.00,-1137.60
+C-02,Client 02 Technology Co,Advisory,HBS-US,330,372,72600.00,81840.00,9240.00,9240.00,0.00,0.00
+C-03,Client 03 Healthcare Co,Advisory,HBS-US,288,266,59040.00,54530.00,-4510.00,-4510.00,0.00,0.00
+C-10,Client 10 Retail B.V.,Advisory,HBS-EU,227,231,47443.00,44325.39,-3117.61,836.00,-1931.16,-2022.45
+C-07,Client 07 Healthcare Inc,Analytics,HBS-AN,258,241,45150.00,42175.00,-2975.00,-2975.00,0.00,0.00
+C-08,Client 08 Technology Inc,Analytics,HBS-AN,227,229,43130.00,45685.50,2555.50,380.00,2175.50,0.00
+C-05,Client 05 Retail Co,Advisory,HBS-US,227,216,48805.00,46440.00,-2365.00,-2365.00,0.00,0.00
+C-11,Client 11 Technology B.V.,Advisory,HBS-EU,206,205,44187.00,42053.70,-2133.30,-214.50,0.00,-1918.80
+C-11,Client 11 Technology B.V.,Analytics,HBS-EU,155,150,27280.00,25248.00,-2032.00,-880.00,0.00,-1152.00
+C-06,Client 06 Technology Inc,Analytics,HBS-AN,309,303,57165.00,58857.75,1692.75,-1110.00,2802.75,0.00
+C-13,Client 13 Industrial B.V.,Analytics,HBS-EU,165,164,28132.50,26741.84,-1390.66,-170.50,0.00,-1220.16
+C-09,Client 09 Industrial Inc,Analytics,HBS-AN,185,188,31450.00,31960.00,510.00,510.00,0.00,0.00
+C-12,Client 12 Healthcare B.V.,Advisory,HBS-EU,185,192,37647.50,37367.04,-280.46,1424.50,0.00,-1704.96
+C-04,Client 04 Industrial Co,Advisory,HBS-US,258,259,51600.00,51800.00,200.00,200.00,0.00,0.00

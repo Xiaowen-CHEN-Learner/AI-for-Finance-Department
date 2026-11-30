@@ -1,0 +1,52 @@
+version,item_type,item,entity_id,previous,current,change,explanation
+submission 2,source,HBS-US_costs_2027-09.csv,HBS-US,24 rows,25 rows,1,Replacement file received; rebuilt from the new file
+submission 2,source,HBS-EU_verkopen_2027-09.csv,HBS-EU,13 rows,12 rows,-1,Replacement file received; rebuilt from the new file
+submission 2,source,HBS-EU_kosten_2027-09.csv,HBS-EU,24 rows,23 rows,-1,Replacement file received; rebuilt from the new file
+submission 2,source,HBS-AN_month_end_2027-09.csv,HBS-AN,29 rows,28 rows,-1,Replacement file received; rebuilt from the new file
+submission 2,fx rate,FX-EURUSD-2027-09-AVE,HBS-EU,0.9506,1.0520,,Rate table replaced
+submission 2,statement,Revenue: Advisory,HBS-EU,111818.51,123746.13,11927.62,Effect of the corrected sources and rate
+submission 2,statement,Revenue: Advisory,Group,397458.51,409386.13,11927.62,Effect of the corrected sources and rate
+submission 2,statement,Revenue: Analytics,HBS-EU,69507.88,76922.24,7414.36,Effect of the corrected sources and rate
+submission 2,statement,Revenue: Analytics,Group,248186.13,255600.49,7414.36,Effect of the corrected sources and rate
+submission 2,statement,Revenue,HBS-EU,181326.39,200668.37,19341.98,Effect of the corrected sources and rate
+submission 2,statement,Revenue,Group,645644.64,664986.62,19341.98,Effect of the corrected sources and rate
+submission 2,statement,Delivery cost,HBS-AN,67496.00,84392.00,16896.00,Effect of the corrected sources and rate
+submission 2,statement,Delivery cost,HBS-EU,92262.34,102103.92,9841.58,Effect of the corrected sources and rate
+submission 2,statement,Delivery cost,Group,298190.34,324927.92,26737.58,Effect of the corrected sources and rate
+submission 2,statement,Gross margin,HBS-AN,111182.25,94286.25,-16896.00,Effect of the corrected sources and rate
+submission 2,statement,Gross margin,HBS-EU,89064.05,98564.45,9500.40,Effect of the corrected sources and rate
+submission 2,statement,Gross margin,Group,347454.30,340058.70,-7395.60,Effect of the corrected sources and rate
+submission 2,statement,Sales,HBS-EU,14913.63,16504.46,1590.83,Effect of the corrected sources and rate
+submission 2,statement,Sales,Group,67421.58,69012.41,1590.83,Effect of the corrected sources and rate
+submission 2,statement,Finance,HBS-AN,151305.00,5968.05,-145336.95,Effect of the corrected sources and rate
+submission 2,statement,Finance,HBS-EU,9651.07,10057.54,406.47,Effect of the corrected sources and rate
+submission 2,statement,Finance,Group,184148.07,39217.59,-144930.48,Effect of the corrected sources and rate
+submission 2,statement,People,HBS-EU,5517.09,6105.60,588.51,Effect of the corrected sources and rate
+submission 2,statement,People,Group,21943.09,22531.60,588.51,Effect of the corrected sources and rate
+submission 2,statement,IT,HBS-US,37594.50,43594.50,6000.00,Effect of the corrected sources and rate
+submission 2,statement,IT,HBS-EU,7629.71,8443.56,813.85,Effect of the corrected sources and rate
+submission 2,statement,IT,Group,53224.21,60038.06,6813.85,Effect of the corrected sources and rate
+submission 2,statement,Management,HBS-EU,14602.73,16160.40,1557.67,Effect of the corrected sources and rate
+submission 2,statement,Management,Group,58948.23,60505.90,1557.67,Effect of the corrected sources and rate
+submission 2,statement,Operating expenses,HBS-US,139865.75,145865.75,6000.00,Effect of the corrected sources and rate
+submission 2,statement,Operating expenses,HBS-AN,193505.20,48168.25,-145336.95,Effect of the corrected sources and rate
+submission 2,statement,Operating expenses,HBS-EU,52314.23,57271.56,4957.33,Effect of the corrected sources and rate
+submission 2,statement,Operating expenses,Group,385685.18,251305.56,-134379.62,Effect of the corrected sources and rate
+submission 2,statement,Intercompany fee income,Group,1960.27,0.00,-1960.27,Effect of the corrected sources and rate
+submission 2,statement,Intercompany fee expense,HBS-AN,8100.00,9000.00,900.00,Effect of the corrected sources and rate
+submission 2,statement,Intercompany fee expense,HBS-EU,9939.73,11000.00,1060.27,Effect of the corrected sources and rate
+submission 2,statement,EBITDA,HBS-US,27342.25,21342.25,-6000.00,Effect of the corrected sources and rate
+submission 2,statement,EBITDA,HBS-AN,-90422.95,37118.00,127540.95,Effect of the corrected sources and rate
+submission 2,statement,EBITDA,HBS-EU,26810.09,30292.89,3482.80,Effect of the corrected sources and rate
+submission 2,statement,EBITDA,Group,-36270.61,88753.14,125023.75,Effect of the corrected sources and rate
+submission 2,exception closed,ACCOUNT_UNMAPPED,,EX-002,,,HBS-AN|B2709004: no longer raised
+submission 2,exception closed,DUPLICATE_EXACT,,EX-004,,,HBS-EU|F2709004: no longer raised
+submission 2,exception closed,DUPLICATE_POSSIBLE,,EX-012,,,HBS-EU|K2709017: no longer raised
+submission 2,exception closed,DUPLICATE_POSSIBLE,,EX-013,,,HBS-EU|K2709024: no longer raised
+submission 2,exception closed,FX_RATE_IMPLAUSIBLE,,EX-001,,,FX-EURUSD-2027-09-AVE: no longer raised
+submission 2,exception closed,IC_MISMATCH,,EX-008,,,HBS-US>HBS-AN: no longer raised
+submission 2,exception closed,IC_MISMATCH,,EX-009,,,HBS-US>HBS-EU: no longer raised
+submission 2,exception closed,OUTLIER_AMOUNT,,EX-006,,,HBS-AN|B2709008: no longer raised
+submission 2,exception closed,PERIOD_INELIGIBLE,,EX-003,,,HBS-AN|B2709021: no longer raised
+submission 2,exception closed,RECURRING_MISSING,,EX-005,,,HBS-AN|DELIV|Vendor 32 Delivery: no longer raised
+submission 2,exception closed,RECURRING_MISSING,,EX-007,,,HBS-US|64500|Vendor 25 Cloud: no longer raised

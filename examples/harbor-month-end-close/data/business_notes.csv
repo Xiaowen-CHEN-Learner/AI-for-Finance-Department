@@ -1,0 +1,13 @@
+note_id,from_month,given_by,subject,note,must_mention,status
+N01,2027-03,Account owner,Client 02,Scope extended from March under a signed change order.,Client 02,"synthetic; stated by the business, not verified by Finance"
+N02,2027-04,Account owner,Client 06 and Client 08,Rates rose 5% at the April renewal.,Client 06 | Client 08,"synthetic; stated by the business, not verified by Finance"
+N03,2027-01,Account owner,Client 10,A 4% discount on the rate card was agreed for the year.,Client 10,"synthetic; stated by the business, not verified by Finance"
+N04,2027-05,Account owner,Client 14,New client from May. Not in the budget.,Client 14,"synthetic; stated by the business, not verified by Finance"
+N05,2027-06,Account owner,Client 07,The client has asked for fewer hours since June.,Client 07,"synthetic; stated by the business, not verified by Finance"
+N06,2027-07,Account owner,Client 01,The client reduced the scope of work from July. No end date given.,Client 01,"synthetic; stated by the business, not verified by Finance"
+N07,2027-07,"Delivery lead, Europe",Delivery suppliers,Both European suppliers raised hourly rates 4% from July.,supplier | suppliers | delivery rate,"synthetic; stated by the business, not verified by Finance"
+N08,2027-07,"Office manager, Europe",Office rent,Rent stepped up from July under the lease.,rent,"synthetic; stated by the business, not verified by Finance"
+N09,2027-07,Controller,Finance team,A finance role budgeted from January was filled in July.,role | hire,"synthetic; stated by the business, not verified by Finance"
+N10,2027-09,"Delivery lead, North America",Delivery hours,A fixed-scope project overran in September. Cause under review.,overrun | overran | delivery hours,"synthetic; stated by the business, not verified by Finance"
+N11,2027-09,Head of IT,Analytics licence,Annual licence invoiced in September. The budget spreads IT cost evenly.,licence,"synthetic; stated by the business, not verified by Finance"
+N12,2027-09,Head of Sales,Campaign,A marketing campaign ran in March and again in September.,campaign,"synthetic; stated by the business, not verified by Finance"

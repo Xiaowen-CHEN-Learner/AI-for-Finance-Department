@@ -1,0 +1,295 @@
+{
+  "HBS-US": {
+    "functional_currency": "USD",
+    "source_profile_version": "US-1",
+    "files": [
+      {
+        "encoding": "utf-8",
+        "delimiter": ",",
+        "date_formats": [
+          "%m/%d/%Y"
+        ],
+        "decimal_separator": ".",
+        "thousands_separator": ",",
+        "strip_tokens": [
+          "$"
+        ],
+        "amount_convention": "parentheses_credit",
+        "amount_unit_multiplier": 1,
+        "null_tokens": [
+          ""
+        ],
+        "source_sign": {
+          "revenue": 1,
+          "cost": 1
+        },
+        "role": "sales",
+        "file": "HBS-US_sales_{period}.csv",
+        "header": [
+          "Invoice No",
+          "Invoice Date",
+          "Customer",
+          "Service",
+          "Hours",
+          "Rate",
+          "Amount",
+          "Curr",
+          "Type"
+        ],
+        "fields": {
+          "doc_no": "Invoice No",
+          "posting_date": "Invoice Date",
+          "counterparty": "Customer",
+          "item": "Service",
+          "quantity": "Hours",
+          "unit_price": "Rate",
+          "amount": "Amount",
+          "currency": "Curr",
+          "doc_type": "Type"
+        },
+        "doc_types": {
+          "INV": "INV",
+          "CN": "CN"
+        },
+        "items": {
+          "ADV": {
+            "group_account": "4000"
+          },
+          "MGMT FEE": {
+            "group_account": "4900"
+          }
+        },
+        "trailer": {
+          "marker": "TOTAL",
+          "amount_column": "Amount",
+          "rows_column": "Invoice Date"
+        }
+      },
+      {
+        "encoding": "utf-8",
+        "delimiter": ",",
+        "date_formats": [
+          "%m/%d/%Y"
+        ],
+        "decimal_separator": ".",
+        "thousands_separator": ",",
+        "strip_tokens": [
+          "$"
+        ],
+        "amount_convention": "parentheses_credit",
+        "amount_unit_multiplier": 1,
+        "null_tokens": [
+          ""
+        ],
+        "source_sign": {
+          "revenue": 1,
+          "cost": 1
+        },
+        "role": "costs",
+        "file": "HBS-US_costs_{period}.csv",
+        "header": [
+          "Doc No",
+          "Posting Date",
+          "GL Account",
+          "Cost Center",
+          "Vendor",
+          "Description",
+          "Qty",
+          "Unit Cost",
+          "Amount",
+          "Curr",
+          "Type"
+        ],
+        "fields": {
+          "doc_no": "Doc No",
+          "posting_date": "Posting Date",
+          "account": "GL Account",
+          "counterparty": "Vendor",
+          "description": "Description",
+          "quantity": "Qty",
+          "unit_price": "Unit Cost",
+          "amount": "Amount",
+          "currency": "Curr",
+          "doc_type": "Type"
+        },
+        "doc_types": {
+          "INV": "INV",
+          "CN": "CN",
+          "JNL": "JNL"
+        },
+        "trailer": {
+          "marker": "TOTAL",
+          "amount_column": "Amount",
+          "rows_column": "Posting Date"
+        }
+      }
+    ]
+  },
+  "HBS-EU": {
+    "functional_currency": "EUR",
+    "source_profile_version": "EU-1",
+    "files": [
+      {
+        "encoding": "utf-8-sig",
+        "delimiter": ";",
+        "date_formats": [
+          "%d-%m-%Y"
+        ],
+        "decimal_separator": ",",
+        "thousands_separator": ".",
+        "strip_tokens": [],
+        "amount_unit_multiplier": 1,
+        "null_tokens": [
+          ""
+        ],
+        "source_sign": {
+          "revenue": 1,
+          "cost": 1
+        },
+        "role": "sales",
+        "file": "HBS-EU_verkopen_{period}.csv",
+        "amount_convention": "signed",
+        "header": [
+          "Factuurnr",
+          "Datum",
+          "Klant",
+          "Dienst",
+          "Uren",
+          "Tarief",
+          "Bedrag",
+          "Valuta",
+          "Soort"
+        ],
+        "fields": {
+          "doc_no": "Factuurnr",
+          "posting_date": "Datum",
+          "counterparty": "Klant",
+          "item": "Dienst",
+          "quantity": "Uren",
+          "unit_price": "Tarief",
+          "amount": "Bedrag",
+          "currency": "Valuta",
+          "doc_type": "Soort"
+        },
+        "doc_types": {
+          "F": "INV",
+          "C": "CN"
+        },
+        "items": {
+          "Advies": {
+            "group_account": "4000"
+          },
+          "Analyse": {
+            "group_account": "4010"
+          }
+        }
+      },
+      {
+        "encoding": "utf-8-sig",
+        "delimiter": ";",
+        "date_formats": [
+          "%d-%m-%Y"
+        ],
+        "decimal_separator": ",",
+        "thousands_separator": ".",
+        "strip_tokens": [],
+        "amount_unit_multiplier": 1,
+        "null_tokens": [
+          ""
+        ],
+        "source_sign": {
+          "revenue": 1,
+          "cost": 1
+        },
+        "role": "costs",
+        "file": "HBS-EU_kosten_{period}.csv",
+        "amount_convention": "separate_dr_cr",
+        "header": [
+          "Stuknr",
+          "Boekdatum",
+          "Grootboekrekening",
+          "Kostenplaats",
+          "Leverancier",
+          "Omschrijving",
+          "Aantal",
+          "Prijs",
+          "Debet",
+          "Credit",
+          "Valuta"
+        ],
+        "fields": {
+          "doc_no": "Stuknr",
+          "posting_date": "Boekdatum",
+          "account": "Grootboekrekening",
+          "counterparty": "Leverancier",
+          "description": "Omschrijving",
+          "quantity": "Aantal",
+          "unit_price": "Prijs",
+          "debit": "Debet",
+          "credit": "Credit",
+          "currency": "Valuta"
+        }
+      }
+    ]
+  },
+  "HBS-AN": {
+    "functional_currency": "USD",
+    "source_profile_version": "AN-1",
+    "files": [
+      {
+        "role": "combined",
+        "file": "HBS-AN_month_end_{period}.csv",
+        "encoding": "utf-8",
+        "delimiter": ",",
+        "date_formats": [
+          "%Y-%m-%d"
+        ],
+        "decimal_separator": ".",
+        "thousands_separator": "",
+        "strip_tokens": [],
+        "amount_convention": "signed",
+        "amount_unit_multiplier": 1,
+        "null_tokens": [
+          ""
+        ],
+        "source_sign": {
+          "revenue": -1,
+          "cost": 1
+        },
+        "quantity_suffix": " hrs",
+        "header_search": true,
+        "implied_currency": "USD",
+        "sections": {
+          "REVENUE": "revenue",
+          "COSTS": "cost"
+        },
+        "subtotal_prefix": "Subtotal ",
+        "header": [
+          "Ref",
+          "Date",
+          "Kind",
+          "Party",
+          "Item",
+          "Qty",
+          "Price",
+          "Amount"
+        ],
+        "fields": {
+          "doc_no": "Ref",
+          "posting_date": "Date",
+          "doc_type": "Kind",
+          "counterparty": "Party",
+          "account": "Item",
+          "quantity": "Qty",
+          "unit_price": "Price",
+          "amount": "Amount"
+        },
+        "doc_types": {
+          "INV": "INV",
+          "CN": "CN",
+          "JNL": "JNL"
+        }
+      }
+    ]
+  }
+}

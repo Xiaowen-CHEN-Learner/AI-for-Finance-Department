@@ -1,0 +1,14 @@
+exception_id,severity,code,control,source_id,source_row,business_key,field,raw_value,reason,suggested_action,owner,status
+EX-001,blocking,FX_RATE_IMPLAUSIBLE,X,fx_rates.csv,,FX-EURUSD-2027-09-AVE,rate,0.9506,Rate 0.9506 is -10.3% from the previous month's 1.0600,Confirm the rate against its source before release,Group finance,open
+EX-002,reject,ACCOUNT_UNMAPPED,C07,HBS-AN_month_end_2027-09.csv,20,HBS-AN|B2709004,account,MISC,Account has no approved mapping,Approve a mapping or correct the source,Authorized accountant,open
+EX-003,reject,PERIOD_INELIGIBLE,C05,HBS-AN_month_end_2027-09.csv,37,HBS-AN|B2709021,posting_date,2027-10-05,Posting date falls in 2027-10; this run covers 2027-09,Decide which period the document belongs to,Controller,open
+EX-004,reject,DUPLICATE_EXACT,C09,HBS-EU_verkopen_2027-09.csv,6,HBS-EU|F2709004,doc_no,F2709004,Identical copy of source row 5,Confirm the retained copy,Finance reviewer,open
+EX-005,review,RECURRING_MISSING,X,HBS-AN ledger,,HBS-AN|DELIV|Vendor 32 Delivery,count,1,"2 document(s) in each of the last 6 months, typically 16808.00 each; 1 found this month",Confirm whether the usual document is missing or late,Entity finance lead,open
+EX-006,review,OUTLIER_AMOUNT,X,HBS-AN_month_end_2027-09.csv,24,HBS-AN|B2709008,amount,146805.00,Amount is 98.6 times the typical 1489.12 for this kind of document,Compare with the document; the amount is far from its history,Finance reviewer,open
+EX-007,review,RECURRING_MISSING,X,HBS-US ledger,,HBS-US|64500|Vendor 25 Cloud,count,0,"1 document(s) in each of the last 6 months, typically 6000.00 each; 0 found this month",Confirm whether the usual document is missing or late,Entity finance lead,open
+EX-008,review,IC_MISMATCH,C19,intercompany,,HBS-US>HBS-AN,amount,900.00,HBS-US shows 9000.00 and HBS-AN shows 8100.00: difference 900.00 (unsupported),Agree the amount; do not post a plug,Both entity finance leads,open
+EX-009,review,IC_MISMATCH,C19,intercompany,,HBS-US>HBS-EU,amount,1060.27,HBS-US shows 11000.00 and HBS-EU shows 9939.73: difference 1060.27 (unsupported),Agree the amount; do not post a plug,Both entity finance leads,open
+EX-010,warning,DUPLICATE_POSSIBLE,C11,HBS-AN_month_end_2027-09.csv,28,HBS-AN|B2709012,amount,2000.00,Same counterparty and amount as B2709013 within 3 days,Acknowledge or reject,Finance reviewer,open
+EX-011,warning,DUPLICATE_POSSIBLE,C11,HBS-AN_month_end_2027-09.csv,29,HBS-AN|B2709013,amount,2000.00,Same counterparty and amount as B2709012 within 3 days,Acknowledge or reject,Finance reviewer,open
+EX-012,warning,DUPLICATE_POSSIBLE,C11,HBS-EU_kosten_2027-09.csv,18,HBS-EU|K2709017,amount,592.20,Same counterparty and amount as K2709024 within 3 days,Acknowledge or reject,Finance reviewer,open
+EX-013,warning,DUPLICATE_POSSIBLE,C11,HBS-EU_kosten_2027-09.csv,25,HBS-EU|K2709024,amount,592.20,Same counterparty and amount as K2709017 within 3 days,Acknowledge or reject,Finance reviewer,open

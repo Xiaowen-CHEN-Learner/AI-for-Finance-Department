@@ -1,0 +1,4 @@
+entity_id,functional_currency,group_currency,period,rate_type,rate_id,rate,quote_direction,status
+HBS-US,USD,USD,2027-09,average,USD-PAR,1,USD per 1 EUR,approved rate applied
+HBS-AN,USD,USD,2027-09,average,USD-PAR,1,USD per 1 EUR,approved rate applied
+HBS-EU,EUR,USD,2027-09,average,FX-EURUSD-2027-09-AVE,0.9506,USD per 1 EUR,approved rate applied

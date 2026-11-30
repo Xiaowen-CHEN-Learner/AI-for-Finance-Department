@@ -1,0 +1,132 @@
+{
+  "run": {
+    "client_id": "HARBOR-SYNTHETIC",
+    "reporting_period": "2027-09",
+    "group_currency": "USD",
+    "mode": "management consolidation",
+    "basis": "Unaudited management accounts, P&L to EBITDA. No balance sheet or cash flow.",
+    "synthetic": true
+  },
+  "entities": {
+    "HBS-US": {
+      "name": "Harbor Business Services Inc.",
+      "functional_currency": "USD",
+      "region": "North America"
+    },
+    "HBS-AN": {
+      "name": "Harbor Analytics LLC",
+      "functional_currency": "USD",
+      "region": "North America"
+    },
+    "HBS-EU": {
+      "name": "Harbor Business Services Europe B.V.",
+      "functional_currency": "EUR",
+      "region": "Europe"
+    }
+  },
+  "group_accounts": {
+    "4000": {
+      "name": "Revenue: Advisory",
+      "report_line": "revenue",
+      "department": "",
+      "service_type": "Advisory"
+    },
+    "4010": {
+      "name": "Revenue: Analytics",
+      "report_line": "revenue",
+      "department": "",
+      "service_type": "Analytics"
+    },
+    "4900": {
+      "name": "Intercompany management fee income",
+      "report_line": "ic_revenue",
+      "department": "",
+      "service_type": ""
+    },
+    "5000": {
+      "name": "Delivery cost",
+      "report_line": "direct_cost",
+      "department": "Delivery",
+      "service_type": ""
+    },
+    "6100": {
+      "name": "Sales",
+      "report_line": "opex",
+      "department": "Sales",
+      "service_type": ""
+    },
+    "6200": {
+      "name": "Finance",
+      "report_line": "opex",
+      "department": "Finance",
+      "service_type": ""
+    },
+    "6300": {
+      "name": "People",
+      "report_line": "opex",
+      "department": "People",
+      "service_type": ""
+    },
+    "6400": {
+      "name": "IT",
+      "report_line": "opex",
+      "department": "IT",
+      "service_type": ""
+    },
+    "6500": {
+      "name": "Management",
+      "report_line": "opex",
+      "department": "Management",
+      "service_type": ""
+    },
+    "6900": {
+      "name": "Intercompany management fee expense",
+      "report_line": "ic_expense",
+      "department": "Management",
+      "service_type": ""
+    }
+  },
+  "approved_budget_version": "v2",
+  "files": {
+    "budget": "budget_FY2027.csv",
+    "closed_periods": "closed_periods.csv",
+    "fx": "fx_rates.csv",
+    "notes": "business_notes.csv"
+  },
+  "fx_policy": {
+    "translation": "monthly average rate for income and expenses",
+    "quote_direction": "USD per 1 EUR",
+    "budget_rate": "1.1000"
+  },
+  "tolerances": {
+    "line_arithmetic": "0.01",
+    "control_total": "0.00",
+    "intercompany": "1.00",
+    "reconciliation": "0.01"
+  },
+  "duplicate_policy": {
+    "business_key_fields": [
+      "entity_id",
+      "doc_no"
+    ],
+    "retention_rule": "lowest_physical_row",
+    "possible_duplicate_window_days": 3,
+    "prior_import_register": "closed_periods.csv"
+  },
+  "allow_partial_batch_release": false,
+  "materiality": {
+    "month_usd": "7500",
+    "ytd_usd": "25000",
+    "single_document_usd": "5000"
+  },
+  "target_ebitda_margin": "0.20",
+  "controls": "extended",
+  "extended_checks": {
+    "outlier_ratio": "5",
+    "outlier_min_documents": 3,
+    "account_min_documents": 6,
+    "rate_card_tolerance": "0.03",
+    "fx_move_limit": "0.05",
+    "recurring_months": 6
+  }
+}

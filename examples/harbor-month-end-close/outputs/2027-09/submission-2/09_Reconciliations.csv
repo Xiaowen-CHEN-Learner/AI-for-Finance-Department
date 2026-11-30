@@ -1,0 +1,6 @@
+source_id,entity_id,currency,source_rows,accepted_rows,rejected_rows,row_difference,source_net,accepted_net,rejected_net,source_absolute,accepted_absolute,rejected_absolute,unknown_amount_count,amount_difference,control_total_status,control_total_difference,status
+HBS-US_sales_2027-09.csv,HBS-US,USD,13,13,0,0,305640.00,305640.00,0,310560.00,310560.00,0,0,0.00,PASS,0.00,PASS
+HBS-US_costs_2027-09.csv,HBS-US,USD,25,25,0,0,284297.75,284297.75,0,284297.75,284297.75,0,0,0.00,PASS,0.00,PASS
+HBS-EU_verkopen_2027-09.csv,HBS-EU,EUR,12,12,0,0,190749.40,190749.40,0,190749.40,190749.40,0,0,0.00,NO SOURCE TOTAL,0,PASS
+HBS-EU_kosten_2027-09.csv,HBS-EU,EUR,23,23,0,0,161953.88,161953.88,0,161953.88,161953.88,0,0,0.00,NO SOURCE TOTAL,0,PASS
+HBS-AN_month_end_2027-09.csv,HBS-AN,USD,28,28,0,0,-37118.00,-37118.00,0,320238.50,320238.50,0,0,0.00,PASS,0.00,PASS

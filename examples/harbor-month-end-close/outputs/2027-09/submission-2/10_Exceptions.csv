@@ -1,0 +1,3 @@
+exception_id,severity,code,control,source_id,source_row,business_key,field,raw_value,reason,suggested_action,owner,status
+EX-001,warning,DUPLICATE_POSSIBLE,C11,HBS-AN_month_end_2027-09.csv,28,HBS-AN|B2709012,amount,2000.00,Same counterparty and amount as B2709013 within 3 days,Acknowledge or reject,Finance reviewer,open
+EX-002,warning,DUPLICATE_POSSIBLE,C11,HBS-AN_month_end_2027-09.csv,29,HBS-AN|B2709013,amount,2000.00,Same counterparty and amount as B2709012 within 3 days,Acknowledge or reject,Finance reviewer,open

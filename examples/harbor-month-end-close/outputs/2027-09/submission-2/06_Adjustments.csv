@@ -1,0 +1,5 @@
+journal_id,line,entity_id,group_account,debit_usd,credit_usd,description
+ELIM-2027-09-HBS-US-HBS-AN,1,HBS-US,4900,9000.00,0,Eliminate management fee income from HBS-AN
+ELIM-2027-09-HBS-US-HBS-AN,2,HBS-AN,6900,0,9000.00,Eliminate management fee expense to HBS-US
+ELIM-2027-09-HBS-US-HBS-EU,1,HBS-US,4900,11000.00,0,Eliminate management fee income from HBS-EU
+ELIM-2027-09-HBS-US-HBS-EU,2,HBS-EU,6900,0,11000.00,Eliminate management fee expense to HBS-US

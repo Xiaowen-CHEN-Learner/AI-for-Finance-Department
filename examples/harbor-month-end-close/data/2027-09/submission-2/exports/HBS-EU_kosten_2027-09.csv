@@ -1,0 +1,24 @@
+﻿Stuknr;Boekdatum;Grootboekrekening;Kostenplaats;Leverancier;Omschrijving;Aantal;Prijs;Debet;Credit;Valuta
+K2709001;16-09-2027;7000;DELI;Leverancier 51 Inhuur;Inhuur uren;333;87,36;29.090,88;;EUR
+K2709002;30-09-2027;7000;DELI;Leverancier 51 Inhuur;Inhuur uren;334;87,36;29.178,24;;EUR
+K2709003;16-09-2027;7000;DELI;Leverancier 52 Inhuur;Inhuur uren;222;87,36;19.393,92;;EUR
+K2709004;30-09-2027;7000;DELI;Leverancier 52 Inhuur;Inhuur uren;222;87,36;19.393,92;;EUR
+S2709005;27-09-2027;4100;SALE;Salarisjournaal;Lonen verkoop;;;10.500,00;;EUR
+K2709006;13-09-2027;4150;SALE;Leverancier 61 Marketing;Marketingbureau;;;3.396,75;;EUR
+S2709007;27-09-2027;4200;FINA;Salarisjournaal;Lonen finance;;;7.000,00;;EUR
+K2709008;17-09-2027;4250;FINA;Leverancier 62 Accountant;Accountantskosten;;;1.968,20;;EUR
+S2709009;27-09-2027;4300;PEOP;Salarisjournaal;Lonen HR;;;3.800,00;;EUR
+K2709010;23-09-2027;4350;PEOP;Leverancier 63 Werving;Wervingskosten;;;898,80;;EUR
+S2709011;27-09-2027;4400;IT;Salarisjournaal;Lonen IT;;;3.500,00;;EUR
+K2709012;06-09-2027;4450;IT;Leverancier 64 Software;Softwareabonnement;;;3.500,00;;EUR
+S2709013;27-09-2027;4500;MANA;Salarisjournaal;Lonen management;;;7.500,00;;EUR
+K2709014;01-09-2027;4550;MANA;Leverancier 65 Vastgoed;Huur kantoor;;;6.000,00;;EUR
+K2709015;10-09-2027;4150;SALE;Leverancier 96 Koerier;Koerier;;;806,40;;EUR
+K2709016;07-09-2027;4150;SALE;Leverancier 92 Opleiding;Opleiding;;;985,50;;EUR
+K2709017;23-09-2027;4250;FINA;Leverancier 96 Koerier;Koerier;;;592,20;;EUR
+K2709018;13-09-2027;4350;PEOP;Leverancier 95 Evenementen;Evenement;;;680,50;;EUR
+K2709019;02-09-2027;4350;PEOP;Leverancier 93 Juridisch;Juridisch advies;;;424,50;;EUR
+K2709020;23-09-2027;4450;IT;Leverancier 92 Opleiding;Opleiding;;;1.026,20;;EUR
+K2709021;06-09-2027;4550;MANA;Leverancier 94 Apparatuur;Apparatuur;;;1.189,60;;EUR
+K2709022;03-09-2027;4550;MANA;Leverancier 96 Koerier;Koerier;;;672,00;;EUR
+K2709023;30-09-2027;4900;MANA;Harbor Business Services Inc.;Management fee ref SI-2709-013;;;10.456,27;;EUR

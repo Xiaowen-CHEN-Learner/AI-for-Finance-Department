@@ -1,0 +1,3 @@
+seller_entity,buyer_entity,seller_documents,buyer_documents,seller_amount_usd,buyer_amount_usd,matched_amount_usd,difference_usd,difference_class,tolerance_usd,elimination_journal,status
+HBS-US,HBS-AN,SI-2709-012,B2709020,9000.00,9000.00,9000.00,0.00,matched,1.00,ELIM-2027-09-HBS-US-HBS-AN,matched
+HBS-US,HBS-EU,SI-2709-013,K2709023,11000.00,11000.00,11000.00,0.00,matched,1.00,ELIM-2027-09-HBS-US-HBS-EU,matched
