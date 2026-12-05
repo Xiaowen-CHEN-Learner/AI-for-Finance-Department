@@ -1,24 +1,12 @@
-# AI for Finance Department
+# AI for a finance department
 
-**Practical AI workflows for finance operations, planning, and management reporting.**
+In my FP&A role in Hong Kong, I built forecasts across 10+ business units. A sales forecast was only useful once we could see what it meant for costs and margins. That is the question behind the planning example here.
 
-Turn fragmented finance data into structured, traceable work products: import files, tax working papers, forecasts, consolidation schedules, and decision-focused reports.
+Start with the [revenue forecast for a fictional services company](examples/revenue-led-planning/README.md). Sales estimates billable hours. Delivery has 450 hours available for the month. You can follow each scenario through supplier costs and overhead, then see whether the forecast meets management’s 30% EBITDA margin target.
 
-This repository contains reusable Markdown workflow specifications for finance teams and implementation projects. Each playbook defines the inputs, steps, expected deliverables, and review controls for a specific task. Execution depends on an AI assistant and suitable file, calculation, or research tools.
+Version 2 contains nine Markdown workflows, including planning, accounting imports, tax working papers, consolidation and board reporting. Each lists the inputs an AI assistant needs, the files it should produce and the checks a reviewer should make. The tools you give the assistant determine which steps it can run. Validation varies by workflow, and client acceptance of the full set is still pending.
 
-**Project stage:** workflow MVP · **Start here:** Version 2 · **Validation:** individual workflow checks vary; integrated client acceptance remains pending.
-
-[Quick start](docs/QUICK_START.md) · [Workflow catalog](Version_2/README.md) · [Planning example](examples/revenue-led-planning/README.md) · [Consulting case](examples/ai-implementation-business-case/README.md) · [Roadmap](docs/ROADMAP.md)
-
-## Why this project
-
-Finance teams spend significant effort moving between spreadsheets, accounting systems, departmental submissions, and reporting templates. This project makes those handoffs explicit so that AI-assisted work can be repeated, checked, and adapted to a client's processes.
-
-The approach is built around three outcomes:
-
-- **Consistent preparation:** turn a broad request into a defined input, process, and output.
-- **Traceable analysis:** connect figures and conclusions to source data, assumptions, and transformations.
-- **Useful decisions:** explain performance, scenarios, exceptions, and the actions management needs to consider.
+[Quick start](docs/QUICK_START.md) · [Workflow catalog](Version_2/README.md) · [Consulting case](examples/ai-implementation-business-case/README.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Workflow catalog
 
@@ -65,7 +53,7 @@ flowchart TD
 
 These are possible handoffs, not automatic integrations. Run only the modules a task needs; carry the same period, entity scope, currency, scenario, and source version across each handoff. Accounting import alignment is the specialized path when the target is an accounting-system import.
 
-## Revenue-led planning philosophy
+## How to build the forecast
 
 Begin with the Sales department's revenue estimate by **client × segment × service type × region**. Translate that demand into departmental workload, resources, and detailed costs. Compare the resulting profitability with management's target, establish the base case, then change explicit assumptions to build optimistic and conservative cases.
 
@@ -93,6 +81,6 @@ Client-specific data belongs in an approved private workspace. Public examples i
 
 ## Project author
 
-Developed by [Xiaowen (Xavier) Chen](https://github.com/Xiaowen-CHEN-Learner) as part of **AI for Finance Department**, a project exploring practical AI implementation across the finance function.
+[Xiaowen (Xavier) Chen](https://github.com/Xiaowen-CHEN-Learner)
 
 Suggestions and reproducible workflow feedback are welcome through [GitHub Issues](https://github.com/Xiaowen-CHEN-Learner/AI-for-Finance-Department/issues) and pull requests. See [contribution guidance](CONTRIBUTING.md).
